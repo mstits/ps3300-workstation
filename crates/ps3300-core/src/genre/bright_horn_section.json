@@ -1,0 +1,78 @@
+{
+ "file": "42_Bright_Horn_Section.ps3300.json",
+ "name": "Bright Horn Section",
+ "category": "Brass",
+ "tags": [
+  "synth-pop",
+  "brass",
+  "poly-brass",
+  "polysynth",
+  "80s"
+ ],
+ "description": "Synth-pop brass in the style of a polysynth horn section from the mid 1980s: two sawtooths at 8' 6.3 cents apart on LEFT and CENTER (FINE -3.1 / +3.2), CUTOFF 0.85 with EXPAND 0.6, attack 0.45, SUSTAIN 0.9, release 0.5. Play chords on keys 60 to 76; they sound an octave lower. The preset carries the brass scoop as a note swoop, -0.25 semitones over 150 ms (ease_out_quad), the one the fit was taken with. Measured on keys 60, 67, 72 and 76 over two takes: harmonic_err_db 1.1 over 28 present cells, the largest gap h3 at 1.4 to 4.5 dB under the target; release to -40 dB in 120 to 190 ms against 150. On key 60 the level from 60 ms on follows the target within about 1 dB, but the first 20 ms frame lands 0.6 to 5 dB under it depending on the take. The synth cannot darken the onset the way the target's filter envelope does (with SUSTAIN 0.9 the EXPAND sweep is small), and a 25 cent scoop is too small for the pitch tracker to confirm. Fitted on the synth against a render of a written patch target through a four-pole filter model, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "sawtooth",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft8",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.85,
+   "peak": 0.1,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.6,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.45,
+   "em_decay": 1.0,
+   "em_sustain": 0.9,
+   "em_release": 0.5,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "fine_cents": -3.5
+  },
+  "panel_2": {
+   "fine_cents": 3.5
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": false,
+   "ch1_volume": 0.68,
+   "ch2_volume": 0.68,
+   "ch3_volume": 0.0
+  }
+ },
+ "note_swoop": {
+  "semitones": -0.25,
+  "time_ms": 150,
+  "easing": "ease_out_quad"
+ }
+}

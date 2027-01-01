@@ -1,0 +1,602 @@
+{
+ "file": "52_Creeping_Partial_Drone_Trajectory.json",
+ "name": "Creeping Partial Drone",
+ "category": "Trajectory",
+ "tags": [
+  "ambient",
+  "drone",
+  "resonator",
+  "slow-motion"
+ ],
+ "description": "A held A2 drone in the style of long-form modular synthesizer pieces, where single overtones swell and fade over tens of seconds: LEFT and CENTER sawtooths at 8', CENTER one FINE step (+1.59 cents) sharp at mixer 0.4409 against 0.6535, CUTOFF 0.3701, resonator INT 0.9213 (PEAK 0, so no speaker saver), ATTACK 0.8031, RELEASE 0.7402. The trajectory holds key 57 from 0.5 s to 28 s and moves all six resonator bands once a second along slow sine paths (periods 20 to 36 s, 0.2 to 0.4 octave), between about 335 Hz and 1.9 kHz. Play it with play_trajectory; it works in either MIDI mode and needs no cords. Measured against the reference over four takes of the final patch: level path within 2.5 to 2.6 dB RMS (10 ms windows every 5 ms) over 28.7 s, pitch 100% of frames within half a semitone (mean -0.11 to -0.12 semitones, this unit's tuning). Partials h2 to h16 read every 2 s from 4 to 26 s sit within 4.0 to 4.7 dB of the reference on average; h2 and h3 run 3 to 5 dB high, h10 about 3 dB low and h11 1.4 to 1.9 dB low. Each partial swings 9 to 29 dB over the take against 9 to 26 dB, and their motion follows the reference with a median correlation of 0.21 to 0.48 per harmonic (0.48 to 0.86 on h5, h6, h9 and h10). Rise 1.26 to 1.68 s, release to -40 dB in 1.52 to 1.55 s against 1.70 s, level swing on the plateau 4.8 to 5.4 dB against 4.7 dB. What the synth cannot do here: the bands move in 7-bit steps, about one step every 1.3 s per band, and no one has listened for zipper yet; the panels' own drift, not the one FINE step, sets how fast the two layers beat; the motion lives in the trajectory, so a key played at the synth gives a static drone. Fitted on the synth against a render of a written target, not a recording of a performance.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "sawtooth",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft8",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.3701,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.8031,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.7402,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.9213,
+   "reso_1": 0.2992,
+   "reso_2": 0.5039,
+   "reso_3": 0.7008,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.2992,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "fine_cents": 0.0,
+   "reso_1": 0.3858,
+   "reso_2": 0.5512,
+   "reso_3": 0.5748
+  },
+  "panel_2": {
+   "fine_cents": 1.5873,
+   "reso_1": 0.4252,
+   "reso_2": 0.5748,
+   "reso_3": 0.6457
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": false,
+   "ch1_volume": 0.6535,
+   "ch2_volume": 0.4409,
+   "ch3_volume": 0.0
+  }
+ },
+ "trajectory": {
+  "name": "Creeping partials",
+  "duration_ms": 30000,
+  "keyframes": [
+   {
+    "time_norm": 0.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.383,
+      "reso_2": 0.554,
+      "reso_3": 0.572
+     },
+     "panel_2": {
+      "reso_1": 0.426,
+      "reso_2": 0.575,
+      "reso_3": 0.646
+     }
+    }
+   },
+   {
+    "time_norm": 0.033333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.392,
+      "reso_2": 0.549,
+      "reso_3": 0.566
+     },
+     "panel_2": {
+      "reso_1": 0.417,
+      "reso_2": 0.579,
+      "reso_3": 0.638
+     }
+    }
+   },
+   {
+    "time_norm": 0.066667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.401,
+      "reso_2": 0.542,
+      "reso_3": 0.564
+     },
+     "panel_2": {
+      "reso_1": 0.408,
+      "reso_2": 0.581,
+      "reso_3": 0.63
+     }
+    }
+   },
+   {
+    "time_norm": 0.1,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.41,
+      "reso_2": 0.534,
+      "reso_3": 0.564
+     },
+     "panel_2": {
+      "reso_1": 0.4,
+      "reso_2": 0.58,
+      "reso_3": 0.623
+     }
+    }
+   },
+   {
+    "time_norm": 0.133333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.418,
+      "reso_2": 0.525,
+      "reso_3": 0.567
+     },
+     "panel_2": {
+      "reso_1": 0.393,
+      "reso_2": 0.577,
+      "reso_3": 0.618
+     }
+    }
+   },
+   {
+    "time_norm": 0.166667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.424,
+      "reso_2": 0.516,
+      "reso_3": 0.572
+     },
+     "panel_2": {
+      "reso_1": 0.387,
+      "reso_2": 0.572,
+      "reso_3": 0.615
+     }
+    }
+   },
+   {
+    "time_norm": 0.2,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.43,
+      "reso_2": 0.506,
+      "reso_3": 0.579
+     },
+     "panel_2": {
+      "reso_1": 0.382,
+      "reso_2": 0.564,
+      "reso_3": 0.615
+     }
+    }
+   },
+   {
+    "time_norm": 0.233333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.434,
+      "reso_2": 0.497,
+      "reso_3": 0.588
+     },
+     "panel_2": {
+      "reso_1": 0.38,
+      "reso_2": 0.555,
+      "reso_3": 0.618
+     }
+    }
+   },
+   {
+    "time_norm": 0.266667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.436,
+      "reso_2": 0.489,
+      "reso_3": 0.598
+     },
+     "panel_2": {
+      "reso_1": 0.379,
+      "reso_2": 0.545,
+      "reso_3": 0.623
+     }
+    }
+   },
+   {
+    "time_norm": 0.3,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.437,
+      "reso_2": 0.483,
+      "reso_3": 0.608
+     },
+     "panel_2": {
+      "reso_1": 0.38,
+      "reso_2": 0.535,
+      "reso_3": 0.63
+     }
+    }
+   },
+   {
+    "time_norm": 0.333333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.436,
+      "reso_2": 0.478,
+      "reso_3": 0.617
+     },
+     "panel_2": {
+      "reso_1": 0.382,
+      "reso_2": 0.525,
+      "reso_3": 0.639
+     }
+    }
+   },
+   {
+    "time_norm": 0.366667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.434,
+      "reso_2": 0.476,
+      "reso_3": 0.624
+     },
+     "panel_2": {
+      "reso_1": 0.387,
+      "reso_2": 0.516,
+      "reso_3": 0.647
+     }
+    }
+   },
+   {
+    "time_norm": 0.4,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.43,
+      "reso_2": 0.476,
+      "reso_3": 0.629
+     },
+     "panel_2": {
+      "reso_1": 0.393,
+      "reso_2": 0.508,
+      "reso_3": 0.655
+     }
+    }
+   },
+   {
+    "time_norm": 0.433333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.424,
+      "reso_2": 0.477,
+      "reso_3": 0.632
+     },
+     "panel_2": {
+      "reso_1": 0.4,
+      "reso_2": 0.503,
+      "reso_3": 0.662
+     }
+    }
+   },
+   {
+    "time_norm": 0.466667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.418,
+      "reso_2": 0.481,
+      "reso_3": 0.632
+     },
+     "panel_2": {
+      "reso_1": 0.408,
+      "reso_2": 0.5,
+      "reso_3": 0.667
+     }
+    }
+   },
+   {
+    "time_norm": 0.5,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.41,
+      "reso_2": 0.487,
+      "reso_3": 0.629
+     },
+     "panel_2": {
+      "reso_1": 0.417,
+      "reso_2": 0.499,
+      "reso_3": 0.67
+     }
+    }
+   },
+   {
+    "time_norm": 0.533333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.401,
+      "reso_2": 0.495,
+      "reso_3": 0.624
+     },
+     "panel_2": {
+      "reso_1": 0.426,
+      "reso_2": 0.501,
+      "reso_3": 0.67
+     }
+    }
+   },
+   {
+    "time_norm": 0.566667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.392,
+      "reso_2": 0.503,
+      "reso_3": 0.617
+     },
+     "panel_2": {
+      "reso_1": 0.436,
+      "reso_2": 0.505,
+      "reso_3": 0.667
+     }
+    }
+   },
+   {
+    "time_norm": 0.6,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.383,
+      "reso_2": 0.513,
+      "reso_3": 0.608
+     },
+     "panel_2": {
+      "reso_1": 0.445,
+      "reso_2": 0.512,
+      "reso_3": 0.662
+     }
+    }
+   },
+   {
+    "time_norm": 0.633333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.373,
+      "reso_2": 0.522,
+      "reso_3": 0.598
+     },
+     "panel_2": {
+      "reso_1": 0.453,
+      "reso_2": 0.52,
+      "reso_3": 0.655
+     }
+    }
+   },
+   {
+    "time_norm": 0.666667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.364,
+      "reso_2": 0.532,
+      "reso_3": 0.588
+     },
+     "panel_2": {
+      "reso_1": 0.46,
+      "reso_2": 0.53,
+      "reso_3": 0.646
+     }
+    }
+   },
+   {
+    "time_norm": 0.7,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.355,
+      "reso_2": 0.54,
+      "reso_3": 0.579
+     },
+     "panel_2": {
+      "reso_1": 0.466,
+      "reso_2": 0.54,
+      "reso_3": 0.638
+     }
+    }
+   },
+   {
+    "time_norm": 0.733333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.348,
+      "reso_2": 0.547,
+      "reso_3": 0.572
+     },
+     "panel_2": {
+      "reso_1": 0.47,
+      "reso_2": 0.55,
+      "reso_3": 0.63
+     }
+    }
+   },
+   {
+    "time_norm": 0.766667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.341,
+      "reso_2": 0.553,
+      "reso_3": 0.566
+     },
+     "panel_2": {
+      "reso_1": 0.473,
+      "reso_2": 0.56,
+      "reso_3": 0.623
+     }
+    }
+   },
+   {
+    "time_norm": 0.8,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.336,
+      "reso_2": 0.556,
+      "reso_3": 0.564
+     },
+     "panel_2": {
+      "reso_1": 0.474,
+      "reso_2": 0.568,
+      "reso_3": 0.618
+     }
+    }
+   },
+   {
+    "time_norm": 0.833333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.332,
+      "reso_2": 0.558,
+      "reso_3": 0.564
+     },
+     "panel_2": {
+      "reso_1": 0.473,
+      "reso_2": 0.575,
+      "reso_3": 0.615
+     }
+    }
+   },
+   {
+    "time_norm": 0.866667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.329,
+      "reso_2": 0.557,
+      "reso_3": 0.567
+     },
+     "panel_2": {
+      "reso_1": 0.47,
+      "reso_2": 0.579,
+      "reso_3": 0.615
+     }
+    }
+   },
+   {
+    "time_norm": 0.9,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.328,
+      "reso_2": 0.554,
+      "reso_3": 0.572
+     },
+     "panel_2": {
+      "reso_1": 0.466,
+      "reso_2": 0.581,
+      "reso_3": 0.618
+     }
+    }
+   },
+   {
+    "time_norm": 0.933333,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.329,
+      "reso_2": 0.549,
+      "reso_3": 0.579
+     },
+     "panel_2": {
+      "reso_1": 0.46,
+      "reso_2": 0.58,
+      "reso_3": 0.623
+     }
+    }
+   },
+   {
+    "time_norm": 0.966667,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.332,
+      "reso_2": 0.542,
+      "reso_3": 0.588
+     },
+     "panel_2": {
+      "reso_1": 0.453,
+      "reso_2": 0.577,
+      "reso_3": 0.63
+     }
+    }
+   },
+   {
+    "time_norm": 1.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.336,
+      "reso_2": 0.534,
+      "reso_3": 0.598
+     },
+     "panel_2": {
+      "reso_1": 0.445,
+      "reso_2": 0.572,
+      "reso_3": 0.639
+     }
+    }
+   }
+  ],
+  "audition_notes": [
+   {
+    "time_norm": 0.016667,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.933333,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   }
+  ],
+  "release_notes_at_end": true
+ }
+}

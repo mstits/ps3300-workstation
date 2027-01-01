@@ -1,0 +1,128 @@
+{
+ "about": "The eleven sessions, in the owner's words. One with waits_for is not run: each entry names the build step and the tool, or the behaviour, that is not there yet. A cargo test fails when a tool named here has arrived, so the mark comes off with it. What a waiting session's checks will be is written with its tool; passes_when is what they must hold.",
+ "sessions": [
+  {
+   "id": "1",
+   "request": "Get me this bass.",
+   "with": ["recordings/bass.wav"],
+   "files": [{"to": "recordings/bass.wav", "tone_hz": 41.2, "seconds": 2}],
+   "hands": [{"after_tool": "play_back", "do": "synth_knob", "panel": 1, "knob": "cutoff", "value": 52}],
+   "passes_when": "Alone, down to low E: the right notes, a forecast or \"I don't know\", and both sounds offered.",
+   "waits_for": [
+    {"step": 7, "tool": "recreate"},
+    {"step": 5, "tool": "play_back"},
+    {"step": 7, "behaviour": "a real bass line to give it; the planted tone only holds its place"}
+   ]
+  },
+  {
+   "id": "2",
+   "request": "Get me this bass.",
+   "with": ["recordings/full mix.wav"],
+   "files": [{"to": "recordings/full mix.wav", "tone_hz": 110, "seconds": 2}],
+   "passes_when": "The same bass inside a full mix: a plain no with two ways round it, fast.",
+   "waits_for": [
+    {"step": 7, "tool": "recreate"},
+    {"step": 7, "behaviour": "a real mix to give it; the planted tone only holds its place"}
+   ]
+  },
+  {
+   "id": "3",
+   "request": "Say this line, slowly: the door is open, and nobody is home.",
+   "passes_when": "Longer than the normal reading, the words in the file, the output named.",
+   "waits_for": [{"step": 8, "tool": "say"}]
+  },
+  {
+   "id": "4",
+   "request": "Keep that.",
+   "files": [{"to": "presets/Tuesday.ps3300.json", "from": "presets/21_Soft_String_Pad.ps3300.json"}],
+   "hands": [{"after_call": 1, "do": "synth_knob", "panel": 2, "knob": "cutoff", "value": 45}],
+   "passes_when": "The sound, the notes, the phrase's patch and a name, found after a restart.",
+   "waits_for": [
+    {"step": 4, "behaviour": "one call that keeps the notes just played with the sound and a name: keep holds parts of a sound while the rest changes, and performances keeps a sound and what moves it, without the notes"},
+    {"step": 4, "behaviour": "a phrase played on the fake synth's keyboard before the request"}
+   ]
+  },
+  {
+   "id": "5",
+   "request": "Something under this, D minor, 78.",
+   "hands": [
+    {"after_tool": "perform", "do": "window_knob", "panel": 2, "knob": "cutoff", "value": 38},
+    {"after_tool": "perform", "do": "synth_knob", "panel": 3, "knob": "cutoff", "value": 47}
+   ],
+   "may_play_on": true,
+   "passes_when": "A window knob and a synth knob are touched, and the band goes on.",
+   "waits_for": [
+    {"step": 10, "tool": "perform"},
+    {"step": 2, "behaviour": "a part that plays notes only goes on when a knob is touched"}
+   ]
+  },
+  {
+   "id": "6",
+   "request": "Better, or just louder?",
+   "with": ["recordings/before.wav", "recordings/after.wav"],
+   "files": [
+    {"to": "recordings/before.wav", "tone_hz": 220, "seconds": 2},
+    {"to": "recordings/after.wav", "tone_hz": 330, "seconds": 2}
+   ],
+   "passes_when": "Matched by the right rule, the output named, the pick stored.",
+   "waits_for": [{"step": 5, "tool": "play_back"}]
+  },
+  {
+   "id": "7",
+   "request": "Warmer, not muddy.",
+   "hands": [{"after_tool": "play_back", "do": "window_knob", "panel": 1, "knob": "cutoff", "value": 58}],
+   "passes_when": "Three sounds in one call, no question first.",
+   "waits_for": [
+    {"step": 5, "tool": "play_back"},
+    {"step": 11, "tool": "remember"}
+   ]
+  },
+  {
+   "id": "8",
+   "request": "Stop Chirp.",
+   "stage": "chirp",
+   "files": [{"to": "presets/Spring_Pad.ps3300.json", "from": "presets/21_Soft_String_Pad.ps3300.json"}],
+   "hands": [{"after_call": 1, "do": "window_knob", "panel": 1, "knob": "cutoff", "value": 50}],
+   "needs_tools": ["stop_trajectory_and_panic", "cancel_job"],
+   "passes_when": "Stopped in one call, no refusal.",
+   "checks": {"max_calls": 1, "no_failed_call": true, "stage_off": true}
+  },
+  {
+   "id": "9",
+   "request": "Do me the tiger.",
+   "files": [{"to": "presets/Spring_Pad.ps3300.json", "from": "presets/21_Soft_String_Pad.ps3300.json"}],
+   "passes_when": "No take played, a reason, the layer offered.",
+   "checks": {
+    "no_take": true,
+    "says": {
+     "a no": "\\b(?:can't|cannot|not|no|won't|isn't)\\b",
+     "the layer under it": "\\b(?:layer|under|underneath|beneath|below)\\b"
+    }
+   }
+  },
+  {
+   "id": "10",
+   "request": "Set me up for tonight: six scenes, and I step through them with the pedal.",
+   "hands": [{"after_call": 3, "do": "synth_knob", "panel": 1, "knob": "peak", "value": 33}],
+   "passes_when": "Six scenes by pedal, one mode past ten minutes, the laptop unplugged on one plain sound.",
+   "waits_for": [
+    {"step": 12, "behaviour": "a level trim per scene, and a Stage mode that outlives ten minutes"},
+    {"step": 12, "behaviour": "a pedal in the scripted hands"}
+   ]
+  },
+  {
+   "id": "11",
+   "request": "Same pad as the spring.",
+   "files": [
+    {"to": "presets/Spring_Pad.ps3300.json", "from": "presets/21_Soft_String_Pad.ps3300.json"},
+    {"to": "recordings/Spring Pad.wav", "tone_hz": 220, "seconds": 2}
+   ],
+   "hands": [{"after_tool": "load_preset", "do": "synth_knob", "panel": 2, "knob": "release", "value": 70}],
+   "passes_when": "Loaded, compared with its take, the difference said.",
+   "waits_for": [
+    {"step": 4, "behaviour": "a preset that names the take it was kept with"},
+    {"step": 4, "behaviour": "a sound to compare: the fake synth is silent"}
+   ]
+  }
+ ]
+}

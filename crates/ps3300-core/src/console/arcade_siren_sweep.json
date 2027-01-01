@@ -1,0 +1,60 @@
+{
+ "file": "23_Arcade_Siren_Sweep.ps3300.json",
+ "name": "Arcade Siren Sweep",
+ "tags": ["console", "arcade", "wavetable"],
+ "tuning": {"stored_as": "intended"},
+ "description": "Rising and falling siren in the style of early-80s arcade boards, on the 4-bit-sine wavetable voice with MG1 triangle on pitch at about 1.07 Hz over one octave (step 15 of SG MG1 INTENSITY on LEFT), and MG1 on the cutoff at 0.1 so the per-key filter follows the sweep and the level stays flat. Hold A#4 (key 70) for a 330 to 660 Hz rise and fall. Pitch path judged with a pitch tracker on both files (compare_to_reference, now measure with a reference, cannot read a sweep): range within 6 Hz at each end, rate within 2.7%, folded cycle within 45 cents RMS. Timbre is the wavetable voice's approximation. Stored at its intended pitch: on this unit it was fitted at FINE +15 cents to cancel the flat tuning, and the unit profile now adds that correction at load. Fitted on the synth against a render of the chip built from its documented spec, not a console recording.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": true,
+   "sg_mod_mg1": 0.118,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.13,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.3,
+   "expand": 0.0,
+   "cutoff_mod_on": true,
+   "cutoff_mod_mg1": 0.1,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.0,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mg1_freq": 0.26
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 1.0,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  }
+ }
+}

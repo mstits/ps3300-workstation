@@ -1,0 +1,544 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "G-Funk Gliding Whine Line",
+  "description": "An original gliding whine lead in the style of the portamento sine leads of early-1990s G-funk: a near-sine that slides between notes over 180 ms, with a slow vibrato that drops out during each glide and returns about 250 ms after it lands. CENTER only: a triangle at 4' with CUTOFF 0.2677, KBD FILTER BALANCE 0, PEAK and EXPAND 0, EM ATTACK 0.3465, SUSTAIN 1.0, RELEASE 0.5591, and vibrato from MG1 (triangle, 0.378, about 3.6 Hz) on pitch at depth 0.0236 (CC 3); CH2 0.8504, LEFT and RIGHT off. CENTER carries it because its depth pot gives 50 to 56 cents peak to peak at CC 3 (6 to 7 at CC 2), where LEFT jumps from 10 to 66 to 74 between CC 1 and 2 and RIGHT from 29 to 121 to 128 between CC 2 and 3. Play the line with play_trajectory; it runs 6.5 s at 92 BPM in two phrases, each on one held key (74, then 69) while the trajectory glides CENTER's COARSE through +7, +5, +3 and back and lifts the vibrato during each glide. The trajectory ends with the vibrato restored, so keys 72 to 84 played afterwards give the held lead, without glides. Measured against the reference: the line over five takes has 94.1 to 100% of pitched frames within half a semitone, pitch RMS 0.19 to 0.25 semitones (mean -0.11 to -0.17, this unit's tuning), level path RMS 2.7 to 3.1 dB; the D5 to A5 glide reads MIDI 75.8 to 76.5, 78.5 to 78.9 and 80.5 to 80.7 at 25, 75 and 150 ms against 75.7, 78.5 and 80.8. Held C5, E5, G5 and C6 over four takes: harmonic error 5.4 dB over h2 to h8 (5.4 to 5.5 per note), h3 within 1.3 dB, h5 to h8 within 0.3 to 5.4 dB; vibrato 3.6 Hz on every note, 50 to 56 cents peak to peak against 42; attack 20 to 30 ms against 30; release 230 to 290 ms to -40 dB against a designed 200. What the synth cannot do here: the triangle carries a 2nd harmonic 12 to 13 dB under the fundamental, so h2 sits 12.6 to 13.7 dB and h4 8.9 to 10.9 dB over the target's small even series, and no cutoff clears it without losing h3; the vibrato depth has no step between 42 and 56 cents peak to peak on any panel; and keys played at the synth do not glide, so the glides live in the trajectory. Fitted on the synth against a render of a written target, not a recording of the original.",
+  "category": "Trajectory",
+  "tags": [
+    "g-funk",
+    "lead",
+    "portamento",
+    "sine-lead",
+    "vibrato"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "triangle",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.26771653,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.3464567,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.5590551,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.37795275,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "triangle",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": true,
+        "sg_mod_mg1": 0.023622047,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.26771653,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.3464567,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.5590551,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.37795275,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "triangle",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.26771653,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.3464567,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.5590551,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": false,
+      "ch2_on": true,
+      "ch3_on": false,
+      "ch1_volume": 0.0,
+      "ch2_volume": 0.8503937,
+      "ch3_volume": 0.0,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "G-funk gliding whine line",
+    "duration_ms": 6517,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.076718,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.115077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.138092,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.17525,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.176784,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.204403,
+        "easing": "ease_out_quad",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 7.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.242762,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 7.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.265777,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 7.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.32535,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 7.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.326884,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 7.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.354503,
+        "easing": "ease_out_quad",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 5.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.375383,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 5.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.376917,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 5.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.404536,
+        "easing": "ease_out_quad",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.442895,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.46591,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.509205,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.51074,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.527017,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.575516,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.577051,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.604669,
+        "easing": "ease_out_quad",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.643028,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.666043,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.675583,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.677117,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 3.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.704736,
+        "easing": "ease_out_quad",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 5.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.743094,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 5.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.76611,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 5.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.909472,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 5.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      },
+      {
+        "time_norm": 0.911006,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 1.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.023622
+          }
+        }
+      }
+    ],
+    "audition_notes": [
+      {
+        "time_norm": 0.076718,
+        "notes": [
+          74
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.476984,
+        "notes": [
+          74
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.527017,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.87725,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "release"
+      }
+    ],
+    "release_notes_at_end": true
+  }
+}

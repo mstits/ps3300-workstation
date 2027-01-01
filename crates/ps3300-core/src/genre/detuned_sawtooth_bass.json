@@ -1,0 +1,75 @@
+{
+ "file": "30_Detuned_Sawtooth_Bass.ps3300.json",
+ "name": "Detuned Sawtooth Bass",
+ "category": "Bass",
+ "tags": [
+  "techno",
+  "bass",
+  "detuned-saw",
+  "beating"
+ ],
+ "description": "Slowly beating sawtooth bass in the style of late-80s Detroit techno: LEFT and CENTER sawtooth at 16', FINE -7.8 / +7.9 cents so the two lines beat slowly, CUTOFF 0.12, SUSTAIN 0.9, RELEASE 0.2; RIGHT is off. Keys 52 to 60 sound E1 to C2; hold notes for a bar or more to hear the beating roll through the harmonics. Measured against the render: one line alone scores 6.6 dB (LEFT) and 6.7 dB (CENTER) on h2 to h8, both lines together 5.9 to 7.0 dB against the two-line render, over keys 52, 55, 57 and 60. On a 4 s E1 the beat runs at 0.38, 0.76, 1.16, 1.56, 1.96 and 2.34 Hz on h1 to h6 against the render's 0.36, 0.78, 1.12, 1.54, 1.88 and 2.30 Hz, level path RMS 4.4 dB (4.0 dB as stored, untrimmed); that take trimmed FINE for this unit's drift so the lines sounded at -8 and +8 cents, and without the trim this unit's panels landed 5 to 24 cents apart depending on the key, with E1 only 5 cents apart, so on this unit E1 beats far slower than intended. What the synth cannot do here: on this input the fundamental reads 6 to 8 dB low between 41 and 65 Hz (even an open sawtooth reads h2 level with h1), so with one line h2 and h3 sit 7 to 9 dB above the render and h6 to h8 6 to 12 dB below; opening the filter to 0.145 or 0.2 scored worse (8.3 and 13.1 dB). Whether that low end is the synth's output or the audio input is not known. Ring modulation is not attempted. Fitted on the synth against a render of a phase-distortion synth model, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "sawtooth",
+   "sg_pwm_intensity": 0.5,
+   "coarse_semitones": 0.0,
+   "scale": "ft16",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.12,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 0.9,
+   "em_release": 0.2,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "fine_cents": 0.0
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": false,
+   "ch1_volume": 0.7,
+   "ch2_volume": 0.7,
+   "ch3_volume": 0.0
+  },
+  "panel_1": {
+   "fine_cents": -8.0
+  },
+  "panel_2": {
+   "fine_cents": 8.0
+  },
+  "panel_3": {
+   "fine_cents": 0.0
+  }
+ }
+}

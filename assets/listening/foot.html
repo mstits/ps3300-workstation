@@ -1,0 +1,121 @@
+<script>
+const clearCue = new Map();
+const playingLabel = document.querySelector('[data-playing]');
+let activePlayer;
+function showPlayer(player) {
+  activePlayer?.closest('article').classList.remove('playing');
+  activePlayer = player;
+  player?.closest('article').classList.add('playing');
+  if (playingLabel) playingLabel.textContent = player?.getAttribute('aria-label') || 'Ready';
+}
+function pausePlayer(player) {
+  // The browser can deliver pause after a new selection or Stop.
+  clearCue.get(player)?.();
+  player.pause();
+  if (activePlayer === player) showPlayer(null);
+}
+function pauseOthers(keep) {
+  for (const player of document.querySelectorAll('audio')) {
+    if (player !== keep) pausePlayer(player);
+  }
+}
+document.addEventListener('play', e => {
+  if (e.target.paused) return;
+  // A later native play may already be queued. Pausing every other player
+  // here would silence that newer selection before its event can arrive.
+  if (activePlayer && activePlayer !== e.target) pausePlayer(activePlayer);
+  showPlayer(e.target);
+}, true);
+document.addEventListener('pause', e => {
+  if (e.target.paused && e.target === activePlayer) showPlayer(null);
+}, true);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') pauseOthers();
+});
+window.addEventListener('pagehide', () => pauseOthers());
+// A new comparison can leave the last playing transport far off screen.
+document.addEventListener('click', e => {
+  if (e.target.closest('a[href^="#"]')) pauseOthers();
+});
+window.addEventListener('hashchange', () => pauseOthers());
+for (const stop of document.querySelectorAll('[data-stop]')) stop.addEventListener('click', () => pauseOthers());
+for (const card of document.querySelectorAll('article')) {
+  const buttons = card.querySelectorAll('button[data-start]');
+  const player = card.querySelector('audio');
+  const status = card.querySelector('[role=status]');
+  // Native controls can fail without a cue or a pending play promise.
+  player.addEventListener('error', () => {
+    if (!player.error) return;
+    clearCue.get(player)?.();
+    player.pause();
+    status.textContent = 'Cannot play this WAV. Check the original file and reload the page.';
+  });
+  if (!buttons.length) continue;
+  // One boundary per player, including when a second cue interrupts the first.
+  let excerpt;
+  let stopTimer;
+  const clear = () => {
+    clearTimeout(stopTimer);
+    if (excerpt) excerpt.button.removeAttribute('aria-current');
+    excerpt = null;
+  };
+  clearCue.set(player, clear);
+  const check = () => {
+    clearTimeout(stopTimer);
+    if (!excerpt || excerpt.end === null || player.paused || player.seeking || !player.playbackRate) return;
+    const left = (excerpt.end - player.currentTime) / player.playbackRate;
+    if (left <= 0) player.pause();
+    else stopTimer = setTimeout(check, Math.max(8, left * 1000));
+  };
+  player.addEventListener('pause', () => { if (player.paused) clear(); });
+  for (const event of ['playing', 'seeked', 'ratechange', 'timeupdate']) player.addEventListener(event, check);
+  // The local file can change after the page is saved. Check once the
+  // duration is known, including later clicks that won't reload metadata.
+  const canStart = ({start, end}) => {
+    if (player.error || !Number.isFinite(player.duration)) return true;
+    if (start >= player.duration) {
+      status.textContent = 'The cue is past the end of this file.';
+      return false;
+    }
+    // Allow for rounding of the WAV duration to milliseconds.
+    status.textContent = end > player.duration + 0.001
+      ? 'This file ends before the cue finishes. Try an earlier section.' : '';
+    return true;
+  };
+  player.addEventListener('loadedmetadata', () => {
+    if (excerpt && !canStart(excerpt)) {
+      clear();
+      player.pause();
+    }
+  });
+  for (const button of buttons) {
+    const start = Number(button.dataset.start);
+    const end = button.hasAttribute('data-seconds') ? start + Number(button.dataset.seconds) : null;
+    button.addEventListener('click', () => {
+      status.textContent = '';
+      const cue = {button, start, end};
+      if (!canStart(cue)) {
+        // A rejected shortcut still replaces the previous selection, even on this take.
+        pauseOthers();
+        return;
+      }
+      pauseOthers(player);
+      clear();
+      excerpt = cue;
+      button.setAttribute('aria-current', 'true');
+      // Retry a failed link only on request. Reload also cancels a stuck seek.
+      if (player.error || player.seeking) {
+        const rate = player.playbackRate;
+        player.load();
+        player.playbackRate = rate;
+      }
+      player.currentTime = start;
+      player.play().catch(error => {
+        if (excerpt !== cue) return;
+        clear();
+        if (!player.error && error.name !== 'AbortError') status.textContent = 'Try the player controls below.';
+      });
+    });
+  }
+}
+</script></body></html>

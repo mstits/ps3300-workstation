@@ -1,0 +1,250 @@
+{
+ "file": "13_Rising_Pulse_Sweep_Trajectory.json",
+ "name": "Rising Pulse Sweep",
+ "tags": ["console", "8-bit", "pulse"],
+ "tuning": {"stored_as": "intended"},
+ "description": "An original short upward pitch-sweep gesture on an 8-bit console's pulse at 25% duty, in the manner of its hardware sweep. Trajectory on the RIGHT panel: REC 2, key 62 held 190 ms, COARSE glides linearly from -6.4 to +6.0 semitones over 180 ms (MIDI 55.6 to 68), and CH3 volume ramps 0.85 to 0.28 for the chip's linear volume decay. Two sweeps 1 s apart. Measured: pitch within 0.29 to 0.33 semitone RMS of the chip render, 92% of frames within half a semitone; level within 1.3 to 1.7 dB RMS. The chip rises in 1.1-semitone steps at 60 Hz; this glide is smooth (a stepped version jittered on the 100 Hz trajectory worker and fit worse). The timbre is the measured 25% lead's (within 0.31 dB); the sweep itself was judged by pitch and level path, which compare_to_reference (now measure with a reference) cannot read. Stored at its intended pitch: it was fitted at FINE 0 with this unit's flat tuning left in, and the unit profile now adds the correction at load. Fitted on the synth against a render of the chip built from its documented spec, not a console recording.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "rectangle_2",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 1.0,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.0,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": false,
+   "ch2_on": false,
+   "ch3_on": true,
+   "ch1_volume": 0.0,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.85
+  }
+ },
+ "trajectory": {
+  "name": "Rising Pulse Sweep",
+  "duration_ms": 2300,
+  "keyframes": [
+   {
+    "time_norm": 0.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -6.4
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.217391,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -6.4
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       62
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.295652,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 6.0
+     },
+     "mixer": {
+      "ch3_volume": 0.31
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.3,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 6.0
+     },
+     "mixer": {
+      "ch3_volume": 0.28
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       62
+      ],
+      "velocity": 100,
+      "action": "release"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.391304,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 6.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.413043,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -6.4
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.652174,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -6.4
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       62
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.730435,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 6.0
+     },
+     "mixer": {
+      "ch3_volume": 0.31
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.734783,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 6.0
+     },
+     "mixer": {
+      "ch3_volume": 0.28
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       62
+      ],
+      "velocity": 100,
+      "action": "release"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.826087,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 6.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.847826,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -6.4
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 1.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -6.4
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": []
+   }
+  ],
+  "release_notes_at_end": true
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "file": "46_Baroque_Ladder_Harpsichord.ps3300.json",
+ "name": "Baroque Ladder Harpsichord",
+ "category": "Keys",
+ "tags": [
+  "baroque",
+  "harpsichord",
+  "pluck",
+  "ladder-filter"
+ ],
+ "description": "Synthesizer harpsichord for baroque counterpoint: 25% pulses (REC 2) as two registers, LEFT at 8' and CENTER at 4' 3.2 cents sharp and about 6 dB down, CUTOFF 0.75 with EXPAND 0.75 so the falling envelope darkens each note, attack 0, DECAY 0.66, SUSTAIN 0. Play keys 60 to 79 (the 8' register sounds an octave lower). Measured on keys 60, 67, 72 and 79 over two takes: over the first 0.4 s, harmonic_err_db 5.1 to 5.4, and most h2 to h7 cells sit within 4.5 dB of the target; the largest misses are key 79 h5 at -10.7 to -11.5 dB, key 79 h6 and h7 at -6 to -7 dB, and key 60 h2 at -3.4 to -9.9 dB. From 0.4 to 0.8 s it is 8.5 to 8.6, with h6 and h7 4 to 16 dB brighter than the target. The synth's decay shortens up the keyboard where the target's does not: the level 0.4 to 0.8 s after the pluck reads about -18 to -21 / -28 to -31 / -36 to -38 / -55 to -57 dB re peak on keys 60 / 67 / 72 / 79 against -23 to -27 dB on every key, so the bass rings longer and the top notes are short. The h8 null of an exact 25% pulse is out of reach: REC 2 carries h8 at -21 to -30 dB against -41 to -67. Fitted on the synth against a render of a written patch target through a transistor ladder filter model, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "rectangle_2",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft8",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.75,
+   "peak": 0.2,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.75,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 0.66,
+   "em_sustain": 0.0,
+   "em_release": 0.55,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "scale": "ft8"
+  },
+  "panel_2": {
+   "scale": "ft4",
+   "fine_cents": 3.0
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": false,
+   "ch1_volume": 0.65,
+   "ch2_volume": 0.44,
+   "ch3_volume": 0.0
+  }
+ }
+}

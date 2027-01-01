@@ -1,0 +1,60 @@
+{
+ "file": "17_Soft_Wavering_Lead.ps3300.json",
+ "name": "Soft Wavering Lead",
+ "tags": ["console", "handheld", "wavetable"],
+ "tuning": {"stored_as": "intended"},
+ "description": "The soft lead of an 8-bit handheld console: its wave channel playing a 4-bit sine table at full level. LEFT panel only: triangle at 4', CUTOFF 0.13, KBD FILTER BALANCE -0.5 (the filtered-triangle sine). MG1 rectangle at 0.41 (4.9 Hz), depth step 1/127 (about 15 cents peak to peak), for the engine's square vibrato. h3 to h6 and h8 sit within about 3 dB of a render of the chip; the synth's h2 is 7 to 11 dB high (triangle skew) and the table's h7 line (-32 dB) is missing. Stored at its intended pitch: it was fitted at FINE 0 with this unit's flat tuning left in, and the unit profile now adds the correction at load. Fitted on the synth against a render of the chip built from its documented spec, not a console recording.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": true,
+   "sg_mod_mg1": 0.007874,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.13,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.5,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.0,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "rectangle",
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "mg1_freq": 0.41
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 0.85,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  }
+ }
+}

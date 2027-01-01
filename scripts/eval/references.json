@@ -1,0 +1,29 @@
+{
+ "format": "ps3300-eval-references",
+ "version": 2,
+ "made": "2026-12-31",
+ "paths": "source and wav are relative to the folder PS3300_EVAL_REFS names (default: recordings/references beside the repository folder). The audio stays there and is never committed.",
+ "sets": {
+  "control": {
+   "what": "PS-3300 takes of its saved presets, recorded through the same input as every take: whether the agent and the tools work",
+   "counts": true,
+   "rows": "to record (none yet): recording them needs the synth"
+  },
+  "peer": {
+   "what": "recordings of other synths",
+   "counts": true,
+   "rows": "none here: add rows for recordings of your own"
+  },
+  "reach": {
+   "what": "sound effects: where the synth ends",
+   "counts": true,
+   "rows": "none here: add rows for recordings of your own"
+  }
+ },
+ "texture_mode": "steady for a texture that goes on (rain, a noise bed, clicks at a rate), event for one with a shape in time (a hit, a crack, a growl); measure's texture.mode",
+ "synth_top_hz": {
+  "value": 6789,
+  "how": "key 96 at 2', COARSE +7, FINE +100, C TEMPERAMENT +50.8 read back: strongest partial 6789 Hz, peak -55 dBFS at mixer 0.3 (12 dB under the same key at 4'). COARSE +7 alone at 2': 6230 Hz. At 4' the same settings give 3396 and 3119 Hz."
+ },
+ "references": []
+}

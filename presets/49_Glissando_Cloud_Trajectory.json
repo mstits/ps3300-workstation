@@ -1,0 +1,611 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "Glissando Cloud",
+  "description": "A cloud of 18 sliding sawtooth voices, like a string section in slow glissando. The trajectory holds E4 to A4 (keys 64 to 69) on all three panels: the voices start packed in a 332-cent band, fan out to about 19 semitones by 6 s (LEFT down 7, RIGHT up 7, the pots pushing each panel's six voices apart), LEFT and RIGHT cross near 7.8 s, then fold back into the band and fade at 11.3 s. COARSE moves each panel and the 12 TEMPERAMENT pots move each key within 100 cents; FINE -6.3 and +6.3 on LEFT and RIGHT keep the packed voices beating. Works in either MIDI mode; play it with play_trajectory. Measured on six probe voices (E4 and A4 alone on each panel, the keys with the widest pot moves): 100% of 1417 tracked frames within 25 cents of the written paths, mean 2.4 cents, worst 14 cents, after aligning each take on its onset and removing each key's own drift; a later check of two of them (E4 on LEFT, A4 on RIGHT) read 100%, mean 2.3 and 3.3 cents, worst 11.5. The full cloud's level RMS against the reference is 3.6 to 4.4 dB over three takes, 2.6 to 3.1 dB before the release in the two later takes; the rest is the release, which still runs longer than the reference's (the take sits 8 to 10 dB over it from 11 to 12 s). Length 11.84 to 11.87 s against 11.66 s. The pots ran linear on this unit, so the paths are written in sounding cents with no scaling of negative values. What the synth cannot do here: more than 6 independent paths per panel, since the 6 keys of one panel share its COARSE; and this unit's drift (4 to 15 cents flat on these keys on the day) is not corrected in the patch. Fitted on the synth against a render of a written target, not a recording of a performance.",
+  "category": "Trajectory",
+  "tags": [
+    "avant-garde",
+    "experimental",
+    "glissando",
+    "cloud",
+    "microtonal",
+    "texture"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": -6.25,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.4488189,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.5984252,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.6692913,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          69.84127,
+          30.158731,
+          -9.375,
+          -45.3125,
+          -79.6875,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.4488189,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.5984252,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.6692913,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          69.84127,
+          30.158731,
+          -9.375,
+          -45.3125,
+          -79.6875,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 6.349207,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.4488189,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.5984252,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.6692913,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100.0,
+          69.84127,
+          30.158731,
+          -9.375,
+          -45.3125,
+          -79.6875,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": true,
+      "ch2_on": true,
+      "ch3_on": true,
+      "ch1_volume": 0.5511811,
+      "ch2_volume": 0.5511811,
+      "ch3_volume": 0.5511811,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "Glissando cloud",
+    "duration_ms": 12000,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "all_panels": {
+            "sg_waveform": "sawtooth",
+            "sg_pwm_intensity": 0.5,
+            "fine_cents": 0.0,
+            "coarse_semitones": 0.0,
+            "scale": "ft4",
+            "sg_mod_reverse": false,
+            "sg_mod_on": false,
+            "sg_mod_mg1": 0.0,
+            "sg_mod_ext": 0.0,
+            "cutoff": 0.45,
+            "peak": 0.0,
+            "kbd_filter_balance": 0.0,
+            "expand": 0.0,
+            "cutoff_mod_on": false,
+            "cutoff_mod_mg1": 0.0,
+            "cutoff_mod_ext": 0.0,
+            "em_attack": 0.6,
+            "em_decay": 1.0,
+            "em_sustain": 1.0,
+            "em_release": 0.67,
+            "kbd_volume_balance": 0.0,
+            "reso_intensity": 0.0,
+            "reso_mg2_mod_on": false,
+            "amp_mod": 0.0,
+            "amp_mod_on": false,
+            "mg1_waveform": "triangle",
+            "mg1_freq": 0.3,
+            "mg2_freq": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_1": {
+            "fine_cents": -5.9,
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_2": {
+            "fine_cents": 0.0,
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_3": {
+            "fine_cents": 5.9,
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "mixer": {
+            "ch1_on": true,
+            "ch2_on": true,
+            "ch3_on": true,
+            "ch1_volume": 0.55,
+            "ch2_volume": 0.55,
+            "ch3_volume": 0.55
+          }
+        },
+        "note_events": [
+          {
+            "notes": [
+              64,
+              65,
+              66,
+              67,
+              68,
+              69
+            ],
+            "velocity": 100,
+            "action": "hold"
+          }
+        ]
+      },
+      {
+        "time_norm": 0.15,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "time_norm": 0.5,
+        "easing": "ease_in_out_cubic",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -7.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -80.0,
+              -40.0,
+              0.0,
+              30.0,
+              60.0,
+              100.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -80.0,
+              -40.0,
+              0.0,
+              30.0,
+              60.0,
+              100.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_3": {
+            "coarse_semitones": 7.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              50.0,
+              0.0,
+              -30.0,
+              -60.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "time_norm": 0.8,
+        "easing": "ease_in_out_cubic",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 5.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -80.0,
+              -40.0,
+              0.0,
+              30.0,
+              60.0,
+              100.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              60.0,
+              0.0,
+              -40.0,
+              -70.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_3": {
+            "coarse_semitones": -5.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              -80.0,
+              -40.0,
+              0.0,
+              30.0,
+              60.0,
+              100.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "time_norm": 0.92,
+        "easing": "ease_in_out_cubic",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      {
+        "time_norm": 0.94,
+        "easing": "linear",
+        "patch_target": {},
+        "note_events": [
+          {
+            "notes": [
+              64,
+              65,
+              66,
+              67,
+              68,
+              69
+            ],
+            "velocity": 100,
+            "action": "release"
+          }
+        ]
+      },
+      {
+        "time_norm": 1.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              100.0,
+              70.0,
+              30.0,
+              -10.0,
+              -45.0,
+              -80.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    ],
+    "release_notes_at_end": true
+  }
+}

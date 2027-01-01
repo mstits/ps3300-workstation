@@ -1,0 +1,86 @@
+{
+ "file": "53_New_Age_Crystal_Chime.ps3300.json",
+ "name": "New Age Crystal Chime",
+ "category": "Keys",
+ "tags": [
+  "ambient",
+  "bell",
+  "fm",
+  "new-age",
+  "audio-rate-mg"
+ ],
+ "description": "Inharmonic glass bell in the style of 1980s new-age FM chimes, made with MG1 at audio rate on pitch: LEFT is the body, a triangle at 4' with MG1 0.8504 (about 425 Hz), SG MG1 intensity 0.063, CUTOFF 0.189, DECAY 0.8425; CENTER is the strike, a triangle at 2' with MG1 0.8031 (about 262 Hz), intensity 0.0394, CUTOFF 0.2598, DECAY 0.7638, at mixer 0.5039 against 0.748. SUSTAIN 0, RELEASE 0.7323, RIGHT off. Play single notes or sparse chords on keys 76 to 86 and let them ring. Measured on keys 76, 79, 84 and 86 over four takes of the final patch, lines in the first 0.5 s relative to the body carrier: body sidebands at the key -/+ 425 Hz read -11.0 to -16.1 and -16.7 to -25.4 dB against -14.0 to -19.2 and -14.1 to -19.2; the strike at twice the key reads -10.7 to -13.6 dB against -13.2 to -13.6, with its sidebands at -22.1 to -23.7 and -25.2 to -29.3 dB against -23.1 to -28.1 and -23.2 to -28.1. The strike's sidebands fall 8.6 dB or more by 1.0 to 1.5 s, as in the target. The level 1.5 s after the strike is 11.8 to 16.7 dB down against 12.1 to 12.3, and the release reaches -20 dB in 0.15 to 0.31 s against 0.32 s. Takes read the main lines within 0.3 dB of each other. What the synth cannot do here: the modulator rate is fixed in Hz, so the bell's ratios change with every key and keys whose pitch sits near an integer multiple of 425 Hz turn rough (not measured); the body runs 16 to 33 cents sharp against the target's 9, from the FM's own pitch shift; LEFT's skewed triangle adds its 2nd harmonic with sidebands (the 2x line stays at -20.4 to -21.5 dB after 1 s against -25.0 to -25.4, and a line at 2x the key minus 425 Hz sits at -22.7 to -24.7 dB where the target has none), and MG1 leaks at -34 to -37 dB. compare_to_reference (now measure with a reference) scores it 11.0 to 11.5 dB on 9 to 10 cells because the target has nulls at h3 to h8; judge it by the lines. Fitted on the synth against a render of a written target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": true,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.2205,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 0.8031,
+   "em_sustain": 0.0,
+   "em_release": 0.7323,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_1": 0.2992,
+   "reso_2": 0.5039,
+   "reso_3": 0.7008,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.2992,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "mg1_freq": 0.8504,
+   "sg_mod_mg1": 0.063,
+   "em_decay": 0.8425,
+   "cutoff": 0.189
+  },
+  "panel_2": {
+   "scale": "ft2",
+   "mg1_freq": 0.8031,
+   "sg_mod_mg1": 0.0394,
+   "em_decay": 0.7638,
+   "cutoff": 0.2598
+  },
+  "panel_3": {
+   "sg_mod_on": false
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": false,
+   "ch1_volume": 0.748,
+   "ch2_volume": 0.5039,
+   "ch3_volume": 0.0
+  }
+ }
+}

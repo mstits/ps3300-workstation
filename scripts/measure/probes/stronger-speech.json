@@ -1,0 +1,29 @@
+{
+  "description": "LEFT follows pitch and lower vowels. CENTER follows the strongest upper voice tone. RIGHT tracks high-band brightness using measured resonator curves.",
+  "name": "Stronger speech",
+  "rules": [
+    {"hysteresis_steps":1,"id":"p1_f1_1","input":"voice_f1_hz","map":{"kind":"follow","scale":0.85},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[1]}},
+    {"hysteresis_steps":1,"id":"p1_f1_2","input":"voice_f1_hz","map":{"kind":"follow","scale":1},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[1]}},
+    {"hysteresis_steps":1,"id":"p1_f1_3","input":"voice_f1_hz","map":{"kind":"follow","scale":1.18},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[1]}},
+    {"hysteresis_steps":1,"id":"r2_1","input":"voice_upper_peak_hz","map":{"kind":"follow","scale":0.97},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[2]}},
+    {"hysteresis_steps":1,"id":"r2_2","input":"voice_upper_peak_hz","map":{"kind":"follow","scale":1},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[2]}},
+    {"hysteresis_steps":1,"id":"r2_3","input":"voice_upper_peak_hz","map":{"kind":"follow","scale":1.03},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[2]}},
+    {"hysteresis_steps":2,"id":"p3_hiss_1","input":"voice_hf_centroid_hz","map":{"kind":"follow","scale":1.29},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[3]}},
+    {"hysteresis_steps":2,"id":"p3_hiss_2","input":"voice_hf_centroid_hz","map":{"kind":"follow","scale":1.2},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[3]}},
+    {"hysteresis_steps":2,"id":"p3_hiss_3","input":"voice_hf_centroid_hz","map":{"kind":"follow","scale":1.11},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[3]}},
+    {"band_hz":[100,900],"duck":{"attack_ms":5,"from":[-34,-30],"input":"voice_consonant_own_db","release_ms":25},"hysteresis_steps":2,"id":"p1_level","input":"voice_band_own_db","map":{"from":[-30,-4],"kind":"linear","to":[0,0.47244094488188976]},"max_rate_hz":100,"smoothing_ms":5,"target":{"field":"ch_volume","panels":[1]}},
+    {"band_hz":[900,3000],"duck":{"attack_ms":5,"from":[-34,-30],"input":"voice_consonant_own_db","release_ms":25},"hysteresis_steps":2,"id":"p2_level","input":"voice_band_own_db","map":{"from":[-44,-14],"kind":"linear","to":[0,0.33070866141732286]},"max_rate_hz":100,"smoothing_ms":5,"target":{"field":"ch_volume","panels":[2]}},
+    {"hysteresis_steps":1,"id":"air","input":"voice_band_own_db","map":{"from":[-39,-18],"kind":"linear","to":[0,0.2125984251968504]},"max_rate_hz":100,"smoothing_ms":2,"target":{"field":"ch_volume","panels":[3]},"band_hz":[3000,7900],"duck":{"input":"voice_level_dbfs","from":[-33,-20],"attack_ms":2,"release_ms":10}},
+    {"hysteresis_steps":1,"id":"vibrato","input":"voice_pitch_off_cents","map":{"from":[-100,100],"kind":"linear","to":[-100,100]},"max_rate_hz":100,"smoothing_ms":10,"target":{"field":"fine_cents","panels":[1,2]}}
+  ],
+  "setup": {
+    "all_panels": {"amp_mod_on":false,"coarse_semitones":0,"cutoff_mod_on":false,"em_attack":0,"em_decay":1,"em_release":0.1,"em_sustain":1,"expand":0,"kbd_filter_balance":0,"peak":0,"reso_intensity":0.8,"reso_mg2_mod_on":false,"scale":"ft8","sg_mod_on":false,"sg_waveform":"sawtooth"},
+    "mixer": {"ch1_on":true,"ch1_volume":0,"ch2_on":true,"ch2_volume":0,"ch3_on":true,"ch3_volume":0},
+    "panel_3": {"cutoff":1,"mg1_freq":1,"mg1_waveform":"pink_noise","reso_intensity":0.74,"scale":"ft2","sg_mod_mg1":0.07,"sg_mod_on":true,"sg_waveform":"sawtooth","coarse_semitones":6},
+    "panel_1": {"cutoff":0.23,"sg_waveform":"sawtooth","reso_intensity":0.74},
+    "panel_2": {"sg_waveform":"sawtooth","scale":"ft8","cutoff":0.53,"mg1_freq":1,"mg1_waveform":"pink_noise","sg_mod_mg1":0,"sg_mod_on":false,"reso_intensity":0.92}
+  },
+  "sung_notes": {"centre_ms":0,"change_cents":150,"change_ms":20,"keys_first_ms":500,"on_level_dbfs":-56,"ornament_ms":0,"transpose_semitones":12,"voices":[{"panel":1,"semitones":0},{"panel":2,"semitones":0}],"release_ms":75,"onset_ms":15},
+  "switches": [{"id":"articulation","input":"voice_level_dbfs","smoothing_ms":0,"on_at":-74,"off_at":-90,"hold_ms":0,"quiet_ms":35,"notes":{"keys":[84,86,89,91,94],"panel":3,"velocity":44}}],
+  "voice_gate_dbfs": -54
+}

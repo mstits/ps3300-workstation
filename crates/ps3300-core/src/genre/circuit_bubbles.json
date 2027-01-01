@@ -1,0 +1,2442 @@
+{
+ "file": "61_Circuit_Bubbles_Trajectory.json",
+ "name": "Circuit Bubbles",
+ "category": "Trajectory",
+ "tags": [
+  "avant-garde",
+  "experimental",
+  "audio-rate-fm",
+  "sample-and-hold",
+  "resonator"
+ ],
+ "description": "A bubbling, burbling circuit in the style of 1950s film electronics: a triangle carrier frequency-modulated by MG1 at audio rate, with the three resonator bands jumping to new random places ten times a second. LEFT alone, triangle at 4' on key 60, sg_mod_on with SG MG1 INTENSITY 0.118, MG1 triangle, CUTOFF 0.598, PEAK 0.299, INT 0.850, EM attack 0.197, decay 1.0, sustain 0.898, release 0.677, mixer 0.898. The trajectory holds key 60 for 6 s while MG1 FREQUENCY glides 0.740 to 0.843, down to 0.701 and back up to 0.780 (about 93 to 390 Hz), COARSE rises 4 semitones and returns, then dives 7, and the bands step every 100 ms on a fixed seed (reso_1 0.402 to 0.614, reso_2 0.559 to 0.780, reso_3 0.717 to 0.898). The trajectory does not restore the start patch: it leaves LEFT at COARSE -7, MG1 FREQUENCY 0.780 and the bands at 0.606, 0.756 and 0.780, so keys played afterwards sound a fifth low with a faster FM until the preset is reloaded. Measured in four takes: the sideband spacing follows the MG1 path (137.6 to 138.4 Hz at 0.740 against 134.4, 93.1 to 93.8 at 0.701 against 92.7, 389 to 392 at the top against 379 to 385); the first sideband pair reads -5.3 to -12.3 dB under the carrier against -7.1 to -11.7, so the low-rate depth holds at audio rate within about 2 dB; per-step spectral shape in third-octave bands within 2.6 to 2.8 dB of the target (median); step levels within 0.75 to 0.77 dB RMS (correlation 0.78 to 0.79). The carrier sits at 273.2 to 274.8 Hz against the target's 266.6, 42 to 52 cents sharp. With the FM off the same key reads 260.2 Hz, so the FM pulls the mean pitch up more on the synth than in the written law; it is left as the synth plays it. What the synth cannot do here: a free-running sample and hold without cords (the steps repeat with the trajectory), MG1 moves in 7-bit steps of about 8% of rate, so the glides step audibly, and COARSE moves in 0.11-semitone steps. Fitted on the synth against a render of a written target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": true,
+   "sg_mod_mg1": 0.1181,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.5984,
+   "peak": 0.2992,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.1969,
+   "em_decay": 1.0,
+   "em_sustain": 0.8976,
+   "em_release": 0.6772,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.8504,
+   "reso_1": 0.4252,
+   "reso_2": 0.6378,
+   "reso_3": 0.7402,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.7402,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 0.8976,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  },
+  "panel_1": {
+   "mg1_freq": 0.7402,
+   "coarse_semitones": 0.0,
+   "reso_1": 0.4252,
+   "reso_2": 0.6378,
+   "reso_3": 0.7402
+  }
+ },
+ "trajectory": {
+  "name": "Circuit bubbles",
+  "duration_ms": 7100,
+  "keyframes": [
+   {
+    "time_norm": 0.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4252,
+      "reso_2": 0.6378,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.077465,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4252,
+      "reso_2": 0.6378,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.083099,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4252,
+      "reso_2": 0.6378,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.084507,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5984,
+      "reso_2": 0.7008,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.091549,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5984,
+      "reso_2": 0.7008,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.097183,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5984,
+      "reso_2": 0.7008,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.098592,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5591,
+      "reso_2": 0.6457,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.105634,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5591,
+      "reso_2": 0.6457,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.111268,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5591,
+      "reso_2": 0.6457,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.112676,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.6142,
+      "reso_2": 0.6772,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.119718,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.6142,
+      "reso_2": 0.6772,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.125352,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.6142,
+      "reso_2": 0.6772,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.126761,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5669,
+      "reso_2": 0.7087,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.133803,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5669,
+      "reso_2": 0.7087,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.139437,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5669,
+      "reso_2": 0.7087,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.140845,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4961,
+      "reso_2": 0.7087,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.147887,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4961,
+      "reso_2": 0.7087,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.153521,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4961,
+      "reso_2": 0.7087,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.15493,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5197,
+      "reso_2": 0.7638,
+      "reso_3": 0.7559
+     }
+    }
+   },
+   {
+    "time_norm": 0.161972,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5197,
+      "reso_2": 0.7638,
+      "reso_3": 0.7559
+     }
+    }
+   },
+   {
+    "time_norm": 0.167606,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5197,
+      "reso_2": 0.7638,
+      "reso_3": 0.7559
+     }
+    }
+   },
+   {
+    "time_norm": 0.169014,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4173,
+      "reso_2": 0.685,
+      "reso_3": 0.8661
+     }
+    }
+   },
+   {
+    "time_norm": 0.176056,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4173,
+      "reso_2": 0.685,
+      "reso_3": 0.8661
+     }
+    }
+   },
+   {
+    "time_norm": 0.18169,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4173,
+      "reso_2": 0.685,
+      "reso_3": 0.8661
+     }
+    }
+   },
+   {
+    "time_norm": 0.183099,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5512,
+      "reso_2": 0.7559,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.190141,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5512,
+      "reso_2": 0.7559,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.195775,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5512,
+      "reso_2": 0.7559,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.197183,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4016,
+      "reso_2": 0.5591,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.204225,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4016,
+      "reso_2": 0.5591,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.209859,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4016,
+      "reso_2": 0.5591,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.211268,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4094,
+      "reso_2": 0.748,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.21831,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4094,
+      "reso_2": 0.748,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.223944,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4094,
+      "reso_2": 0.748,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.225352,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5039,
+      "reso_2": 0.5591,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.232394,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5039,
+      "reso_2": 0.5591,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.238028,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5039,
+      "reso_2": 0.5591,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.239437,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5669,
+      "reso_2": 0.6142,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.246479,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5669,
+      "reso_2": 0.6142,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.252113,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5669,
+      "reso_2": 0.6142,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.253521,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4331,
+      "reso_2": 0.7717,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.260563,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4331,
+      "reso_2": 0.7717,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.266197,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4331,
+      "reso_2": 0.7717,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.267606,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4409,
+      "reso_2": 0.6535,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.274648,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.748,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4409,
+      "reso_2": 0.6535,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.280282,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.748,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4409,
+      "reso_2": 0.6535,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.28169,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.748,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.6063,
+      "reso_2": 0.7402,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.288732,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.748,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.6063,
+      "reso_2": 0.7402,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.294366,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.748,
+      "coarse_semitones": 0.01,
+      "reso_1": 0.6063,
+      "reso_2": 0.7402,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.295775,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.748,
+      "coarse_semitones": 0.02,
+      "reso_1": 0.4724,
+      "reso_2": 0.7165,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.302817,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7559,
+      "coarse_semitones": 0.05,
+      "reso_1": 0.4724,
+      "reso_2": 0.7165,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.308451,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7559,
+      "coarse_semitones": 0.11,
+      "reso_1": 0.4724,
+      "reso_2": 0.7165,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.309859,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7559,
+      "coarse_semitones": 0.13,
+      "reso_1": 0.4882,
+      "reso_2": 0.7717,
+      "reso_3": 0.7795
+     }
+    }
+   },
+   {
+    "time_norm": 0.316901,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7638,
+      "coarse_semitones": 0.25,
+      "reso_1": 0.4882,
+      "reso_2": 0.7717,
+      "reso_3": 0.7795
+     }
+    }
+   },
+   {
+    "time_norm": 0.322535,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7638,
+      "coarse_semitones": 0.39,
+      "reso_1": 0.4882,
+      "reso_2": 0.7717,
+      "reso_3": 0.7795
+     }
+    }
+   },
+   {
+    "time_norm": 0.323944,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7638,
+      "coarse_semitones": 0.43,
+      "reso_1": 0.4803,
+      "reso_2": 0.6772,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.330986,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7717,
+      "coarse_semitones": 0.69,
+      "reso_1": 0.4803,
+      "reso_2": 0.6772,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.33662,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7717,
+      "coarse_semitones": 0.95,
+      "reso_1": 0.4803,
+      "reso_2": 0.6772,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.338028,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7795,
+      "coarse_semitones": 1.02,
+      "reso_1": 0.5039,
+      "reso_2": 0.7165,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.34507,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7795,
+      "coarse_semitones": 1.46,
+      "reso_1": 0.5039,
+      "reso_2": 0.7165,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.350704,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7874,
+      "coarse_semitones": 1.88,
+      "reso_1": 0.5039,
+      "reso_2": 0.7165,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.352113,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7874,
+      "coarse_semitones": 2.0,
+      "reso_1": 0.4803,
+      "reso_2": 0.6299,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.359155,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7953,
+      "coarse_semitones": 2.54,
+      "reso_1": 0.4803,
+      "reso_2": 0.6299,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.364789,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8031,
+      "coarse_semitones": 2.9,
+      "reso_1": 0.4803,
+      "reso_2": 0.6299,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.366197,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8031,
+      "coarse_semitones": 2.98,
+      "reso_1": 0.5984,
+      "reso_2": 0.5906,
+      "reso_3": 0.8976
+     }
+    }
+   },
+   {
+    "time_norm": 0.373239,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.811,
+      "coarse_semitones": 3.31,
+      "reso_1": 0.5984,
+      "reso_2": 0.5906,
+      "reso_3": 0.8976
+     }
+    }
+   },
+   {
+    "time_norm": 0.378873,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.811,
+      "coarse_semitones": 3.52,
+      "reso_1": 0.5984,
+      "reso_2": 0.5906,
+      "reso_3": 0.8976
+     }
+    }
+   },
+   {
+    "time_norm": 0.380282,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.811,
+      "coarse_semitones": 3.57,
+      "reso_1": 0.4646,
+      "reso_2": 0.7402,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.387324,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8189,
+      "coarse_semitones": 3.75,
+      "reso_1": 0.4646,
+      "reso_2": 0.7402,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.392958,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8189,
+      "coarse_semitones": 3.85,
+      "reso_1": 0.4646,
+      "reso_2": 0.7402,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.394366,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8268,
+      "coarse_semitones": 3.87,
+      "reso_1": 0.5354,
+      "reso_2": 0.6693,
+      "reso_3": 0.8031
+     }
+    }
+   },
+   {
+    "time_norm": 0.401408,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8268,
+      "coarse_semitones": 3.95,
+      "reso_1": 0.5354,
+      "reso_2": 0.6693,
+      "reso_3": 0.8031
+     }
+    }
+   },
+   {
+    "time_norm": 0.407042,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8268,
+      "coarse_semitones": 3.98,
+      "reso_1": 0.5354,
+      "reso_2": 0.6693,
+      "reso_3": 0.8031
+     }
+    }
+   },
+   {
+    "time_norm": 0.408451,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8268,
+      "coarse_semitones": 3.98,
+      "reso_1": 0.5827,
+      "reso_2": 0.6299,
+      "reso_3": 0.8976
+     }
+    }
+   },
+   {
+    "time_norm": 0.415493,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8346,
+      "coarse_semitones": 4.0,
+      "reso_1": 0.5827,
+      "reso_2": 0.6299,
+      "reso_3": 0.8976
+     }
+    }
+   },
+   {
+    "time_norm": 0.421127,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8346,
+      "coarse_semitones": 4.0,
+      "reso_1": 0.5827,
+      "reso_2": 0.6299,
+      "reso_3": 0.8976
+     }
+    }
+   },
+   {
+    "time_norm": 0.422535,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8346,
+      "coarse_semitones": 4.0,
+      "reso_1": 0.4488,
+      "reso_2": 0.7795,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.429577,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8346,
+      "coarse_semitones": 4.0,
+      "reso_1": 0.4488,
+      "reso_2": 0.7795,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.435211,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8346,
+      "coarse_semitones": 3.99,
+      "reso_1": 0.4488,
+      "reso_2": 0.7795,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.43662,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8346,
+      "coarse_semitones": 3.98,
+      "reso_1": 0.4173,
+      "reso_2": 0.6457,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.443662,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8346,
+      "coarse_semitones": 3.95,
+      "reso_1": 0.4173,
+      "reso_2": 0.6457,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.449296,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 3.89,
+      "reso_1": 0.4173,
+      "reso_2": 0.6457,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.450704,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 3.87,
+      "reso_1": 0.4882,
+      "reso_2": 0.7165,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.457746,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 3.75,
+      "reso_1": 0.4882,
+      "reso_2": 0.7165,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.46338,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 3.61,
+      "reso_1": 0.4882,
+      "reso_2": 0.7165,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.464789,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 3.57,
+      "reso_1": 0.5591,
+      "reso_2": 0.6299,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.471831,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 3.31,
+      "reso_1": 0.5591,
+      "reso_2": 0.6299,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.477465,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 3.05,
+      "reso_1": 0.5591,
+      "reso_2": 0.6299,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.478873,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 2.98,
+      "reso_1": 0.4882,
+      "reso_2": 0.6378,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.485915,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 2.54,
+      "reso_1": 0.4882,
+      "reso_2": 0.6378,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.491549,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 2.12,
+      "reso_1": 0.4882,
+      "reso_2": 0.6378,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.492958,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8425,
+      "coarse_semitones": 2.0,
+      "reso_1": 0.4882,
+      "reso_2": 0.6063,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.5,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8268,
+      "coarse_semitones": 1.46,
+      "reso_1": 0.4882,
+      "reso_2": 0.6063,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.505634,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8189,
+      "coarse_semitones": 1.1,
+      "reso_1": 0.4882,
+      "reso_2": 0.6063,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.507042,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.811,
+      "coarse_semitones": 1.02,
+      "reso_1": 0.4488,
+      "reso_2": 0.6299,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.514085,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.8031,
+      "coarse_semitones": 0.69,
+      "reso_1": 0.4488,
+      "reso_2": 0.6299,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.519718,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7953,
+      "coarse_semitones": 0.48,
+      "reso_1": 0.4488,
+      "reso_2": 0.6299,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.521127,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7874,
+      "coarse_semitones": 0.43,
+      "reso_1": 0.4252,
+      "reso_2": 0.6457,
+      "reso_3": 0.7953
+     }
+    }
+   },
+   {
+    "time_norm": 0.528169,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7795,
+      "coarse_semitones": 0.25,
+      "reso_1": 0.4252,
+      "reso_2": 0.6457,
+      "reso_3": 0.7953
+     }
+    }
+   },
+   {
+    "time_norm": 0.533803,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7717,
+      "coarse_semitones": 0.15,
+      "reso_1": 0.4252,
+      "reso_2": 0.6457,
+      "reso_3": 0.7953
+     }
+    }
+   },
+   {
+    "time_norm": 0.535211,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7717,
+      "coarse_semitones": 0.13,
+      "reso_1": 0.5197,
+      "reso_2": 0.6063,
+      "reso_3": 0.8425
+     }
+    }
+   },
+   {
+    "time_norm": 0.542254,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7559,
+      "coarse_semitones": 0.05,
+      "reso_1": 0.5197,
+      "reso_2": 0.6063,
+      "reso_3": 0.8425
+     }
+    }
+   },
+   {
+    "time_norm": 0.547887,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7559,
+      "coarse_semitones": 0.02,
+      "reso_1": 0.5197,
+      "reso_2": 0.6063,
+      "reso_3": 0.8425
+     }
+    }
+   },
+   {
+    "time_norm": 0.549296,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.748,
+      "coarse_semitones": 0.02,
+      "reso_1": 0.4724,
+      "reso_2": 0.7165,
+      "reso_3": 0.8031
+     }
+    }
+   },
+   {
+    "time_norm": 0.556338,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4724,
+      "reso_2": 0.7165,
+      "reso_3": 0.8031
+     }
+    }
+   },
+   {
+    "time_norm": 0.561972,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7323,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4724,
+      "reso_2": 0.7165,
+      "reso_3": 0.8031
+     }
+    }
+   },
+   {
+    "time_norm": 0.56338,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7323,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5039,
+      "reso_2": 0.7717,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.570423,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7244,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5039,
+      "reso_2": 0.7717,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.576056,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7244,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5039,
+      "reso_2": 0.7717,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.577465,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7244,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5827,
+      "reso_2": 0.7559,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.584507,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7165,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5827,
+      "reso_2": 0.7559,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.590141,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7165,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5827,
+      "reso_2": 0.7559,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.591549,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7165,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5512,
+      "reso_2": 0.6693,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.598592,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7087,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5512,
+      "reso_2": 0.6693,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.604225,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7087,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5512,
+      "reso_2": 0.6693,
+      "reso_3": 0.7402
+     }
+    }
+   },
+   {
+    "time_norm": 0.605634,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7087,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5748,
+      "reso_2": 0.5906,
+      "reso_3": 0.7244
+     }
+    }
+   },
+   {
+    "time_norm": 0.612676,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5748,
+      "reso_2": 0.5906,
+      "reso_3": 0.7244
+     }
+    }
+   },
+   {
+    "time_norm": 0.61831,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5748,
+      "reso_2": 0.5906,
+      "reso_3": 0.7244
+     }
+    }
+   },
+   {
+    "time_norm": 0.619718,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5276,
+      "reso_2": 0.5827,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.626761,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5276,
+      "reso_2": 0.5827,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.632394,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5276,
+      "reso_2": 0.5827,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.633803,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5118,
+      "reso_2": 0.7008,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.640845,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5118,
+      "reso_2": 0.7008,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.646479,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5118,
+      "reso_2": 0.7008,
+      "reso_3": 0.8583
+     }
+    }
+   },
+   {
+    "time_norm": 0.647887,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4961,
+      "reso_2": 0.6457,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.65493,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4961,
+      "reso_2": 0.6457,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.660563,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4961,
+      "reso_2": 0.6457,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.661972,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5906,
+      "reso_2": 0.6142,
+      "reso_3": 0.8661
+     }
+    }
+   },
+   {
+    "time_norm": 0.669014,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5906,
+      "reso_2": 0.6142,
+      "reso_3": 0.8661
+     }
+    }
+   },
+   {
+    "time_norm": 0.674648,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5906,
+      "reso_2": 0.6142,
+      "reso_3": 0.8661
+     }
+    }
+   },
+   {
+    "time_norm": 0.676056,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4331,
+      "reso_2": 0.6457,
+      "reso_3": 0.874
+     }
+    }
+   },
+   {
+    "time_norm": 0.683099,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4331,
+      "reso_2": 0.6457,
+      "reso_3": 0.874
+     }
+    }
+   },
+   {
+    "time_norm": 0.688732,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.4331,
+      "reso_2": 0.6457,
+      "reso_3": 0.874
+     }
+    }
+   },
+   {
+    "time_norm": 0.690141,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5197,
+      "reso_2": 0.6614,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.697183,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5197,
+      "reso_2": 0.6614,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.702817,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.5197,
+      "reso_2": 0.6614,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.704225,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": 0.0,
+      "reso_1": 0.6063,
+      "reso_2": 0.5906,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.711268,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.0,
+      "reso_1": 0.6063,
+      "reso_2": 0.5906,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.716901,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.0,
+      "reso_1": 0.6063,
+      "reso_2": 0.5906,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.71831,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.0,
+      "reso_1": 0.5512,
+      "reso_2": 0.7323,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.725352,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.01,
+      "reso_1": 0.5512,
+      "reso_2": 0.7323,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.730986,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.01,
+      "reso_1": 0.5512,
+      "reso_2": 0.7323,
+      "reso_3": 0.8898
+     }
+    }
+   },
+   {
+    "time_norm": 0.732394,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.01,
+      "reso_1": 0.4803,
+      "reso_2": 0.7795,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.739437,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.01,
+      "reso_1": 0.4803,
+      "reso_2": 0.7795,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.74507,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.02,
+      "reso_1": 0.4803,
+      "reso_2": 0.7795,
+      "reso_3": 0.811
+     }
+    }
+   },
+   {
+    "time_norm": 0.746479,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.02,
+      "reso_1": 0.4567,
+      "reso_2": 0.6063,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.753521,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.03,
+      "reso_1": 0.4567,
+      "reso_2": 0.6063,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.759155,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.03,
+      "reso_1": 0.4567,
+      "reso_2": 0.6063,
+      "reso_3": 0.8189
+     }
+    }
+   },
+   {
+    "time_norm": 0.760563,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.04,
+      "reso_1": 0.5669,
+      "reso_2": 0.7008,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.767606,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.05,
+      "reso_1": 0.5669,
+      "reso_2": 0.7008,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.773239,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.06,
+      "reso_1": 0.5669,
+      "reso_2": 0.7008,
+      "reso_3": 0.7717
+     }
+    }
+   },
+   {
+    "time_norm": 0.774648,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.06,
+      "reso_1": 0.5748,
+      "reso_2": 0.5906,
+      "reso_3": 0.874
+     }
+    }
+   },
+   {
+    "time_norm": 0.78169,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.08,
+      "reso_1": 0.5748,
+      "reso_2": 0.5906,
+      "reso_3": 0.874
+     }
+    }
+   },
+   {
+    "time_norm": 0.787324,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.1,
+      "reso_1": 0.5748,
+      "reso_2": 0.5906,
+      "reso_3": 0.874
+     }
+    }
+   },
+   {
+    "time_norm": 0.788732,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.1,
+      "reso_1": 0.6063,
+      "reso_2": 0.6142,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.795775,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.13,
+      "reso_1": 0.6063,
+      "reso_2": 0.6142,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.801408,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.16,
+      "reso_1": 0.6063,
+      "reso_2": 0.6142,
+      "reso_3": 0.7874
+     }
+    }
+   },
+   {
+    "time_norm": 0.802817,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.17,
+      "reso_1": 0.4488,
+      "reso_2": 0.6772,
+      "reso_3": 0.8504
+     }
+    }
+   },
+   {
+    "time_norm": 0.809859,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.21,
+      "reso_1": 0.4488,
+      "reso_2": 0.6772,
+      "reso_3": 0.8504
+     }
+    }
+   },
+   {
+    "time_norm": 0.815493,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.26,
+      "reso_1": 0.4488,
+      "reso_2": 0.6772,
+      "reso_3": 0.8504
+     }
+    }
+   },
+   {
+    "time_norm": 0.816901,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.27,
+      "reso_1": 0.4567,
+      "reso_2": 0.6063,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.823944,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.34,
+      "reso_1": 0.4567,
+      "reso_2": 0.6063,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.829577,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.41,
+      "reso_1": 0.4567,
+      "reso_2": 0.6063,
+      "reso_3": 0.748
+     }
+    }
+   },
+   {
+    "time_norm": 0.830986,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.43,
+      "reso_1": 0.6063,
+      "reso_2": 0.7087,
+      "reso_3": 0.8268
+     }
+    }
+   },
+   {
+    "time_norm": 0.838028,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.54,
+      "reso_1": 0.6063,
+      "reso_2": 0.7087,
+      "reso_3": 0.8268
+     }
+    }
+   },
+   {
+    "time_norm": 0.843662,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.66,
+      "reso_1": 0.6063,
+      "reso_2": 0.7087,
+      "reso_3": 0.8268
+     }
+    }
+   },
+   {
+    "time_norm": 0.84507,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.69,
+      "reso_1": 0.4646,
+      "reso_2": 0.5591,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.852113,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7008,
+      "coarse_semitones": -0.87,
+      "reso_1": 0.4646,
+      "reso_2": 0.5591,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.857746,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7087,
+      "coarse_semitones": -1.05,
+      "reso_1": 0.4646,
+      "reso_2": 0.5591,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.859155,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7087,
+      "coarse_semitones": -1.1,
+      "reso_1": 0.4331,
+      "reso_2": 0.7087,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.866197,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7087,
+      "coarse_semitones": -1.38,
+      "reso_1": 0.4331,
+      "reso_2": 0.7087,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.871831,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7087,
+      "coarse_semitones": -1.67,
+      "reso_1": 0.4331,
+      "reso_2": 0.7087,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.873239,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7087,
+      "coarse_semitones": -1.74,
+      "reso_1": 0.4016,
+      "reso_2": 0.6535,
+      "reso_3": 0.8268
+     }
+    }
+   },
+   {
+    "time_norm": 0.880282,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7165,
+      "coarse_semitones": -2.2,
+      "reso_1": 0.4016,
+      "reso_2": 0.6535,
+      "reso_3": 0.8268
+     }
+    }
+   },
+   {
+    "time_norm": 0.885915,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7165,
+      "coarse_semitones": -2.65,
+      "reso_1": 0.4016,
+      "reso_2": 0.6535,
+      "reso_3": 0.8268
+     }
+    }
+   },
+   {
+    "time_norm": 0.887324,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7165,
+      "coarse_semitones": -2.77,
+      "reso_1": 0.6142,
+      "reso_2": 0.5591,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.894366,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7244,
+      "coarse_semitones": -3.5,
+      "reso_1": 0.6142,
+      "reso_2": 0.5591,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.9,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": -4.21,
+      "reso_1": 0.6142,
+      "reso_2": 0.5591,
+      "reso_3": 0.8819
+     }
+    }
+   },
+   {
+    "time_norm": 0.901408,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7402,
+      "coarse_semitones": -4.41,
+      "reso_1": 0.6063,
+      "reso_2": 0.7559,
+      "reso_3": 0.7795
+     }
+    }
+   },
+   {
+    "time_norm": 0.908451,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7559,
+      "coarse_semitones": -5.55,
+      "reso_1": 0.6063,
+      "reso_2": 0.7559,
+      "reso_3": 0.7795
+     }
+    }
+   },
+   {
+    "time_norm": 0.915493,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "mg1_freq": 0.7795,
+      "coarse_semitones": -7.0,
+      "reso_1": 0.6063,
+      "reso_2": 0.7559,
+      "reso_3": 0.7795
+     }
+    }
+   }
+  ],
+  "audition_notes": [
+   {
+    "time_norm": 0.070423,
+    "notes": [
+     60
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.915493,
+    "notes": [
+     60
+    ],
+    "velocity": 100,
+    "action": "release"
+   }
+  ],
+  "release_notes_at_end": true
+ }
+}

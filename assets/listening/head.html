@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>PS-3300 • Listening room</title>
+<style>
+:root{color-scheme:dark;font:17px/1.5 system-ui,sans-serif;color:#eeede8;background:#171719}
+*{box-sizing:border-box}body{margin:auto;max-width:1200px;padding:2rem 4vw 5rem}
+header{border-block:6px solid #855032;padding:1.5rem 0}
+header b,.legend{color:#7fe7cf;text-transform:uppercase;letter-spacing:.13em;font-size:.82rem}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(2.3rem,6vw,4.2rem);font-weight:450;letter-spacing:-.04em}
+h2{margin-top:2rem;font-size:1.35rem}h3{font-size:1.12rem;font-weight:540}
+p{color:#cccac6;max-width:68ch;margin-top:.5rem}
+section{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));margin:1rem 0}
+article{padding:1.1rem;background:#252527;border:1px solid #525253;border-top:3px solid #d2cfc6;overflow-wrap:anywhere}
+article.take{border-top-color:#f98039}article.take .legend{color:#ffa46a}
+article.playing{border-color:#7fe7cf;background:#20302f}
+audio{margin:.9rem 0 .4rem;width:100%;display:block}
+a{color:#b8e7e1;overflow-wrap:anywhere}:focus-visible{outline:3px solid #ff934c}
+body{overflow-wrap:anywhere}
+html:has(.transport){scroll-padding-top:5rem}
+.transport{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:.75rem;
+padding:.5rem 0;background:#171719;border-bottom:1px solid #525253}
+.transport button{margin:0;flex-shrink:0}
+.transport output{color:#7fe7cf;font-size:.9rem}
+nav{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+nav a{padding:.47rem .75rem;border:1px solid #7f8381;border-radius:4px;text-decoration:none}
+nav a:hover{background:#343638}h2[id]{scroll-margin-top:1rem}
+section.duet{grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr))}
+button{background:#dddcd6;color:#191919;border:1px solid #222;border-radius:4px;min-height:44px;
+padding:.42rem .65rem;font:inherit;font-weight:550;cursor:pointer;margin-top:.75rem}
+button:hover{background:white}button:active{background:#ffc693}
+.keys-heading{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:2rem}
+.keys-heading>*{margin:0}
+.keyboard{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:0}
+.keyboard article{display:grid;grid-row:span 4;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr)}
+.keyboard button{width:100%}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,6rem),1fr));column-gap:.4rem}
+button[data-part]{background:#3c3633;color:#ffe4cf;border-color:#987457}
+button[data-part]:hover:not([aria-current=true]){background:#564842}
+button[aria-current=true]{background:#ffa46a;color:#191919}
+@media(max-width:600px){
+  .keys-heading h2{font-size:1.15rem}
+  .keyboard{column-gap:.5rem}
+  .keyboard article{padding:.7rem .45rem}
+  .keyboard h3{font-size:1rem}
+  .keyboard button{padding:.5rem .25rem;text-wrap:balance}
+}
+@media(max-width:540px){
+  .keyboard{grid-template-columns:1fr;row-gap:1rem}
+  .keyboard article{display:block;grid-row:auto;padding:1rem}
+  .parts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .transport output{font-size:.83rem;line-height:1.25}
+}
+@media(min-width:880px){
+  .trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .trio article{min-width:0}
+}
+@media(min-width:880px) and (max-width:1000px){
+  .trio{gap:.55rem}
+  .trio article{padding-inline:.6rem}
+}
+@media(max-height:700px),(max-width:540px){
+  body{padding-top:.6rem}
+  header{padding:.55rem 0}
+  h1{font-size:2rem;line-height:1.2}
+  h2,.keys-heading,nav{margin-top:.75rem}
+  p{font-size:.94rem;line-height:1.4}
+  nav{gap:.35rem}
+  nav a{padding:.37rem .55rem;font-size:.9rem}
+  section{margin-top:.6rem}
+  article{padding:.8rem}
+}
+[role=status],.warning{color:#ffb37d;display:block}
+small{font-size:.83rem}
+</style><body><header><b>PS-3300 FS &nbsp; / &nbsp; Local listening</b><h1>Listening room</h1>
+<p>Start quietly. One clip plays on your computer at a time. Esc stops playback.</p></header>

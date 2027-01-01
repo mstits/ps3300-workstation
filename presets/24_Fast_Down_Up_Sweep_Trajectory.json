@@ -1,0 +1,687 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "Fast Down-Up Sweep",
+  "description": "Original fast down-up pitch sweep on the 4-bit-sine voice: 880 Hz down to 220 Hz in six 16.5 ms frames and back up in five, stepped with LEFT footage (4', 8', 16') and COARSE on key 81 (A5), played twice 0.4 s apart. Original sweep values, checked by ear against the render; not a game sound effect. 9 to 10 of 11 frames land within 0.2 semitone of the render; the path is 1.55 semitones RMS because about one step per sweep lands a 10 ms tick late. Timbre is the wavetable voice's approximation. Stored at its intended pitch: on this unit it was fitted at FINE +15 cents to cancel the flat tuning, and the unit profile now adds that correction at load. Fitted on the synth against a render of the chip built from its documented spec, not a console recording.",
+  "category": "Trajectory",
+  "tags": [
+    "console",
+    "arcade",
+    "wavetable"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "triangle",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.13385826,
+        "peak": 0.0,
+        "kbd_filter_balance": -0.296875,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.0,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.4015748,
+        "mg2_freq": 0.2992126,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "triangle",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.13385826,
+        "peak": 0.0,
+        "kbd_filter_balance": -0.296875,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.0,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.4015748,
+        "mg2_freq": 0.2992126,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "triangle",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.13385826,
+        "peak": 0.0,
+        "kbd_filter_balance": -0.296875,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.0,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.4015748,
+        "mg2_freq": 0.2992126,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": true,
+      "ch2_on": false,
+      "ch3_on": false,
+      "ch1_volume": 1.0,
+      "ch2_volume": 0.0,
+      "ch3_volume": 0.0,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "Fast Down-Up Sweep",
+    "duration_ms": 1300,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.22307692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        },
+        "note_events": [
+          {
+            "notes": [
+              81
+            ],
+            "velocity": 100,
+            "action": "hold"
+          }
+        ]
+      },
+      {
+        "time_norm": 0.23076923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.24192308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.24346153,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -2.81,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.2546154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -2.81,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.25615385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -6.16,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.2673077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -6.16,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.26884615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.62,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.28,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.62,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.28153846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -3.89,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.2926923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -3.89,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.29423076,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -0.03,
+            "scale": "ft16"
+          }
+        }
+      },
+      {
+        "time_norm": 0.3053846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -0.03,
+            "scale": "ft16"
+          }
+        }
+      },
+      {
+        "time_norm": 0.3069231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -3.89,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.3180769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -3.89,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.3196154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.62,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.33076924,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.62,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.3323077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -6.16,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.34346154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -6.16,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.345,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -2.81,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.35615385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -2.81,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.3576923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.3703846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        },
+        "note_events": [
+          {
+            "notes": [
+              81
+            ],
+            "velocity": 100,
+            "action": "release"
+          }
+        ]
+      },
+      {
+        "time_norm": 0.6703846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        },
+        "note_events": [
+          {
+            "notes": [
+              81
+            ],
+            "velocity": 100,
+            "action": "hold"
+          }
+        ]
+      },
+      {
+        "time_norm": 0.6780769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.68923074,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.69076926,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -2.81,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7019231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -2.81,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7034615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -6.16,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7146154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -6.16,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.71615386,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.62,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7273077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.62,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.72884613,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -3.89,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.74,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -3.89,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.74153847,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -0.03,
+            "scale": "ft16"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7526923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -0.03,
+            "scale": "ft16"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7542308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -3.89,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7653846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -3.89,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.76692307,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.62,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.77807695,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.62,
+            "scale": "ft8"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7796154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -6.16,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7907692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -6.16,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.7923077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -2.81,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.80346155,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": -2.81,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.805,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        }
+      },
+      {
+        "time_norm": 0.8176923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0,
+            "scale": "ft4"
+          }
+        },
+        "note_events": [
+          {
+            "notes": [
+              81
+            ],
+            "velocity": 100,
+            "action": "release"
+          }
+        ]
+      }
+    ],
+    "release_notes_at_end": true
+  },
+  "tuning": {
+    "stored_as": "intended"
+  }
+}

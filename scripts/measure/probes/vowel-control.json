@@ -1,0 +1,34 @@
+{
+  "name": "Narrow lead",
+  "description": "While only the high quartet plays, follow the middle of the burst. Restore ordinary motion when the lower gate plays.",
+  "rules": [
+    {"hysteresis_steps":1,"id":"p1_f1_1","input":"voice_f1_hz","map":{"kind":"follow","scale":0.82},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[1]}},
+    {"hysteresis_steps":1,"id":"p1_f1_2","input":"voice_f1_hz","map":{"kind":"follow","scale":0.94},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[1]}},
+    {"hysteresis_steps":1,"id":"p1_f1_3","input":"voice_f1_hz","map":{"kind":"follow","scale":1.08},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[1]}},
+    {"hysteresis_steps":1,"id":"r2_1","input":"voice_f1_hz","map":{"kind":"linear","unit":"physical","from":[400,800],"to":[2576,1283]},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[2]}},
+    {"hysteresis_steps":1,"id":"r2_2","input":"voice_upper_peak_hz","map":{"kind":"follow","scale":0.975},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[2]}},
+    {"hysteresis_steps":1,"id":"r2_3","input":"voice_f1_hz","map":{"kind":"linear","unit":"physical","from":[400,800],"to":[2839,1414]},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[2]}},
+    {"hysteresis_steps":2,"id":"p3_hiss_1","input":"voice_hf_centroid_hz","map":{"kind":"follow","scale":0.877},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[3]}},
+    {"hysteresis_steps":2,"id":"p3_hiss_2","input":"voice_hf_centroid_hz","map":{"kind":"follow","scale":0.816},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[3]}},
+    {"hysteresis_steps":2,"id":"p3_hiss_3","input":"voice_hf_centroid_hz","map":{"kind":"follow","scale":0.755},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[3]}},
+    {"band_hz":[100,900],"duck":{"attack_ms":5,"from":[-34,-30],"input":"voice_consonant_own_db","release_ms":25},"hysteresis_steps":2,"id":"p1_level","input":"voice_band_own_db","map":{"from":[-27,-4],"kind":"linear","to":[0,0.47244094488188976]},"max_rate_hz":100,"smoothing_ms":3,"target":{"field":"ch_volume","panels":[1]}},
+    {"band_hz":[900,3000],"duck":{"attack_ms":5,"from":[-34,-30],"input":"voice_consonant_own_db","release_ms":25},"hysteresis_steps":2,"id":"p2_level","input":"voice_band_own_db","map":{"from":[-53,-13],"kind":"linear","to":[0,0.33070866141732286]},"max_rate_hz":100,"smoothing_ms":3,"target":{"field":"ch_volume","panels":[2]}},
+    {"hysteresis_steps":1,"id":"air","input":"voice_band_dbfs","map":{"from":[-71,-31],"kind":"linear","to":[0,0.2125984251968504]},"max_rate_hz":100,"smoothing_ms":2,"target":{"field":"ch_volume","panels":[3]},"band_hz":[4150,10000],"duck":{"input":"voice_level_dbfs","from":[-23,-18],"attack_ms":58,"release_ms":14},"when":{"switch":"low_gate","on":true}},
+    {"hysteresis_steps":1,"id":"vibrato","input":"voice_pitch_off_cents","map":{"from":[-100,100],"kind":"linear","to":[-100,100]},"max_rate_hz":100,"smoothing_ms":7,"target":{"field":"fine_cents","panels":[1,2]}},
+    {"hysteresis_steps":2,"id":"air_filter","input":"voice_hf_centroid_hz","map":{"kind":"linear","from":[2700,5700],"to":[0.349,0.56]},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"cutoff","panels":[3]}},
+    {"hysteresis_steps":1,"id":"leading","input":"voice_band_dbfs","map":{"from":[-65,-31],"kind":"linear","to":[0,0.2125984251968504]},"max_rate_hz":100,"smoothing_ms":2,"target":{"field":"ch_volume","panels":[3]},"band_hz":[1500,8200],"duck":{"input":"voice_level_dbfs","from":[-23,-18],"attack_ms":58,"release_ms":14},"when":{"switch":"low_gate","on":false}}
+  ],
+  "setup": {
+    "all_panels": {"amp_mod_on":false,"coarse_semitones":-2,"cutoff_mod_on":false,"em_attack":0,"em_decay":1,"em_release":0.1,"em_sustain":1,"expand":0,"kbd_filter_balance":0,"peak":0,"reso_intensity":0.8,"reso_mg2_mod_on":false,"scale":"ft8","sg_mod_on":false,"sg_waveform":"sawtooth"},
+    "mixer": {"ch1_on":true,"ch1_volume":0,"ch2_on":true,"ch2_volume":0,"ch3_on":true,"ch3_volume":0},
+    "panel_3": {"cutoff":0.56,"mg1_freq":1,"mg1_waveform":"pink_noise","reso_intensity":0.58,"scale":"ft4","sg_mod_mg1":0.07,"sg_mod_on":true,"sg_waveform":"pulse","coarse_semitones":5},
+    "panel_1": {"cutoff":0.2,"sg_waveform":"sawtooth","reso_intensity":0.74,"em_release":0.02},
+    "panel_2": {"sg_waveform":"sawtooth","scale":"ft8","cutoff":0.55,"mg1_freq":1,"mg1_waveform":"pink_noise","sg_mod_mg1":0,"sg_mod_on":false,"reso_intensity":0.92,"em_release":0.02}
+  },
+  "sung_notes": {"centre_ms":0,"change_cents":150,"change_ms":20,"keys_first_ms":500,"on_level_dbfs":-56,"ornament_ms":0,"transpose_semitones":12,"voices":[{"panel":1,"semitones":0},{"panel":2,"semitones":0}],"release_ms":75,"onset_ms":15},
+  "switches": [
+    {"id":"articulation","input":"voice_level_dbfs","smoothing_ms":0,"on_at":-67,"off_at":-68,"hold_ms":0,"quiet_ms":0,"notes":{"keys":[84,86,89,94],"panel":3,"velocity":44}},
+    {"id":"low_gate","input":"voice_level_dbfs","smoothing_ms":0,"on_at":-34,"off_at":-39,"hold_ms":25,"quiet_ms":25,"notes":{"keys":[70],"panel":3,"velocity":44}}
+  ],
+  "voice_gate_dbfs": -54
+}

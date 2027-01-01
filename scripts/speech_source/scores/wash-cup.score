@@ -1,0 +1,28 @@
+says    wash the cup before lunch
+seed    13
+pitch   glide
+
+rest  60
+# wash
+w     75   118
+aa    160  134   strong
+sh    130
+# the
+dh    50   118
+ax    55   116   weak
+# cup
+k     125
+ah    125  130   strong
+p_    65
+# before
+b     65
+ih    65   114   weak
+f     100
+ao    125  122   strong
+r     65   114
+# lunch
+l     75   114
+ah    130  124>108  strong
+n     75   108>99
+ch    160
+rest  60

@@ -1,0 +1,55 @@
+{
+  "aborted": "the synth did not keep the base image: {\"answer_ms\":18.918540954589844,\"answered\":true,\"diffs\":[{\"offset\":48,\"read\":181,\"sent\":100},{\"offset\":50,\"read\":181,\"sent\":100},{\"offset\":52,\"read\":52,\"sent\":100},{\"offset\":80,\"read\":5,\"sent\":1},{\"offset\":112,\"read\":98,\"sent\":100},{\"offset\":113,\"read\":1,\"sent\":2},{\"offset\":114,\"read\":104,\"sent\":0},{\"offset\":128,\"read\":165,\"sent\":203},{\"offset\":129,\"read\":2,\"sent\":1},{\"offset\":130,\"read\":255,\"sent\":4},{\"offset\":131,\"read\":3,\"sent\":2},{\"offset\":134,\"read\":181,\"sent\":4},{\"offset\":144,\"read\":135,\"sent\":0},{\"offset\":145,\"read\":3,\"sent\":0},{\"offset\":176,\"read\":20,\"sent\":4},{\"offset\":178,\"read\":20,\"sent\":4},{\"offset\":180,\"read\":12,\"sent\":4},{\"offset\":182,\"read\":20,\"sent\":4},{\"offset\":184,\"read\":243,\"sent\":4},{\"offset\":185,\"read\":1,\"sent\":2},{\"offset\":186,\"read\":251,\"sent\":4},{\"offset\":187,\"read\":1,\"sent\":2},{\"offset\":190,\"read\":20,\"sent\":4},{\"offset\":192,\"read\":12,\"sent\":4},{\"offset\":194,\"read\":251,\"sent\":4},{\"offset\":195,\"read\":1,\"sent\":2},{\"offset\":196,\"read\":251,\"sent\":4},{\"offset\":197,\"read\":1,\"sent\":2},{\"offset\":198,\"read\":12,\"sent\":4},{\"offset\":274,\"read\":2,\"sent\":1},{\"offset\":290,\"read\":36,\"sent\":4},{\"offset\":304,\"read\":98,\"sent\":100},{\"offset\":305,\"read\":1,\"sent\":2},{\"offset\":306,\"read\":104,\"sent\":0},{\"offset\":320,\"read\":165,\"sent\":203},{\"offset\":321,\"read\":2,\"sent\":1},{\"offset\":322,\"read\":255,\"sent\":4},{\"offset\":323,\"read\":3,\"sent\":2},{\"offset\":326,\"read\":181,\"sent\":4},{\"offset\":336,\"read\":135,\"sent\":0},{\"offset\":337,\"read\":3,\"sent\":0},{\"offset\":368,\"read\":12,\"sent\":4},{\"offset\":370,\"read\":243,\"sent\":4},{\"offset\":371,\"read\":1,\"sent\":2},{\"offset\":372,\"read\":12,\"sent\":4},{\"offset\":376,\"read\":243,\"sent\":4},{\"offset\":377,\"read\":1,\"sent\":2},{\"offset\":378,\"read\":20,\"sent\":4},{\"offset\":380,\"read\":12,\"sent\":4},{\"offset\":384,\"read\":12,\"sent\":4},{\"offset\":386,\"read\":20,\"sent\":4},{\"offset\":388,\"read\":251,\"sent\":4},{\"offset\":389,\"read\":1,\"sent\":2},{\"offset\":390,\"read\":12,\"sent\":4},{\"offset\":466,\"read\":2,\"sent\":1},{\"offset\":482,\"read\":227,\"sent\":4},{\"offset\":483,\"read\":1,\"sent\":2},{\"offset\":496,\"read\":98,\"sent\":100},{\"offset\":497,\"read\":1,\"sent\":2},{\"offset\":498,\"read\":104,\"sent\":0},{\"offset\":512,\"read\":165,\"sent\":203},{\"offset\":513,\"read\":2,\"sent\":1},{\"offset\":514,\"read\":255,\"sent\":4},{\"offset\":515,\"read\":3,\"sent\":2},{\"offset\":518,\"read\":181,\"sent\":4},{\"offset\":528,\"read\":135,\"sent\":0},{\"offset\":529,\"read\":3,\"sent\":0},{\"offset\":560,\"read\":251,\"sent\":4},{\"offset\":561,\"read\":1,\"sent\":2},{\"offset\":562,\"read\":251,\"sent\":4},{\"offset\":563,\"read\":1,\"sent\":2},{\"offset\":564,\"read\":251,\"sent\":4},{\"offset\":565,\"read\":1,\"sent\":2},{\"offset\":566,\"read\":12,\"sent\":4},{\"offset\":568,\"read\":251,\"sent\":4},{\"offset\":569,\"read\":1,\"sent\":2},{\"offset\":572,\"read\":12,\"sent\":4},{\"offset\":574,\"read\":12,\"sent\":4},{\"offset\":576,\"read\":251,\"sent\":4},{\"offset\":577,\"read\":1,\"sent\":2},{\"offset\":580,\"read\":251,\"sent\":4},{\"offset\":581,\"read\":1,\"sent\":2},{\"offset\":582,\"read\":251,\"sent\":4},{\"offset\":583,\"read\":1,\"sent\":2}],\"equals_sent\":false}",
+  "counts": {
+    "bytes": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    },
+    "cc": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    },
+    "limits": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    },
+    "messages": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    }
+  },
+  "drift": [],
+  "elapsed_min": 0.011563776060938835,
+  "limits": [],
+  "no_effect": 0,
+  "probe": "archaeology",
+  "ranked": [],
+  "reading": "ranked: confirmed first, then effects not confirmed, by effect size (max over metrics of |delta| / threshold). Each item's JSON under items/ holds every step's readings, the two baselines and the read-backs.",
+  "restore": {
+    "channel_reset": {
+      "item_put_back": false,
+      "messages": 36,
+      "rpn_put_back": null,
+      "sent": true
+    },
+    "read_back_equals_r1": true,
+    "sent_r1": true,
+    "tries": [
+      {
+        "attempt": 1,
+        "equal": true,
+        "read_back": true,
+        "sent": true
+      }
+    ]
+  },
+  "skipped_for_time_limit": 0
+}

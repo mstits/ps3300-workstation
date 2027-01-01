@@ -1,0 +1,64 @@
+name: Hardware finding
+description: Something you measured on your own PS-3300 FS.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Our figures come from one instrument, so yours are useful whether they agree or not.
+  - type: textarea
+    id: finding
+    attributes:
+      label: What did you find?
+      description: Give the numbers with their units. If they differ from a figure in the docs, link to it.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: How did you measure it?
+      description: The control you changed, the panel (LEFT, CENTER or RIGHT), the notes you played, and the tool or script you used.
+    validations:
+      required: true
+  - type: textarea
+    id: repeats
+    attributes:
+      label: How many times, and how far did the results spread?
+    validations:
+      required: true
+  - type: input
+    id: warmup
+    attributes:
+      label: How long had the synth been on?
+      description: Its tuning moves as it warms up.
+    validations:
+      required: true
+  - type: dropdown
+    id: midi_mode
+    attributes:
+      label: MIDI mode
+      options:
+        - Multi-channel
+        - Single-channel
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Synth firmware
+      description: If you can, run `ps3300 status` and copy the identity line that contains "firmware".
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: What `ps3300 --version` prints, if you used it.
+  - type: input
+    id: interface
+    attributes:
+      label: Audio interface
+      description: If you recorded the synth.
+  - type: textarea
+    id: files
+    attributes:
+      label: Files
+      description: Attach recordings of the synth or tables if you have them. Check them for voices and private names first.

@@ -1,0 +1,26 @@
+[package]
+name = "ps3300-audio"
+description = "Records the PS-3300 FS through an audio input and measures held notes frame by frame"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[features]
+# Only the test harness needs a stand-in for the synth input.
+test-support = []
+
+[dependencies]
+atomic-waker = "1.1.2"
+cpal = "0.16"
+crc32fast = "1.5"
+rustfft = "6"
+hound = "3"
+png = "0.18"
+serde.workspace = true
+tracing.workspace = true
+
+[lints]
+workspace = true

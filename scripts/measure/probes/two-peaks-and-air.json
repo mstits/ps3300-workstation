@@ -1,0 +1,31 @@
+{
+  "description": "LEFT and CENTER follow vowel peaks directly. RIGHT articulates breath.",
+  "held_notes": {"keys":[84,86,89,91,94],"panel":3,"velocity":44},
+  "mirror_keys": {"panels":[2]},
+  "name": "Analog speech · two peaks and air",
+  "rules": [
+    {"band_hz":[150,850],"hysteresis_steps":1,"id":"p1_level","input":"voice_band_dbfs","map":{"from":[-58,-29],"kind":"linear","to":[0,0.28]},"max_rate_hz":100,"smoothing_ms":2,"target":{"field":"ch_volume","panels":[1]}},
+    {"band_hz":[850,2150],"hysteresis_steps":1,"id":"p2_level","input":"voice_band_dbfs","map":{"from":[-67,-44],"kind":"linear","to":[0,0.25]},"max_rate_hz":100,"smoothing_ms":2,"target":{"field":"ch_volume","panels":[2]}},
+    {"id":"vowel1","input":"voice_f1_hz","map":{"kind":"linear","from":[265,660],"to":[-7,7]},"target":{"field":"coarse_semitones","panels":[1]},"smoothing_ms":8,"hysteresis_steps":1,"max_rate_hz":70},
+    {"hysteresis_steps":1,"id":"r1_1","input":"voice_f1_hz","map":{"kind":"follow","scale":0.91},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[1]}},
+    {"hysteresis_steps":1,"id":"r1_2","input":"voice_f1_hz","map":{"kind":"follow","scale":1},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[1]}},
+    {"hysteresis_steps":1,"id":"r1_3","input":"voice_f1_hz","map":{"kind":"follow","scale":1.09},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[1]}},
+    {"id":"vowel2","input":"voice_f2_hz","map":{"kind":"linear","from":[980,2450],"to":[-7,7]},"target":{"field":"coarse_semitones","panels":[2]},"smoothing_ms":8,"hysteresis_steps":1,"max_rate_hz":70},
+    {"hysteresis_steps":1,"id":"r2_1","input":"voice_f2_hz","map":{"kind":"follow","scale":0.91},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[2]}},
+    {"hysteresis_steps":1,"id":"r2_2","input":"voice_f2_hz","map":{"kind":"follow","scale":1},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[2]}},
+    {"hysteresis_steps":1,"id":"r2_3","input":"voice_f2_hz","map":{"kind":"follow","scale":1.09},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[2]}},
+    {"hysteresis_steps":1,"id":"p3_hiss_1","input":"voice_hf_centroid_hz","map":{"from":[3500,6500],"kind":"linear","to":[0.74,0.94]},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_1","panels":[3]}},
+    {"hysteresis_steps":1,"id":"p3_hiss_2","input":"voice_hf_centroid_hz","map":{"from":[3500,6500],"kind":"linear","to":[0.72,0.92]},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_2","panels":[3]}},
+    {"hysteresis_steps":1,"id":"p3_hiss_3","input":"voice_hf_centroid_hz","map":{"from":[3500,6500],"kind":"linear","to":[0.7,0.9]},"max_rate_hz":50,"smoothing_ms":3,"target":{"field":"reso_3","panels":[3]}},
+    {"hysteresis_steps":1,"id":"air","input":"voice_band_dbfs","map":{"kind":"linear","from":[-73,-46],"to":[0,0.11]},"max_rate_hz":100,"smoothing_ms":2,"target":{"field":"ch_volume","panels":[3]},"band_hz":[3000,7900]}
+  ],
+  "setup": {
+    "all_panels": {"amp_mod_on":false,"coarse_semitones":0,"cutoff_mod_on":false,"em_attack":0,"em_decay":1,"em_release":0.1,"em_sustain":1,"expand":0,"kbd_filter_balance":0,"peak":0,"reso_intensity":0.8,"reso_mg2_mod_on":false,"scale":"ft8","sg_mod_on":false,"sg_waveform":"sawtooth"},
+    "mixer": {"ch1_on":true,"ch1_volume":0,"ch2_on":true,"ch2_volume":0,"ch3_on":true,"ch3_volume":0},
+    "panel_3": {"cutoff":1,"mg1_freq":1,"mg1_waveform":"pink_noise","reso_intensity":0.74,"scale":"ft4","sg_mod_mg1":0.25,"sg_mod_on":true,"sg_waveform":"sawtooth"},
+    "panel_1": {"sg_waveform":"triangle","scale":"ft8","cutoff":0.31,"mg1_freq":1,"mg1_waveform":"pink_noise","sg_mod_mg1":0,"sg_mod_on":false,"reso_intensity":0.56},
+    "panel_2": {"sg_waveform":"triangle","scale":"ft2","cutoff":0.39,"mg1_freq":1,"mg1_waveform":"pink_noise","sg_mod_mg1":0,"sg_mod_on":false,"reso_intensity":0.56}
+  },
+  "switches": [],
+  "voice_gate_dbfs": -54
+}

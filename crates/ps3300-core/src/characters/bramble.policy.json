@@ -1,0 +1,54 @@
+{
+  "name": "bramble",
+  "description": "Bramble is a small animal that lives under the keys. Tap a key and it chirps, hold one and it settles into a purr, play fast and it takes fright. High keys squeak and low keys grumble.",
+  "setup": {
+    "all_panels": {
+      "sg_waveform": "triangle",
+      "scale": "ft2",
+      "coarse_semitones": 0.0,
+      "fine_cents": 0.0,
+      "cutoff": 0.6,
+      "cutoff_mod_on": false,
+      "peak": 0.0,
+      "expand": 0.0,
+      "kbd_filter_balance": 0.0,
+      "reso_intensity": 0.0,
+      "reso_mg2_mod_on": false,
+      "em_attack": 0.0,
+      "em_decay": 1.0,
+      "em_sustain": 1.0,
+      "em_release": 0.1,
+      "amp_mod_on": false,
+      "sg_mod_on": true,
+      "sg_mod_ext": 0.0,
+      "sg_mod_mg1": 0.0
+    },
+    "panel_1": { "reso_1": 0.3, "reso_2": 0.55, "reso_3": 0.6, "reso_intensity": 0.35 },
+    "mixer": { "ch1_on": true, "ch2_on": true, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.0 }
+  },
+  "switches": [
+    { "id": "held", "input": "key_held_s", "on_at": 0.8, "off_at": 0.7, "patch": { "panel_1": { "reso_intensity": 0.5 } } }
+  ],
+  "character": {
+    "name": "Bramble",
+    "panel": 1,
+    "steer": "keys",
+    "energy_input": { "input": "key_held_s", "from": [4.0, -2.4], "when": { "switch": "held", "on": true } },
+    "lift_input": { "input": "key_rate_hz", "from": [1.0, 5.0], "semitones": [0.0, 5.0] }
+  },
+  "rules": [
+    {
+      "id": "body",
+      "input": "key_highest",
+      "map": { "kind": "linear", "from": [48.0, 96.0], "to": [0.3, 0.85] },
+      "target": { "field": "reso_3", "panels": [1] }
+    },
+    {
+      "id": "mouth",
+      "input": "key_held_s",
+      "smoothing_ms": 60.0,
+      "map": { "kind": "linear", "from": [0.0, 3.0], "to": [0.75, 0.35] },
+      "target": { "field": "reso_2", "panels": [1] }
+    }
+  ]
+}

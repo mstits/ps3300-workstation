@@ -1,0 +1,21 @@
+#!/bin/sh
+# Cap the debug build folder. Cargo never deletes an outdated artifact, so every changed test
+# binary stays under its own hash and target/debug grows without end (75.6 GiB by 2026-12-13).
+# The commit gate runs the tests first, so a commit is the moment the folder is
+# known good to drop: past the cap, target/debug goes and the next test run rebuilds it from
+# clean (about 30 s). target/release, the app, is left alone. Never blocks the commit.
+#
+# Turned on per clone with: git config core.hooksPath .githooks
+# The cap in GB: PS3300_TARGET_CAP_GB, default 20.
+
+cap_gb="${PS3300_TARGET_CAP_GB:-20}"
+dir="$(git rev-parse --show-toplevel)/target/debug"
+[ -d "$dir" ] || exit 0
+kb=$(du -sk "$dir" 2>/dev/null | cut -f1)
+[ -n "$kb" ] || exit 0
+if [ "$kb" -gt $((cap_gb * 1024 * 1024)) ]; then
+    gb=$((kb / 1024 / 1024))
+    rm -rf "$dir"
+    echo "pre-commit: target/debug was ${gb} GB, over the ${cap_gb} GB cap; removed. The next test run rebuilds it." >&2
+fi
+exit 0

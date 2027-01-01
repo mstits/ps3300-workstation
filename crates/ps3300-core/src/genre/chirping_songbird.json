@@ -1,0 +1,69 @@
+{
+ "file": "45_Chirping_Songbird.ps3300.json",
+ "name": "Chirping Songbird",
+ "category": "FX",
+ "tags": [
+  "ambient",
+  "bird",
+  "chirp",
+  "pitch-lfo"
+ ],
+ "description": "Bird chirps from a single oscillator: the filtered-triangle sine on LEFT at 4' with MG1 as a falling sawtooth (saw_1) on pitch at about 9 Hz, so every cycle is a downward chirp. Hold key 93 (A6) in bursts of about 0.7 s; nearby high keys work too. Measured on key 93 over three takes: 9.1 Hz and falling, as in the target; pitch range 4.7 to 4.9 semitones (p2 to p98) against 4.5 to 4.7, centred within 0.1 semitone. With the LFO phase lined up, the pitch path matches within 0.50 to 0.61 semitone RMS with 79 to 82% of frames inside half a semitone, closer than the target's two bursts match each other (0.64, 69%). The onset lands within one 20 ms frame and the note is gone 40 ms after release, as in the target. MG1 free-runs, so each burst starts at a random point of the chirp: the unaligned score swings from 1 to 90% of frames inside half a semitone take to take. The target's level wobble with pitch (0 to -13 dB) comes out as 0 to -4 dB here. Fitted on the synth against a render of a self-oscillating ladder filter model driven by a written chirp target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": true,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.18,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.5,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.2,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.25,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "saw_1",
+   "mg1_freq": 0.47,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "sg_mod_mg1": 0.052
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 0.95,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  }
+ }
+}

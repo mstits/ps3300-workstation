@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img">
+  <title>PS-3300 Workstation. A voice under every key. For the Korg PS-3300 FS. A preview. Not made or endorsed by Korg.</title>
+  <defs>
+    <!-- The small lines are drawn from these letters: baseline at 200, tops of the low letters at 100. -->
+    <path id="a" d="M100 100V200M100 150A50 50 0 1 1 0 150A50 50 0 1 1 100 150"/>
+    <path id="b" d="M0 50V200M0 150A50 50 0 1 1 100 150A50 50 0 1 1 0 150"/>
+    <path id="c" d="M85 117A50 50 0 1 0 85 183"/>
+    <path id="d" d="M100 50V200M100 150A50 50 0 1 1 0 150A50 50 0 1 1 100 150"/>
+    <path id="e" d="M0 150H100A50 50 0 1 0 87 184"/>
+    <path id="f" d="M54 52Q24 46 24 80V200M0 104H50"/>
+    <path id="g" d="M100 100V198A48 48 0 0 1 12 224M100 150A50 50 0 1 1 0 150A50 50 0 1 1 100 150"/>
+    <path id="h" d="M0 50V200M0 144A42 42 0 0 1 84 144V200"/>
+    <path id="i" d="M0 100V200M0 58V58.1"/>
+    <path id="k" d="M0 50V200M66 100L2 158M26 138L70 200"/>
+    <path id="m" d="M0 100V200M0 138A38 38 0 0 1 76 138V200M76 138A38 38 0 0 1 152 138V200"/>
+    <path id="n" d="M0 100V200M0 144A42 42 0 0 1 84 144V200"/>
+    <path id="o" d="M100 150A50 50 0 1 1 0 150A50 50 0 1 1 100 150"/>
+    <path id="p" d="M0 100V248M0 150A50 50 0 1 1 100 150A50 50 0 1 1 0 150"/>
+    <path id="r" d="M0 100V200M0 146A44 44 0 0 1 44 102"/>
+    <path id="s" d="M68 114Q56 100 36 100C14 100 4 112 4 125C4 144 22 146 37 150S70 156 70 176C70 190 57 200 36 200Q14 200 2 184"/>
+    <path id="t" d="M24 62V168Q24 200 56 200M0 104H54"/>
+    <path id="u" d="M0 100V156A42 42 0 0 0 84 156M84 100V200"/>
+    <path id="v" d="M0 100L42 200L84 100"/>
+    <path id="w" d="M0 100L33 200L66 104L99 200L132 100"/>
+    <path id="y" d="M0 100L42 196M84 100L36 218Q26 242 0 242"/>
+    <path id="A" d="M0 200L58 55L116 200M20 152H96"/>
+    <path id="F" d="M0 200V55H78M0 126H66"/>
+    <path id="K" d="M0 55V200M86 55L2 140M34 110L90 200"/>
+    <path id="N" d="M0 200V55L94 200V55"/>
+    <path id="P" d="M0 200V55H50A40 40 0 0 1 50 135H0"/>
+    <path id="S" d="M84 80Q72 55 44 55C18 55 4 70 4 90C4 114 24 121 46 126S90 138 90 163C90 186 70 200 46 200Q14 200 2 172"/>
+    <path id="three" d="M4 74Q16 55 42 55A35 35 0 0 1 42 125H32M42 125A37.5 37.5 0 0 1 42 200Q12 200 0 178"/>
+    <path id="zero" d="M0 127.5A44 72.5 0 1 1 88 127.5A44 72.5 0 1 1 0 127.5"/>
+    <path id="hyphen" d="M0 140H44"/>
+    <path id="stop" d="M0 200V200.1"/>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0E0E10"/>
+
+  <!-- The mark, with keys that run off the top edge. -->
+  <g transform="translate(49 64) scale(.94)">
+    <path fill="#DA6026" d="M16 -80H134V240H168V432a30 30 0 0 1-30 30H46a30 30 0 0 1-30-30Z"/>
+    <path fill="#F0AA28" d="M214 -80H298V240H332V466a30 30 0 0 1-30 30H210a30 30 0 0 1-30-30V240H214Z"/>
+    <path fill="#6EECD6" d="M378 -80H496V432a30 30 0 0 1-30 30H374a30 30 0 0 1-30-30V240H378Z"/>
+    <g fill="#0E0E10">
+      <circle cx="62" cy="292" r="14"/><circle cx="122" cy="292" r="14"/>
+      <circle cx="226" cy="292" r="14"/><circle cx="286" cy="292" r="14"/>
+      <circle cx="390" cy="292" r="14"/><circle cx="450" cy="292" r="14"/>
+      <ellipse cx="256" cy="396" rx="42" ry="62"/>
+      <path d="M380 346H460a14 14 0 0 1 14 14a54 54 0 0 1-108 0a14 14 0 0 1 14-14Z"/>
+    </g>
+    <path fill="none" stroke="#0E0E10" stroke-width="20" stroke-linecap="round" d="M56 366Q92 404 128 366"/>
+  </g>
+
+  <!-- The patch cord and its plug. -->
+  <path fill="none" stroke="#6EECD6" stroke-width="13" d="M444 492C444 564 540 586 620 586C840 586 880 540 1084 540"/>
+  <g transform="translate(1080 540) scale(1.08)">
+    <rect y="-15" width="66" height="30" rx="10" fill="#6EECD6"/>
+    <path fill="#E0DBCD" d="M72 -9H112L124 -4V4L112 9H72Z"/>
+  </g>
+
+  <!-- The name, drawn as in lockup-dark.svg. -->
+  <g transform="translate(303 61) scale(.76)" fill="none" stroke="#E0DBCD" stroke-linecap="round" stroke-linejoin="round">
+    <!-- P S - 3 3 0 0 -->
+    <g transform="translate(377 -25.5)" stroke-width="25">
+      <path d="M0 200V50H46A44 44 0 0 1 46 138H0"/>
+      <path transform="translate(131)" d="M86 76C79 59 65 50 47 50C22 50 7 65 7 86C7 110 26 118 48 124C72 130 92 139 92 163C92 186 73 200 47 200C24 200 8 190 1 172"/>
+      <path d="M263 134H309"/>
+      <path transform="translate(349)" d="M4 75C10 59 24 50 42 50A36 36 0 0 1 42 122H30M42 122A39 39 0 0 1 42 200C21 200 6 190 0 172"/>
+      <path transform="translate(472)" d="M4 75C10 59 24 50 42 50A36 36 0 0 1 42 122H30M42 122A39 39 0 0 1 42 200C21 200 6 190 0 172"/>
+      <ellipse cx="641" cy="125" rx="46" ry="75"/>
+      <ellipse cx="775" cy="125" rx="46" ry="75"/>
+    </g>
+    <!-- W o r k s t a t i o n -->
+    <g transform="translate(373.9 185.4) scale(.646)" stroke-width="29">
+      <path d="M0 50L42 200L84 74L126 200L168 50"/>
+      <circle cx="240" cy="150" r="50"/>
+      <path d="M339 102V200M339 146A44 44 0 0 1 383 102"/>
+      <path d="M432 50V200M498 100L434 158M458 138L502 200"/>
+      <path transform="translate(540)" d="M70 118C64 106 52 100 37 100C16 100 5 110 5 124C5 141 20 145 38 149C58 153 73 158 73 176C73 191 59 200 38 200C19 200 6 193 0 181"/>
+      <path d="M675 62V166Q675 200 709 200M651 102H707"/>
+      <circle cx="801" cy="150" r="50"/>
+      <path d="M851 102V200"/>
+      <path d="M920 62V166Q920 200 954 200M896 102H952"/>
+      <path d="M999 102V200"/>
+      <circle cx="1098" cy="150" r="50"/>
+      <path d="M1197 102V200M1197 144A42 42 0 0 1 1281 144V200"/>
+      <circle cx="999" cy="58" r="18" fill="#DA6026" stroke="none"/>
+    </g>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A voice under every key. -->
+    <g transform="translate(583 326) scale(.23)" stroke="#E0DBCD" stroke-width="22">
+      <use href="#A"/>
+      <use href="#v" x="196"/><use href="#o" x="321"/><use href="#i" x="476"/><use href="#c" x="531"/><use href="#e" x="657"/>
+      <use href="#u" x="858"/><use href="#n" x="1004"/><use href="#d" x="1143"/><use href="#e" x="1298"/><use href="#r" x="1453"/>
+      <use href="#e" x="1584"/><use href="#v" x="1725"/><use href="#e" x="1850"/><use href="#r" x="2005"/><use href="#y" x="2083"/>
+      <use href="#k" x="2261"/><use href="#e" x="2372"/><use href="#y" x="2513"/><use href="#stop" x="2645"/>
+    </g>
+    <!-- for the Korg PS-3300 FS -->
+    <g transform="translate(576 398) scale(.18)" stroke="#F0AA28" stroke-width="22">
+      <use href="#f" x="37"/><use href="#o" x="119"/><use href="#r" x="274"/>
+      <use href="#t" x="398"/><use href="#h" x="502"/><use href="#e" x="641"/>
+      <use href="#K" x="842"/><use href="#o" x="973"/><use href="#r" x="1128"/><use href="#g" x="1213"/>
+      <use href="#P" x="1421"/><use href="#S" x="1559"/><use href="#hyphen" x="1690"/><use href="#three" x="1775"/><use href="#three" x="1903"/><use href="#zero" x="2031"/><use href="#zero" x="2167"/>
+      <use href="#F" x="2356"/><use href="#S" x="2475"/>
+    </g>
+    <!-- A preview. Not made or endorsed by Korg. -->
+    <g transform="translate(583 455) scale(.132)" stroke="#E0DBCD" stroke-width="21">
+      <use href="#A"/>
+      <use href="#p" x="210"/><use href="#r" x="365"/><use href="#e" x="450"/><use href="#v" x="591"/><use href="#i" x="723"/><use href="#e" x="778"/><use href="#w" x="919"/><use href="#stop" x="1099"/>
+      <use href="#N" x="1207"/><use href="#o" x="1356"/><use href="#t" x="1497"/>
+      <use href="#m" x="1647"/><use href="#a" x="1854"/><use href="#d" x="2009"/><use href="#e" x="2164"/>
+      <use href="#o" x="2358"/><use href="#r" x="2513"/>
+      <use href="#e" x="2644"/><use href="#n" x="2799"/><use href="#d" x="2938"/><use href="#o" x="3093"/><use href="#r" x="3248"/><use href="#s" x="3333"/><use href="#e" x="3451"/><use href="#d" x="3599"/>
+      <use href="#b" x="3807"/><use href="#y" x="3948"/>
+      <use href="#K" x="4126"/><use href="#o" x="4257"/><use href="#r" x="4412"/><use href="#g" x="4497"/><use href="#stop" x="4659"/>
+    </g>
+  </g>
+</svg>

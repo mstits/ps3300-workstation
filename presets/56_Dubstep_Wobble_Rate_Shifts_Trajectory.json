@@ -1,0 +1,340 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "Dubstep Wobble Rate Shifts",
+  "description": "An original wobble bass in the style of late-2000s dubstep: one sawtooth whose low-pass sweeps up and down at tempo divisions of 140 BPM that change on the beat (quarters for two beats, then eighths, eighth triplets, sixteenths and quarters on F1, then eighths and a half note on G#1). LEFT only, sawtooth at 16', CUTOFF 0.2913, PEAK 0.8976 (resonator intensity 0, so no speaker saver), CUTOFF MOD on with MG1 depth 0.4331, MG1 triangle at 0.3386 (about 2.4 Hz, a quarter-note wobble at 140 BPM), EM ATTACK 0, DECAY 1.0, SUSTAIN 1.0, RELEASE 0.1024, CH1 0.8504; CENTER and RIGHT are off. Play it with play_trajectory; it runs 4.5 s on keys 53 and 56 (F1 and G#1 at 16') and steps MG1 FREQUENCY through CC 43, 52, 57, 60 and 34 for the divisions. Held on its own from the start patch, any key wobbles at the quarter-note rate. The trajectory does not restore MG1: it ends at CC 34, the half-note rate, and the patch stays there after the gesture, so keys held afterwards wobble at the half-note rate until the preset is reloaded. Measured against the reference over two takes of the final patch, with the brightness track (energy above 400 Hz re total, 40 ms windows every 1 ms): wobble rates 2.38 to 2.39 Hz against 2.43 for the quarters, 4.83 to 4.85 against 4.88 for the eighths, 7.19 to 7.30 against 7.25 for the triplets, 8.77 to 8.93 against 9.01 for the sixteenths and 4.88 to 5.05 against 4.90 for the G#1 eighths; the one-beat quarter holds a single cycle and reads 2.59 to 3.11 against 2.71. The sweep runs from -37 to -45 dB at the bottom to -10.2 to -10.6 dB at the top against -37 to -41 and -8.1 to -8.7, a swing of 26 to 35 dB against 28 to 33. Level path RMS 4.9 to 5.1 dB, take peak -19 dBFS. What the synth cannot do here: restart MG1 on a note or a beat, so the wobble's phase against the beat is wherever the free-running LFO sits (over four takes the half-note bar reads a swing anywhere from 18.6 to 31.9 dB against 32.6); sing a resonant peak, since even PEAK 0.9 leaves the top 2 dB duller than the target; or make the distorted growl of later dubstep. One CC of MG1 FREQUENCY is 8 to 19% of rate here, so the sixteenths sit 3% slow at CC 60 and 16% fast at CC 61. Fitted on the synth against a render of a written target, not a recording of the original.",
+  "category": "Trajectory",
+  "tags": [
+    "dubstep",
+    "bass",
+    "wobble",
+    "lfo-filter",
+    "sequence"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft16",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.2913386,
+        "peak": 0.8976378,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": true,
+        "cutoff_mod_mg1": 0.43307087,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.10236221,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.33858266,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft16",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.24409449,
+        "peak": 0.503937,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.10236221,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft16",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.24409449,
+        "peak": 0.503937,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.10236221,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": true,
+      "ch2_on": false,
+      "ch3_on": false,
+      "ch1_volume": 0.8503937,
+      "ch2_volume": 0.0,
+      "ch3_volume": 0.0,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "Dubstep wobble rate shifts",
+    "duration_ms": 4529,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.33858
+          }
+        }
+      },
+      {
+        "time_norm": 0.297465,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.33858
+          }
+        }
+      },
+      {
+        "time_norm": 0.299673,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.40945
+          }
+        }
+      },
+      {
+        "time_norm": 0.392108,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.40945
+          }
+        }
+      },
+      {
+        "time_norm": 0.394316,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.44882
+          }
+        }
+      },
+      {
+        "time_norm": 0.486751,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.44882
+          }
+        }
+      },
+      {
+        "time_norm": 0.488959,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.47244
+          }
+        }
+      },
+      {
+        "time_norm": 0.581394,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.47244
+          }
+        }
+      },
+      {
+        "time_norm": 0.583602,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.33858
+          }
+        }
+      },
+      {
+        "time_norm": 0.676015,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.33858
+          }
+        }
+      },
+      {
+        "time_norm": 0.678223,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.40945
+          }
+        }
+      },
+      {
+        "time_norm": 0.770658,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.40945
+          }
+        }
+      },
+      {
+        "time_norm": 0.772866,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.26772
+          }
+        }
+      },
+      {
+        "time_norm": 1.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "mg1_freq": 0.26772
+          }
+        }
+      }
+    ],
+    "audition_notes": [
+      {
+        "time_norm": 0.110409,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.678229,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.678229,
+        "notes": [
+          56
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.867502,
+        "notes": [
+          56
+        ],
+        "velocity": 100,
+        "action": "release"
+      }
+    ],
+    "release_notes_at_end": true
+  }
+}

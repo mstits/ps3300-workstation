@@ -1,0 +1,20 @@
+/target/
+.DS_Store
+__pycache__/
+*.pyc
+# Left beside snapshots by UPDATE_SNAPSHOTS runs
+*.old.png
+*.diff.png
+*.new.png
+# The app's log and the files of a --spike run
+*.log
+/spike-out/
+# Editors and Python environments
+.idea/
+.vscode/
+*.swp
+.venv/
+# Presets saved by an app run from the checkout, with the copies kept beside them; the numbered
+# factory presets stay tracked
+/presets/*.json*
+!/presets/[0-9][0-9]_*.json

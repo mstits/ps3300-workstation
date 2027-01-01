@@ -1,0 +1,64 @@
+{
+ "file": "20_Plucked_Pulse_Harp.ps3300.json",
+ "name": "Plucked Pulse Harp",
+ "tags": ["console", "16-bit", "sampled"],
+ "tuning": {"stored_as": "intended"},
+ "description": "Plucked harp in the style of 16-bit console role-playing games, which play short samples. RIGHT panel only: PULSE (about 9% duty on this unit) at 4', low-pass CUTOFF 0.25 with PEAK 0.6 and KBD FILTER BALANCE +0.2 so the harmonic profile holds from C4 to G5. Pluck envelope: attack 0, DECAY 0.8, SUSTAIN 0, RELEASE 0.2, which loses 14 to 22 dB over 1.5 s against the reference's 22 dB. Stored at its intended pitch: on this unit it was fitted at FINE +12 cents to cancel the flat RIGHT panel, and the unit profile now adds that correction at load. An interpretation, not a sample match: H2 to H5 come out 0.4 to 5 dB under the reference, and the pluck-position null at H7 cannot be made (synth -29 dB, reference -39 dB). Play it with a hall reverb or delay after the synth; the chip's echo is not on the PS-3300. Fitted on the synth against a render of the chip built from its documented spec, not a console recording.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "rectangle_1",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.25,
+   "peak": 0.6,
+   "kbd_filter_balance": 0.2,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 0.8,
+   "em_sustain": 0.0,
+   "em_release": 0.2,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": false,
+   "ch2_on": false,
+   "ch3_on": true,
+   "ch1_volume": 0.0,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.85
+  },
+  "panel_3": {
+   "sg_waveform": "pulse",
+   "scale": "ft4",
+   "fine_cents": 0.0
+  }
+ }
+}

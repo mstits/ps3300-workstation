@@ -1,0 +1,124 @@
+# An encyclopedia gives 1852 for the first printing of the words. That print was not read here. The tune
+# was published in the 1880s: the notes are those of "Row Your Boat" by E. O. Lyte in the Franklin Square
+# Song Collection, page 69, moved from D to A. Both are in the public domain. There "-ly" of "gently"
+# stays on the note of "gent-". Modern copies may have it a step lower. Six eighths a bar: a beat is
+# three of them, so 1/3 is an eighth. From A2 to A3.
+says    row, row, row your boat, gently down the stream, merrily, merrily, merrily, merrily, life is but a dream
+seed    14
+pitch   notes
+beat    675
+start   200
+
+rest  *
+# row
+r     90   A2
+at 0
+ow    *    A2   strong
+# row
+r     90   A2
+at 1
+ow    *    A2   strong
+# row
+r     90   A2
+at 2
+ow    *    A2   strong
+# your
+y     70   B2
+at 2+2/3
+er    *    B2   weak
+# boat
+b     80   C#3
+at 3
+ow    *    C#3  strong
+t-    80
+# gently
+jh    100  C#3
+at 4
+eh    *    C#3  strong
+n     70   C#3
+t     90   C#3
+l     45   C#3
+at 4+2/3
+iy    *    C#3  weak
+# down
+d     75   C#3
+at 5
+aw    *    C#3  strong
+n     80   C#3
+# the
+dh    50   D3
+at 5+2/3
+ax    *    D3   weak
+# stream
+s     80   E3
+t-    42   E3
+r     40   E3
+at 6
+iy    *    E3   strong
+m     130  E3
+rest  150
+# merrily
+m     70   A3
+at 8
+eh    *    A3   strong
+r     70   A3
+at 8+1/3
+ih    *    A3
+l     60   A3
+at 8+2/3
+iy    *    A3
+# merrily
+m     70   E3
+at 9
+eh    *    E3   strong
+r     70   E3
+at 9+1/3
+ih    *    E3
+l     60   E3
+at 9+2/3
+iy    *    E3
+# merrily
+m     70   C#3
+at 10
+eh    *    C#3  strong
+r     70   C#3
+at 10+1/3
+ih    *    C#3
+l     60   C#3
+at 10+2/3
+iy    *    C#3
+# merrily
+m     70   A2
+at 11
+eh    *    A2   strong
+r     70   A2
+at 11+1/3
+ih    *    A2
+l     60   A2
+at 11+2/3
+iy    *    A2
+# life
+l     80   E3
+at 12
+ay    *    E3   strong
+f     95
+# is
+at 12+2/3
+ih    *    D3   weak
+z     70   D3
+# but
+b     70   C#3
+at 13
+ah    *    C#3  strong
+t-    75
+# a
+at 13+2/3
+ax    *    B2   weak
+# dream
+d     70   A2
+r     65   A2
+at 14
+iy    *    A2   strong
+m     160  A2
+at 15+2/3
+rest  60

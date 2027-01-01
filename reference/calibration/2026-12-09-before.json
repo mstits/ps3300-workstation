@@ -1,0 +1,497 @@
+{
+ "applied": false,
+ "input": {
+  "device": "microAUDIO 722",
+  "sample_rate": 192000
+ },
+ "measured_at_unix_s": 1796796861,
+ "note": "The pots drift over hours: re-run to confirm, and run it again before a session that depends on pitch. set_microtuning overwrites the TEMPERAMENT pots; to keep a temperament and this correction, pass the temperament as target_cents here.",
+ "note_swoop_paused": false,
+ "panels": [
+  {
+   "coarse_semitones": 0.0,
+   "current": {
+    "fine_cents": 0.0,
+    "temperament_cents": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expect_offset_semitones": 0.0,
+   "keys": [
+    {
+     "cents_off": -8.0,
+     "key": 60,
+     "level_dbfs": -23.600000381469727,
+     "measured_hz": 260.3999938964844,
+     "pitch_class": "C",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -15.0,
+     "key": 61,
+     "level_dbfs": -23.700000762939453,
+     "measured_hz": 274.79998779296875,
+     "pitch_class": "C#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -7.0,
+     "key": 62,
+     "level_dbfs": -24.5,
+     "measured_hz": 292.5,
+     "pitch_class": "D",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -17.0,
+     "key": 63,
+     "level_dbfs": -24.600000381469727,
+     "measured_hz": 308.0,
+     "pitch_class": "D#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -6.0,
+     "key": 64,
+     "level_dbfs": -23.899999618530273,
+     "measured_hz": 328.6000061035156,
+     "pitch_class": "E",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -21.0,
+     "key": 65,
+     "level_dbfs": -23.700000762939453,
+     "measured_hz": 345.1000061035156,
+     "pitch_class": "F",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -10.0,
+     "key": 66,
+     "level_dbfs": -24.0,
+     "measured_hz": 367.8999938964844,
+     "pitch_class": "F#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -19.0,
+     "key": 67,
+     "level_dbfs": -24.100000381469727,
+     "measured_hz": 387.79998779296875,
+     "pitch_class": "G",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -9.0,
+     "key": 68,
+     "level_dbfs": -23.100000381469727,
+     "measured_hz": 413.1000061035156,
+     "pitch_class": "G#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -15.0,
+     "key": 69,
+     "level_dbfs": -23.0,
+     "measured_hz": 436.20001220703125,
+     "pitch_class": "A",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -6.0,
+     "key": 70,
+     "level_dbfs": -23.0,
+     "measured_hz": 464.5,
+     "pitch_class": "A#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -11.0,
+     "key": 71,
+     "level_dbfs": -23.0,
+     "measured_hz": 490.79998779296875,
+     "pitch_class": "B",
+     "verdict": "ok"
+    }
+   ],
+   "name": "LEFT",
+   "panel": 1,
+   "proposal": {
+    "clamped": [],
+    "error_cents": [
+     -8.0,
+     -15.0,
+     -7.0,
+     -17.0,
+     -6.0,
+     -21.0,
+     -10.0,
+     -19.0,
+     -9.0,
+     -15.0,
+     -6.0,
+     -11.0
+    ],
+    "fine_cents": 12.0,
+    "mean_error_cents": -12.0,
+    "measured_keys": 12,
+    "spread_cents": 15.0,
+    "temperament_cents": [
+     -4.0,
+     3.0,
+     -5.0,
+     5.0,
+     -6.0,
+     9.0,
+     -2.0,
+     7.0,
+     -3.0,
+     3.0,
+     -6.0,
+     -1.0
+    ]
+   }
+  },
+  {
+   "coarse_semitones": 0.0,
+   "current": {
+    "fine_cents": 0.0,
+    "temperament_cents": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expect_offset_semitones": 0.0,
+   "keys": [
+    {
+     "cents_off": -3.0,
+     "key": 60,
+     "level_dbfs": -23.100000381469727,
+     "measured_hz": 261.1000061035156,
+     "pitch_class": "C",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -1.0,
+     "key": 61,
+     "level_dbfs": -23.299999237060547,
+     "measured_hz": 277.0,
+     "pitch_class": "C#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -7.0,
+     "key": 62,
+     "level_dbfs": -24.100000381469727,
+     "measured_hz": 292.6000061035156,
+     "pitch_class": "D",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -17.0,
+     "key": 63,
+     "level_dbfs": -24.200000762939453,
+     "measured_hz": 308.1000061035156,
+     "pitch_class": "D#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -14.0,
+     "key": 64,
+     "level_dbfs": -23.399999618530273,
+     "measured_hz": 327.0,
+     "pitch_class": "E",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -12.0,
+     "key": 65,
+     "level_dbfs": -23.200000762939453,
+     "measured_hz": 346.8999938964844,
+     "pitch_class": "F",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -15.0,
+     "key": 66,
+     "level_dbfs": -23.799999237060547,
+     "measured_hz": 366.70001220703125,
+     "pitch_class": "F#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -8.0,
+     "key": 67,
+     "level_dbfs": -23.799999237060547,
+     "measured_hz": 390.29998779296875,
+     "pitch_class": "G",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -14.0,
+     "key": 68,
+     "level_dbfs": -22.799999237060547,
+     "measured_hz": 412.0,
+     "pitch_class": "G#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -11.0,
+     "key": 69,
+     "level_dbfs": -22.700000762939453,
+     "measured_hz": 437.29998779296875,
+     "pitch_class": "A",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -8.0,
+     "key": 70,
+     "level_dbfs": -22.899999618530273,
+     "measured_hz": 464.0,
+     "pitch_class": "A#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -7.0,
+     "key": 71,
+     "level_dbfs": -22.899999618530273,
+     "measured_hz": 491.8999938964844,
+     "pitch_class": "B",
+     "verdict": "ok"
+    }
+   ],
+   "name": "CENTER",
+   "panel": 2,
+   "proposal": {
+    "clamped": [],
+    "error_cents": [
+     -3.0,
+     -1.0,
+     -7.0,
+     -17.0,
+     -14.0,
+     -12.0,
+     -15.0,
+     -8.0,
+     -14.0,
+     -11.0,
+     -8.0,
+     -7.0
+    ],
+    "fine_cents": 9.800000190734863,
+    "mean_error_cents": -9.800000190734863,
+    "measured_keys": 12,
+    "spread_cents": 16.0,
+    "temperament_cents": [
+     -6.800000190734863,
+     -8.800000190734863,
+     -2.799999952316284,
+     7.300000190734863,
+     4.300000190734863,
+     2.299999952316284,
+     5.300000190734863,
+     -1.7999999523162842,
+     4.300000190734863,
+     1.2999999523162842,
+     -1.7999999523162842,
+     -2.799999952316284
+    ]
+   }
+  },
+  {
+   "coarse_semitones": 0.0,
+   "current": {
+    "fine_cents": 0.0,
+    "temperament_cents": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "expect_offset_semitones": 0.0,
+   "keys": [
+    {
+     "cents_off": -20.0,
+     "key": 60,
+     "level_dbfs": -22.799999237060547,
+     "measured_hz": 258.6000061035156,
+     "pitch_class": "C",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -3.0,
+     "key": 61,
+     "level_dbfs": -22.899999618530273,
+     "measured_hz": 276.79998779296875,
+     "pitch_class": "C#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -5.0,
+     "key": 62,
+     "level_dbfs": -23.600000381469727,
+     "measured_hz": 292.79998779296875,
+     "pitch_class": "D",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -9.0,
+     "key": 63,
+     "level_dbfs": -23.799999237060547,
+     "measured_hz": 309.3999938964844,
+     "pitch_class": "D#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -10.0,
+     "key": 64,
+     "level_dbfs": -23.0,
+     "measured_hz": 327.70001220703125,
+     "pitch_class": "E",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -10.0,
+     "key": 65,
+     "level_dbfs": -23.0,
+     "measured_hz": 347.20001220703125,
+     "pitch_class": "F",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -14.0,
+     "key": 66,
+     "level_dbfs": -23.299999237060547,
+     "measured_hz": 367.1000061035156,
+     "pitch_class": "F#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -15.0,
+     "key": 67,
+     "level_dbfs": -23.5,
+     "measured_hz": 388.6000061035156,
+     "pitch_class": "G",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -4.0,
+     "key": 68,
+     "level_dbfs": -22.399999618530273,
+     "measured_hz": 414.3999938964844,
+     "pitch_class": "G#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -15.0,
+     "key": 69,
+     "level_dbfs": -22.200000762939453,
+     "measured_hz": 436.20001220703125,
+     "pitch_class": "A",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -14.0,
+     "key": 70,
+     "level_dbfs": -22.299999237060547,
+     "measured_hz": 462.3999938964844,
+     "pitch_class": "A#",
+     "verdict": "ok"
+    },
+    {
+     "cents_off": -10.0,
+     "key": 71,
+     "level_dbfs": -22.5,
+     "measured_hz": 490.8999938964844,
+     "pitch_class": "B",
+     "verdict": "ok"
+    }
+   ],
+   "name": "RIGHT",
+   "panel": 3,
+   "proposal": {
+    "clamped": [],
+    "error_cents": [
+     -20.0,
+     -3.0,
+     -5.0,
+     -9.0,
+     -10.0,
+     -10.0,
+     -14.0,
+     -15.0,
+     -4.0,
+     -15.0,
+     -14.0,
+     -10.0
+    ],
+    "fine_cents": 10.800000190734863,
+    "mean_error_cents": -10.800000190734863,
+    "measured_keys": 12,
+    "spread_cents": 17.0,
+    "temperament_cents": [
+     9.300000190734863,
+     -7.800000190734863,
+     -5.800000190734863,
+     -1.7999999523162842,
+     -0.800000011920929,
+     -0.800000011920929,
+     3.299999952316284,
+     4.300000190734863,
+     -6.800000190734863,
+     4.300000190734863,
+     3.299999952316284,
+     -0.800000011920929
+    ]
+   }
+  }
+ ],
+ "pot_step_cents": 1.5700000524520874,
+ "target_cents": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "undo_label": null,
+ "written": []
+}

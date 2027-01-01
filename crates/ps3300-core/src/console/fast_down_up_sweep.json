@@ -1,0 +1,618 @@
+{
+ "file": "24_Fast_Down_Up_Sweep_Trajectory.json",
+ "name": "Fast Down-Up Sweep",
+ "tags": ["console", "arcade", "wavetable"],
+ "tuning": {"stored_as": "intended"},
+ "description": "Original fast down-up pitch sweep on the 4-bit-sine voice: 880 Hz down to 220 Hz in six 16.5 ms frames and back up in five, stepped with LEFT footage (4', 8', 16') and COARSE on key 81 (A5), played twice 0.4 s apart. Original sweep values, checked by ear against the render; not a game sound effect. 9 to 10 of 11 frames land within 0.2 semitone of the render; the path is 1.55 semitones RMS because about one step per sweep lands a 10 ms tick late. Timbre is the wavetable voice's approximation. Stored at its intended pitch: on this unit it was fitted at FINE +15 cents to cancel the flat tuning, and the unit profile now adds that correction at load. Fitted on the synth against a render of the chip built from its documented spec, not a console recording.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.13,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.3,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.0,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 1.0,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  },
+  "panel_1": {
+   "scale": "ft4",
+   "coarse_semitones": 0.0
+  }
+ },
+ "trajectory": {
+  "name": "Fast Down-Up Sweep",
+  "duration_ms": 1300,
+  "keyframes": [
+   {
+    "time_norm": 0.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.22307692307692306,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       81
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.23076923076923075,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.2419230769230769,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.24346153846153845,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -2.81
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.2546153846153846,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -2.81
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.2561538461538461,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -6.16
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.2673076923076923,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -6.16
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.26884615384615385,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": 1.62
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.27999999999999997,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": 1.62
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.2815384615384615,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": -3.89
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.2926923076923077,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": -3.89
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.29423076923076924,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft16",
+      "coarse_semitones": -0.03
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.30538461538461537,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft16",
+      "coarse_semitones": -0.03
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.3069230769230769,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": -3.89
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.31807692307692303,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": -3.89
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.3196153846153846,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": 1.62
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.33076923076923076,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": 1.62
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.3323076923076923,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -6.16
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.34346153846153843,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -6.16
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.345,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -2.81
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.3561538461538461,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -2.81
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.35769230769230764,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.37038461538461537,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       81
+      ],
+      "velocity": 100,
+      "action": "release"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.6703846153846154,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       81
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.678076923076923,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.6892307692307691,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.6907692307692307,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -2.81
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7019230769230769,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -2.81
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7034615384615385,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -6.16
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7146153846153845,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -6.16
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.716153846153846,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": 1.62
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7273076923076923,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": 1.62
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7288461538461538,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": -3.89
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.74,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": -3.89
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7415384615384615,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft16",
+      "coarse_semitones": -0.03
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7526923076923077,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft16",
+      "coarse_semitones": -0.03
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7542307692307691,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": -3.89
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7653846153846153,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": -3.89
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7669230769230769,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": 1.62
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7780769230769231,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft8",
+      "coarse_semitones": 1.62
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7796153846153846,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -6.16
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7907692307692308,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -6.16
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.7923076923076923,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -2.81
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.8034615384615384,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": -2.81
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.8049999999999999,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.8176923076923076,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "scale": "ft4",
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       81
+      ],
+      "velocity": 100,
+      "action": "release"
+     }
+    ]
+   }
+  ]
+ }
+}

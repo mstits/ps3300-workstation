@@ -1,0 +1,63 @@
+[workspace]
+resolver = "3"
+members = ["crates/ps3300-core", "crates/ps3300-midi", "crates/ps3300-audio", "crates/ps3300-mcp", "crates/ps3300-app", "crates/ps3300-plan"]
+exclude = ["vendor"]
+
+# egui-wgpu 0.38.0 with the surface's format and colour space open to the app, which the release
+# has no setting for. docs/development.md says what differs and how to carry it to a new egui.
+[patch.crates-io]
+egui-wgpu = { path = "vendor/egui-wgpu" }
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT"
+repository = "https://github.com/mstits/ps3300-workstation"
+# The crates are parts of one app, not libraries for crates.io.
+publish = false
+
+[workspace.dependencies]
+ps3300-core = { path = "crates/ps3300-core" }
+ps3300-midi = { path = "crates/ps3300-midi" }
+ps3300-mcp = { path = "crates/ps3300-mcp" }
+ps3300-audio = { path = "crates/ps3300-audio" }
+ps3300-plan = { path = "crates/ps3300-plan" }
+
+rmcp = { version = "3.12", features = ["server", "macros", "transport-io", "transport-streamable-http-server", "client", "transport-streamable-http-client-reqwest", "elicitation"] }
+schemars = "1"
+eframe = { version = "0.38", default-features = false, features = ["clipboard", "glow", "default_fonts", "wayland", "x11"] }
+midir = "0.11"
+tokio = { version = "1", features = ["full"] }
+axum = "0.8"
+tokio-util = "0.7"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+jiff = { version = "1.1", default-features = false, features = ["std", "tz-system", "tzdb-zoneinfo"] }
+thiserror = "2"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Test and debug builds keep line numbers for backtraces but not full debug info. Measured
+# 2026-12-13 from clean: the workspace's test binaries took target/debug to 3.3 GB in 27 s, against
+# 4.3 GB in 36 s with full debug info. Old builds still pile up: .githooks/pre-commit caps them.
+[profile.dev]
+debug = "line-tables-only"
+
+# Stage integration tests stream audio against wall time. Keep debug assertions
+# and overflow checks, but let the DSP fit the same 10 ms cycle it has on stage.
+[profile.test.package.ps3300-audio]
+opt-level = 2
+
+# The planner is a search that works for seconds when optimised. Keep a debug build of the app,
+# and the tests, as quick.
+[profile.dev.package.ps3300-plan]
+opt-level = 2
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+print_stdout = "deny"

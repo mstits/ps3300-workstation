@@ -1,0 +1,78 @@
+{
+ "file": "64_Triphase_String_Machine.ps3300.json",
+ "name": "Triphase String Machine",
+ "category": "Strings",
+ "tags": [
+  "70s",
+  "string-machine",
+  "ensemble-chorus"
+ ],
+ "description": "Seventies string machine with its three-phase ensemble chorus: three sawtooths at 8', CUTOFF 0.33 with KBD FILTER BALANCE -0.41 to hold the filter near fixed, ATTACK 0.57, SUSTAIN 1.0, RELEASE 0.60. CENTER is the dry voice at FINE 0 and mixer 0.75 with no MG1; LEFT (FINE -4.7 cents, MG1 0.20, about 0.55 Hz, at step 1) and RIGHT (FINE +4.8 cents, MG1 0.43, read at 6.8 to 7.4 Hz, at step 2) are the wet voices at 0.40 and 0.35, kept under the dry one so the beating cannot cancel the fundamental. Hold chords from C3 to C4 for a bar or more. Measured on keys 60, 64, 67 and 72 against the render over four takes of the final patch: h2 to h8 at 2.5 to 3.2 dB mean error (1.5 to 4.6 per note, 28 present cells, none missing or extra; the starting patch read 4.4 dB, with G3 and C4 at 7.4 and 3.3 when three equal voices beat the fundamental down). Averaged over the four notes h2 to h6 sit 0.5 to 3.8 dB over the target and h7 and h8 0.1 to 2.5 dB under it. Pitch swing 5 to 16 cents peak to peak against 2 to 6, with the fast MG1 read on 9 of the 16 note readings (6.8 to 7.4 Hz against 5.4 to 7.2) and 1.5 to 2.1 Hz beating read on the other 7. On C3 the level path is 3.6 to 4.0 dB RMS from the target over 1.9 s on three takes: within 4 dB of it at 100 to 300 ms of the swell, then 1.8 to 5.8 dB below it between 0.5 and 1.0 s as the panels beat; at 300 ms after note off the take is 20 to 23 dB down against 27. Takes read -21 to -23 dBFS. What the synth cannot do here: it has no delay line, so the ensemble is detune plus a slow and a fast MG1 on separate panels; the three free running oscillators beat at the fundamental (1.5 Hz readings on some notes) where the target's chorus barely moves it, and the swirl of three phased BBD lines is not there. Fitted on the synth against a render of a written target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "sawtooth",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": -4.6875,
+   "coarse_semitones": 0.0,
+   "scale": "ft8",
+   "sg_mod_reverse": false,
+   "sg_mod_on": true,
+   "sg_mod_mg1": 0.0079,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.3307,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.4062,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.5669,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.5984,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_1": 0.2992,
+   "reso_2": 0.5039,
+   "reso_3": 0.7008,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.1969,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_2": {
+   "fine_cents": 0.0,
+   "sg_mod_mg1": 0.0,
+   "mg1_freq": 0.2126
+  },
+  "panel_3": {
+   "fine_cents": 4.7619,
+   "sg_mod_mg1": 0.0157,
+   "mg1_freq": 0.4331
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": true,
+   "ch1_volume": 0.4016,
+   "ch2_volume": 0.748,
+   "ch3_volume": 0.3465
+  }
+ }
+}

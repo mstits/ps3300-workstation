@@ -1,0 +1,978 @@
+{
+  "coarse_semitones": [
+    0.0,
+    0.3333333432674408,
+    0.6666666865348816
+  ],
+  "groups": [
+    {
+      "keys": "LEFT",
+      "level_dbfs": -30.862571716308594,
+      "lowest_octave_keys": 12,
+      "lowest_octave_sounding": 12,
+      "onset": {
+        "floor_rms": 0.0022835570853203535,
+        "latency_ms": 70.42694091796875,
+        "peak": 0.08948070555925369,
+        "t_s": 59.24240493774414,
+        "threshold": 0.022835571318864822
+      },
+      "peak_dbfs": -20.69382667541504,
+      "solo_power_sum_dbfs": -33.742061614990234
+    },
+    {
+      "keys": "CENTER",
+      "level_dbfs": -30.623014450073242,
+      "lowest_octave_keys": 12,
+      "lowest_octave_sounding": 12,
+      "onset": {
+        "floor_rms": 0.000019504615920595825,
+        "latency_ms": 42.17529296875,
+        "peak": 0.09381496906280518,
+        "t_s": 63.215667724609375,
+        "threshold": 0.004690748639404774
+      },
+      "peak_dbfs": -20.285356521606445,
+      "solo_power_sum_dbfs": -33.4354248046875
+    },
+    {
+      "keys": "RIGHT",
+      "level_dbfs": -31.11813735961914,
+      "lowest_octave_keys": 12,
+      "lowest_octave_sounding": 12,
+      "onset": {
+        "floor_rms": 0.00002039565697486978,
+        "latency_ms": 37.65106201171875,
+        "peak": 0.08450772613286972,
+        "t_s": 67.21183776855469,
+        "threshold": 0.004225386306643486
+      },
+      "peak_dbfs": -21.141498565673828,
+      "solo_power_sum_dbfs": -33.91466522216797
+    },
+    {
+      "keys": "all",
+      "level_dbfs": -25.97052574157715,
+      "lowest_octave_keys": 36,
+      "lowest_octave_sounding": 36,
+      "onset": {
+        "floor_rms": 0.000018160893887397833,
+        "latency_ms": 43.44940185546875,
+        "peak": 0.1537938416004181,
+        "t_s": 71.21958923339844,
+        "threshold": 0.0076896920800209045
+      },
+      "peak_dbfs": -13.473331451416016,
+      "solo_power_sum_dbfs": -28.921627044677734
+    }
+  ],
+  "guard_reference_db": [
+    {
+      "keys": "LEFT",
+      "level_db": -33.70051956176758
+    },
+    {
+      "keys": "CENTER",
+      "level_db": -33.39634323120117
+    },
+    {
+      "keys": "RIGHT",
+      "level_db": -33.910911560058594
+    },
+    {
+      "keys": "all",
+      "level_db": -28.892894744873047
+    }
+  ],
+  "reading": "Only the lowest octave per panel is read key by key: above it every fundamental is a harmonic of a lower key. level_vs_solo_sum_db near 0 means the voices add as the solo levels predict; far under it, voices were dropped or the output compresses.",
+  "solo": [
+    {
+      "key": 48,
+      "level_at_fundamental_dbfs": -49.14476776123047,
+      "panel": "LEFT",
+      "rms_dbfs": -50.236228942871094
+    },
+    {
+      "key": 49,
+      "level_at_fundamental_dbfs": -49.0152587890625,
+      "panel": "LEFT",
+      "rms_dbfs": -50.13328552246094
+    },
+    {
+      "key": 50,
+      "level_at_fundamental_dbfs": -49.94752883911133,
+      "panel": "LEFT",
+      "rms_dbfs": -50.859153747558594
+    },
+    {
+      "key": 51,
+      "level_at_fundamental_dbfs": -49.9595832824707,
+      "panel": "LEFT",
+      "rms_dbfs": -50.840667724609375
+    },
+    {
+      "key": 52,
+      "level_at_fundamental_dbfs": -49.213340759277344,
+      "panel": "LEFT",
+      "rms_dbfs": -50.27227020263672
+    },
+    {
+      "key": 53,
+      "level_at_fundamental_dbfs": -49.05044174194336,
+      "panel": "LEFT",
+      "rms_dbfs": -49.84294509887695
+    },
+    {
+      "key": 54,
+      "level_at_fundamental_dbfs": -50.186279296875,
+      "panel": "LEFT",
+      "rms_dbfs": -51.08769989013672
+    },
+    {
+      "key": 55,
+      "level_at_fundamental_dbfs": -50.19147872924805,
+      "panel": "LEFT",
+      "rms_dbfs": -50.99248504638672
+    },
+    {
+      "key": 56,
+      "level_at_fundamental_dbfs": -49.422569274902344,
+      "panel": "LEFT",
+      "rms_dbfs": -50.31610107421875
+    },
+    {
+      "key": 57,
+      "level_at_fundamental_dbfs": -49.50785827636719,
+      "panel": "LEFT",
+      "rms_dbfs": -50.46840286254883
+    },
+    {
+      "key": 58,
+      "level_at_fundamental_dbfs": -50.34107971191406,
+      "panel": "LEFT",
+      "rms_dbfs": -51.2709846496582
+    },
+    {
+      "key": 59,
+      "level_at_fundamental_dbfs": -50.37255859375,
+      "panel": "LEFT",
+      "rms_dbfs": -51.24656295776367
+    },
+    {
+      "key": 60,
+      "level_at_fundamental_dbfs": -49.68330001831055,
+      "panel": "LEFT",
+      "rms_dbfs": -50.94401550292969
+    },
+    {
+      "key": 61,
+      "level_at_fundamental_dbfs": -49.74751281738281,
+      "panel": "LEFT",
+      "rms_dbfs": -50.59424591064453
+    },
+    {
+      "key": 62,
+      "level_at_fundamental_dbfs": -50.43534851074219,
+      "panel": "LEFT",
+      "rms_dbfs": -51.39777374267578
+    },
+    {
+      "key": 63,
+      "level_at_fundamental_dbfs": -50.51027297973633,
+      "panel": "LEFT",
+      "rms_dbfs": -51.506187438964844
+    },
+    {
+      "key": 64,
+      "level_at_fundamental_dbfs": -49.71366882324219,
+      "panel": "LEFT",
+      "rms_dbfs": -50.95458221435547
+    },
+    {
+      "key": 65,
+      "level_at_fundamental_dbfs": -49.633995056152344,
+      "panel": "LEFT",
+      "rms_dbfs": -50.57374954223633
+    },
+    {
+      "key": 66,
+      "level_at_fundamental_dbfs": -50.220890045166016,
+      "panel": "LEFT",
+      "rms_dbfs": -51.204681396484375
+    },
+    {
+      "key": 67,
+      "level_at_fundamental_dbfs": -50.32809829711914,
+      "panel": "LEFT",
+      "rms_dbfs": -51.226078033447266
+    },
+    {
+      "key": 68,
+      "level_at_fundamental_dbfs": -48.994224548339844,
+      "panel": "LEFT",
+      "rms_dbfs": -50.19482421875
+    },
+    {
+      "key": 69,
+      "level_at_fundamental_dbfs": -48.9225959777832,
+      "panel": "LEFT",
+      "rms_dbfs": -49.99861145019531
+    },
+    {
+      "key": 70,
+      "level_at_fundamental_dbfs": -49.173095703125,
+      "panel": "LEFT",
+      "rms_dbfs": -50.21044921875
+    },
+    {
+      "key": 71,
+      "level_at_fundamental_dbfs": -49.15310287475586,
+      "panel": "LEFT",
+      "rms_dbfs": -50.153297424316406
+    },
+    {
+      "key": 72,
+      "level_at_fundamental_dbfs": -49.00712966918945,
+      "panel": "LEFT",
+      "rms_dbfs": -50.003822326660156
+    },
+    {
+      "key": 73,
+      "level_at_fundamental_dbfs": -48.92327880859375,
+      "panel": "LEFT",
+      "rms_dbfs": -49.91090774536133
+    },
+    {
+      "key": 74,
+      "level_at_fundamental_dbfs": -48.788028717041016,
+      "panel": "LEFT",
+      "rms_dbfs": -49.769840240478516
+    },
+    {
+      "key": 75,
+      "level_at_fundamental_dbfs": -48.92241668701172,
+      "panel": "LEFT",
+      "rms_dbfs": -49.88409423828125
+    },
+    {
+      "key": 76,
+      "level_at_fundamental_dbfs": -49.9655876159668,
+      "panel": "LEFT",
+      "rms_dbfs": -50.97407913208008
+    },
+    {
+      "key": 77,
+      "level_at_fundamental_dbfs": -50.018707275390625,
+      "panel": "LEFT",
+      "rms_dbfs": -51.04261016845703
+    },
+    {
+      "key": 78,
+      "level_at_fundamental_dbfs": -49.53388214111328,
+      "panel": "LEFT",
+      "rms_dbfs": -50.523193359375
+    },
+    {
+      "key": 79,
+      "level_at_fundamental_dbfs": -49.41719055175781,
+      "panel": "LEFT",
+      "rms_dbfs": -50.451602935791016
+    },
+    {
+      "key": 80,
+      "level_at_fundamental_dbfs": -50.253448486328125,
+      "panel": "LEFT",
+      "rms_dbfs": -51.269866943359375
+    },
+    {
+      "key": 81,
+      "level_at_fundamental_dbfs": -50.31052017211914,
+      "panel": "LEFT",
+      "rms_dbfs": -51.311378479003906
+    },
+    {
+      "key": 82,
+      "level_at_fundamental_dbfs": -49.51755905151367,
+      "panel": "LEFT",
+      "rms_dbfs": -50.565025329589844
+    },
+    {
+      "key": 83,
+      "level_at_fundamental_dbfs": -49.52490997314453,
+      "panel": "LEFT",
+      "rms_dbfs": -50.5715217590332
+    },
+    {
+      "key": 84,
+      "level_at_fundamental_dbfs": -50.30742645263672,
+      "panel": "LEFT",
+      "rms_dbfs": -51.32392501831055
+    },
+    {
+      "key": 85,
+      "level_at_fundamental_dbfs": -50.306819915771484,
+      "panel": "LEFT",
+      "rms_dbfs": -51.39335632324219
+    },
+    {
+      "key": 86,
+      "level_at_fundamental_dbfs": -49.41241455078125,
+      "panel": "LEFT",
+      "rms_dbfs": -50.51112747192383
+    },
+    {
+      "key": 87,
+      "level_at_fundamental_dbfs": -49.54585266113281,
+      "panel": "LEFT",
+      "rms_dbfs": -50.57354736328125
+    },
+    {
+      "key": 88,
+      "level_at_fundamental_dbfs": -50.041053771972656,
+      "panel": "LEFT",
+      "rms_dbfs": -51.083255767822266
+    },
+    {
+      "key": 89,
+      "level_at_fundamental_dbfs": -50.16765213012695,
+      "panel": "LEFT",
+      "rms_dbfs": -51.236515045166016
+    },
+    {
+      "key": 90,
+      "level_at_fundamental_dbfs": -49.19415283203125,
+      "panel": "LEFT",
+      "rms_dbfs": -50.306785583496094
+    },
+    {
+      "key": 91,
+      "level_at_fundamental_dbfs": -49.28777313232422,
+      "panel": "LEFT",
+      "rms_dbfs": -50.39619827270508
+    },
+    {
+      "key": 92,
+      "level_at_fundamental_dbfs": -49.98722839355469,
+      "panel": "LEFT",
+      "rms_dbfs": -51.12635040283203
+    },
+    {
+      "key": 93,
+      "level_at_fundamental_dbfs": -49.91044616699219,
+      "panel": "LEFT",
+      "rms_dbfs": -51.02973937988281
+    },
+    {
+      "key": 94,
+      "level_at_fundamental_dbfs": -48.95925521850586,
+      "panel": "LEFT",
+      "rms_dbfs": -50.146324157714844
+    },
+    {
+      "key": 95,
+      "level_at_fundamental_dbfs": -48.955970764160156,
+      "panel": "LEFT",
+      "rms_dbfs": -50.15602493286133
+    },
+    {
+      "key": 96,
+      "level_at_fundamental_dbfs": -49.69634246826172,
+      "panel": "LEFT",
+      "rms_dbfs": -50.83126449584961
+    },
+    {
+      "key": 48,
+      "level_at_fundamental_dbfs": -48.671546936035156,
+      "panel": "CENTER",
+      "rms_dbfs": -49.95195007324219
+    },
+    {
+      "key": 49,
+      "level_at_fundamental_dbfs": -48.53679275512695,
+      "panel": "CENTER",
+      "rms_dbfs": -49.54018020629883
+    },
+    {
+      "key": 50,
+      "level_at_fundamental_dbfs": -49.36170959472656,
+      "panel": "CENTER",
+      "rms_dbfs": -50.254241943359375
+    },
+    {
+      "key": 51,
+      "level_at_fundamental_dbfs": -49.43698501586914,
+      "panel": "CENTER",
+      "rms_dbfs": -50.45096969604492
+    },
+    {
+      "key": 52,
+      "level_at_fundamental_dbfs": -48.637428283691406,
+      "panel": "CENTER",
+      "rms_dbfs": -49.73289108276367
+    },
+    {
+      "key": 53,
+      "level_at_fundamental_dbfs": -48.67289733886719,
+      "panel": "CENTER",
+      "rms_dbfs": -49.631874084472656
+    },
+    {
+      "key": 54,
+      "level_at_fundamental_dbfs": -49.47456741333008,
+      "panel": "CENTER",
+      "rms_dbfs": -50.3331413269043
+    },
+    {
+      "key": 55,
+      "level_at_fundamental_dbfs": -49.46769714355469,
+      "panel": "CENTER",
+      "rms_dbfs": -50.39104461669922
+    },
+    {
+      "key": 56,
+      "level_at_fundamental_dbfs": -48.839508056640625,
+      "panel": "CENTER",
+      "rms_dbfs": -49.72901153564453
+    },
+    {
+      "key": 57,
+      "level_at_fundamental_dbfs": -48.8123664855957,
+      "panel": "CENTER",
+      "rms_dbfs": -49.70451354980469
+    },
+    {
+      "key": 58,
+      "level_at_fundamental_dbfs": -49.7049674987793,
+      "panel": "CENTER",
+      "rms_dbfs": -50.74542999267578
+    },
+    {
+      "key": 59,
+      "level_at_fundamental_dbfs": -49.97674560546875,
+      "panel": "CENTER",
+      "rms_dbfs": -50.848289489746094
+    },
+    {
+      "key": 60,
+      "level_at_fundamental_dbfs": -48.889122009277344,
+      "panel": "CENTER",
+      "rms_dbfs": -49.96503448486328
+    },
+    {
+      "key": 61,
+      "level_at_fundamental_dbfs": -49.033607482910156,
+      "panel": "CENTER",
+      "rms_dbfs": -50.004661560058594
+    },
+    {
+      "key": 62,
+      "level_at_fundamental_dbfs": -49.73243713378906,
+      "panel": "CENTER",
+      "rms_dbfs": -50.719749450683594
+    },
+    {
+      "key": 63,
+      "level_at_fundamental_dbfs": -49.810516357421875,
+      "panel": "CENTER",
+      "rms_dbfs": -50.703147888183594
+    },
+    {
+      "key": 64,
+      "level_at_fundamental_dbfs": -48.89253616333008,
+      "panel": "CENTER",
+      "rms_dbfs": -49.98699951171875
+    },
+    {
+      "key": 65,
+      "level_at_fundamental_dbfs": -48.946414947509766,
+      "panel": "CENTER",
+      "rms_dbfs": -49.94366455078125
+    },
+    {
+      "key": 66,
+      "level_at_fundamental_dbfs": -49.76080322265625,
+      "panel": "CENTER",
+      "rms_dbfs": -50.62623596191406
+    },
+    {
+      "key": 67,
+      "level_at_fundamental_dbfs": -49.67772674560547,
+      "panel": "CENTER",
+      "rms_dbfs": -50.66703796386719
+    },
+    {
+      "key": 68,
+      "level_at_fundamental_dbfs": -48.52002716064453,
+      "panel": "CENTER",
+      "rms_dbfs": -49.52974319458008
+    },
+    {
+      "key": 69,
+      "level_at_fundamental_dbfs": -48.42144775390625,
+      "panel": "CENTER",
+      "rms_dbfs": -49.42878341674805
+    },
+    {
+      "key": 70,
+      "level_at_fundamental_dbfs": -48.873146057128906,
+      "panel": "CENTER",
+      "rms_dbfs": -49.89856719970703
+    },
+    {
+      "key": 71,
+      "level_at_fundamental_dbfs": -48.75962829589844,
+      "panel": "CENTER",
+      "rms_dbfs": -49.77275466918945
+    },
+    {
+      "key": 72,
+      "level_at_fundamental_dbfs": -48.73844528198242,
+      "panel": "CENTER",
+      "rms_dbfs": -49.774436950683594
+    },
+    {
+      "key": 73,
+      "level_at_fundamental_dbfs": -48.76016616821289,
+      "panel": "CENTER",
+      "rms_dbfs": -49.7954216003418
+    },
+    {
+      "key": 74,
+      "level_at_fundamental_dbfs": -48.625755310058594,
+      "panel": "CENTER",
+      "rms_dbfs": -49.59829330444336
+    },
+    {
+      "key": 75,
+      "level_at_fundamental_dbfs": -48.60603332519531,
+      "panel": "CENTER",
+      "rms_dbfs": -49.53606414794922
+    },
+    {
+      "key": 76,
+      "level_at_fundamental_dbfs": -49.870853424072266,
+      "panel": "CENTER",
+      "rms_dbfs": -50.919395446777344
+    },
+    {
+      "key": 77,
+      "level_at_fundamental_dbfs": -49.9030647277832,
+      "panel": "CENTER",
+      "rms_dbfs": -50.84033966064453
+    },
+    {
+      "key": 78,
+      "level_at_fundamental_dbfs": -49.383296966552734,
+      "panel": "CENTER",
+      "rms_dbfs": -50.428104400634766
+    },
+    {
+      "key": 79,
+      "level_at_fundamental_dbfs": -49.2894172668457,
+      "panel": "CENTER",
+      "rms_dbfs": -50.332801818847656
+    },
+    {
+      "key": 80,
+      "level_at_fundamental_dbfs": -50.35759735107422,
+      "panel": "CENTER",
+      "rms_dbfs": -51.3972282409668
+    },
+    {
+      "key": 81,
+      "level_at_fundamental_dbfs": -50.21341323852539,
+      "panel": "CENTER",
+      "rms_dbfs": -51.24238586425781
+    },
+    {
+      "key": 82,
+      "level_at_fundamental_dbfs": -49.41889953613281,
+      "panel": "CENTER",
+      "rms_dbfs": -50.439666748046875
+    },
+    {
+      "key": 83,
+      "level_at_fundamental_dbfs": -49.44060516357422,
+      "panel": "CENTER",
+      "rms_dbfs": -50.50998306274414
+    },
+    {
+      "key": 84,
+      "level_at_fundamental_dbfs": -50.33403015136719,
+      "panel": "CENTER",
+      "rms_dbfs": -51.4012565612793
+    },
+    {
+      "key": 85,
+      "level_at_fundamental_dbfs": -50.32365798950195,
+      "panel": "CENTER",
+      "rms_dbfs": -51.40481948852539
+    },
+    {
+      "key": 86,
+      "level_at_fundamental_dbfs": -49.49631118774414,
+      "panel": "CENTER",
+      "rms_dbfs": -50.55708312988281
+    },
+    {
+      "key": 87,
+      "level_at_fundamental_dbfs": -49.44246292114258,
+      "panel": "CENTER",
+      "rms_dbfs": -50.523014068603516
+    },
+    {
+      "key": 88,
+      "level_at_fundamental_dbfs": -50.163047790527344,
+      "panel": "CENTER",
+      "rms_dbfs": -51.33063507080078
+    },
+    {
+      "key": 89,
+      "level_at_fundamental_dbfs": -50.06134033203125,
+      "panel": "CENTER",
+      "rms_dbfs": -51.19926834106445
+    },
+    {
+      "key": 90,
+      "level_at_fundamental_dbfs": -49.24116516113281,
+      "panel": "CENTER",
+      "rms_dbfs": -50.33312225341797
+    },
+    {
+      "key": 91,
+      "level_at_fundamental_dbfs": -49.3870849609375,
+      "panel": "CENTER",
+      "rms_dbfs": -50.53647994995117
+    },
+    {
+      "key": 92,
+      "level_at_fundamental_dbfs": -49.9683837890625,
+      "panel": "CENTER",
+      "rms_dbfs": -51.131195068359375
+    },
+    {
+      "key": 93,
+      "level_at_fundamental_dbfs": -49.92540740966797,
+      "panel": "CENTER",
+      "rms_dbfs": -51.07903289794922
+    },
+    {
+      "key": 94,
+      "level_at_fundamental_dbfs": -49.0828857421875,
+      "panel": "CENTER",
+      "rms_dbfs": -50.20721435546875
+    },
+    {
+      "key": 95,
+      "level_at_fundamental_dbfs": -49.07486343383789,
+      "panel": "CENTER",
+      "rms_dbfs": -50.17072296142578
+    },
+    {
+      "key": 96,
+      "level_at_fundamental_dbfs": -49.95172882080078,
+      "panel": "CENTER",
+      "rms_dbfs": -51.124412536621094
+    },
+    {
+      "key": 48,
+      "level_at_fundamental_dbfs": -48.794776916503906,
+      "panel": "RIGHT",
+      "rms_dbfs": -49.79595947265625
+    },
+    {
+      "key": 49,
+      "level_at_fundamental_dbfs": -48.943519592285156,
+      "panel": "RIGHT",
+      "rms_dbfs": -49.999755859375
+    },
+    {
+      "key": 50,
+      "level_at_fundamental_dbfs": -49.974361419677734,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.78978729248047
+    },
+    {
+      "key": 51,
+      "level_at_fundamental_dbfs": -49.69785690307617,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.711673736572266
+    },
+    {
+      "key": 52,
+      "level_at_fundamental_dbfs": -49.09040069580078,
+      "panel": "RIGHT",
+      "rms_dbfs": -49.95835876464844
+    },
+    {
+      "key": 53,
+      "level_at_fundamental_dbfs": -49.074989318847656,
+      "panel": "RIGHT",
+      "rms_dbfs": -49.953922271728516
+    },
+    {
+      "key": 54,
+      "level_at_fundamental_dbfs": -49.90966033935547,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.836181640625
+    },
+    {
+      "key": 55,
+      "level_at_fundamental_dbfs": -49.82075500488281,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.6719970703125
+    },
+    {
+      "key": 56,
+      "level_at_fundamental_dbfs": -49.31337356567383,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.29671096801758
+    },
+    {
+      "key": 57,
+      "level_at_fundamental_dbfs": -49.386234283447266,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.29316329956055
+    },
+    {
+      "key": 58,
+      "level_at_fundamental_dbfs": -50.32330322265625,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.21809005737305
+    },
+    {
+      "key": 59,
+      "level_at_fundamental_dbfs": -50.195648193359375,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.07135009765625
+    },
+    {
+      "key": 60,
+      "level_at_fundamental_dbfs": -49.50783157348633,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.41926956176758
+    },
+    {
+      "key": 61,
+      "level_at_fundamental_dbfs": -49.479087829589844,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.45189666748047
+    },
+    {
+      "key": 62,
+      "level_at_fundamental_dbfs": -50.21971130371094,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.235408782958984
+    },
+    {
+      "key": 63,
+      "level_at_fundamental_dbfs": -50.399112701416016,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.2647819519043
+    },
+    {
+      "key": 64,
+      "level_at_fundamental_dbfs": -49.53938293457031,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.471588134765625
+    },
+    {
+      "key": 65,
+      "level_at_fundamental_dbfs": -49.620635986328125,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.56061553955078
+    },
+    {
+      "key": 66,
+      "level_at_fundamental_dbfs": -50.07229232788086,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.026859283447266
+    },
+    {
+      "key": 67,
+      "level_at_fundamental_dbfs": -50.34536361694336,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.19913101196289
+    },
+    {
+      "key": 68,
+      "level_at_fundamental_dbfs": -49.015804290771484,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.031639099121094
+    },
+    {
+      "key": 69,
+      "level_at_fundamental_dbfs": -48.8861083984375,
+      "panel": "RIGHT",
+      "rms_dbfs": -49.8624267578125
+    },
+    {
+      "key": 70,
+      "level_at_fundamental_dbfs": -49.12096405029297,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.10383224487305
+    },
+    {
+      "key": 71,
+      "level_at_fundamental_dbfs": -49.28533935546875,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.31450653076172
+    },
+    {
+      "key": 72,
+      "level_at_fundamental_dbfs": -49.22682189941406,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.235904693603516
+    },
+    {
+      "key": 73,
+      "level_at_fundamental_dbfs": -49.328887939453125,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.324676513671875
+    },
+    {
+      "key": 74,
+      "level_at_fundamental_dbfs": -49.084442138671875,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.09779357910156
+    },
+    {
+      "key": 75,
+      "level_at_fundamental_dbfs": -49.16845703125,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.18269348144531
+    },
+    {
+      "key": 76,
+      "level_at_fundamental_dbfs": -50.32134246826172,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.339256286621094
+    },
+    {
+      "key": 77,
+      "level_at_fundamental_dbfs": -50.35022735595703,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.34430694580078
+    },
+    {
+      "key": 78,
+      "level_at_fundamental_dbfs": -50.06380081176758,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.023780822753906
+    },
+    {
+      "key": 79,
+      "level_at_fundamental_dbfs": -50.070343017578125,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.10836410522461
+    },
+    {
+      "key": 80,
+      "level_at_fundamental_dbfs": -50.86021423339844,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.908145904541016
+    },
+    {
+      "key": 81,
+      "level_at_fundamental_dbfs": -50.74228286743164,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.709693908691406
+    },
+    {
+      "key": 82,
+      "level_at_fundamental_dbfs": -50.144065856933594,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.14986801147461
+    },
+    {
+      "key": 83,
+      "level_at_fundamental_dbfs": -50.08922576904297,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.160030364990234
+    },
+    {
+      "key": 84,
+      "level_at_fundamental_dbfs": -50.803802490234375,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.884971618652344
+    },
+    {
+      "key": 85,
+      "level_at_fundamental_dbfs": -50.84531784057617,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.86834716796875
+    },
+    {
+      "key": 86,
+      "level_at_fundamental_dbfs": -50.19858932495117,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.180511474609375
+    },
+    {
+      "key": 87,
+      "level_at_fundamental_dbfs": -50.094322204589844,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.19182586669922
+    },
+    {
+      "key": 88,
+      "level_at_fundamental_dbfs": -50.631507873535156,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.6806640625
+    },
+    {
+      "key": 89,
+      "level_at_fundamental_dbfs": -50.5323486328125,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.65609359741211
+    },
+    {
+      "key": 90,
+      "level_at_fundamental_dbfs": -49.9040412902832,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.01333236694336
+    },
+    {
+      "key": 91,
+      "level_at_fundamental_dbfs": -49.75299072265625,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.88734436035156
+    },
+    {
+      "key": 92,
+      "level_at_fundamental_dbfs": -50.44594192504883,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.59854507446289
+    },
+    {
+      "key": 93,
+      "level_at_fundamental_dbfs": -50.469207763671875,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.643367767333984
+    },
+    {
+      "key": 94,
+      "level_at_fundamental_dbfs": -49.66387176513672,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.8604621887207
+    },
+    {
+      "key": 95,
+      "level_at_fundamental_dbfs": -49.73096466064453,
+      "panel": "RIGHT",
+      "rms_dbfs": -50.94021224975586
+    },
+    {
+      "key": 96,
+      "level_at_fundamental_dbfs": -50.33342742919922,
+      "panel": "RIGHT",
+      "rms_dbfs": -51.491668701171875
+    }
+  ],
+  "summary": {
+    "all_147_lowest_octave_sounding": 36,
+    "level_vs_solo_sum_db": 2.951101303100586,
+    "loud_stopped": null,
+    "of": 36
+  }
+}

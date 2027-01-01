@@ -1,0 +1,21 @@
+[package]
+name = "ps3300-core"
+description = "Domain model, CC codecs, safety limiter, Scala tuning and trajectories for the Korg PS-3300 FS"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json = { workspace = true, features = ["raw_value"] }
+schemars.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest = { version = "1.12", default-features = false, features = ["std"] }
+
+[lints]
+workspace = true

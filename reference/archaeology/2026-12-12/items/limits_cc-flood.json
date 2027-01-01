@@ -1,0 +1,209 @@
+{
+  "cc": 39,
+  "expected_from": "read back after one slow CC",
+  "final": 76,
+  "rates": [
+    {
+      "achieved_rate": 100.85755157470703,
+      "clicks": {
+        "click_times_s": [],
+        "clicks": 0,
+        "clicks_near_sends": 0,
+        "loudest_over_steady_db": null,
+        "sends": 101,
+        "steady_hp_db": -55.21019744873047,
+        "threshold_db": -43.21019744873047
+      },
+      "messages": 101,
+      "rate_asked": 100,
+      "read_back": {
+        "answer_ms": 20.56937599182129,
+        "answered": true,
+        "diffs": [
+          {
+            "offset": 452,
+            "read": 1,
+            "sent": 0
+          }
+        ],
+        "equals_sent": false
+      },
+      "settle_ms": 600.0001220703125
+    },
+    {
+      "achieved_rate": 100.50867462158203,
+      "clicks": {
+        "click_times_s": [],
+        "clicks": 0,
+        "clicks_near_sends": 0,
+        "loudest_over_steady_db": null,
+        "sends": 201,
+        "steady_hp_db": -55.16647720336914,
+        "threshold_db": -43.16647720336914
+      },
+      "messages": 201,
+      "rate_asked": 200,
+      "read_back": {
+        "answer_ms": 13.812749862670898,
+        "answered": true,
+        "diffs": [
+          {
+            "offset": 452,
+            "read": 1,
+            "sent": 0
+          }
+        ],
+        "equals_sent": false
+      },
+      "settle_ms": 579.9951782226562
+    },
+    {
+      "achieved_rate": 250.4663848876953,
+      "clicks": {
+        "click_times_s": [],
+        "clicks": 0,
+        "clicks_near_sends": 0,
+        "loudest_over_steady_db": null,
+        "sends": 201,
+        "steady_hp_db": -55.087032318115234,
+        "threshold_db": -43.087032318115234
+      },
+      "messages": 501,
+      "rate_asked": 500,
+      "read_back": {
+        "answer_ms": 15.061415672302246,
+        "answered": true,
+        "diffs": [
+          {
+            "offset": 452,
+            "read": 1,
+            "sent": 0
+          }
+        ],
+        "equals_sent": false
+      },
+      "settle_ms": 599.9998779296875
+    },
+    {
+      "achieved_rate": 499.8725280761719,
+      "clicks": {
+        "click_times_s": [],
+        "clicks": 0,
+        "clicks_near_sends": 0,
+        "loudest_over_steady_db": null,
+        "sends": 201,
+        "steady_hp_db": -54.969844818115234,
+        "threshold_db": -42.969844818115234
+      },
+      "messages": 1001,
+      "rate_asked": 1000,
+      "read_back": {
+        "answer_ms": 20.410457611083984,
+        "answered": true,
+        "diffs": [
+          {
+            "offset": 452,
+            "read": 1,
+            "sent": 0
+          }
+        ],
+        "equals_sent": false
+      },
+      "settle_ms": 600.0003662109375
+    },
+    {
+      "achieved_rate": 999.1883544921875,
+      "clicks": {
+        "click_times_s": [],
+        "clicks": 0,
+        "clicks_near_sends": 0,
+        "loudest_over_steady_db": null,
+        "sends": 201,
+        "steady_hp_db": -54.86559295654297,
+        "threshold_db": -42.86559295654297
+      },
+      "messages": 2001,
+      "rate_asked": 2000,
+      "read_back": {
+        "answer_ms": 14.836332321166992,
+        "answered": true,
+        "diffs": [
+          {
+            "offset": 452,
+            "read": 1,
+            "sent": 0
+          }
+        ],
+        "equals_sent": false
+      },
+      "settle_ms": 600.0003662109375
+    },
+    {
+      "achieved_rate": 1502.8741455078125,
+      "clicks": {
+        "click_times_s": [],
+        "clicks": 0,
+        "clicks_near_sends": 0,
+        "loudest_over_steady_db": null,
+        "sends": 201,
+        "steady_hp_db": -54.757537841796875,
+        "threshold_db": -42.757537841796875
+      },
+      "messages": 3001,
+      "rate_asked": 3000,
+      "read_back": {
+        "answer_ms": 28.692041397094727,
+        "answered": true,
+        "diffs": [
+          {
+            "offset": 452,
+            "read": 1,
+            "sent": 0
+          }
+        ],
+        "equals_sent": false
+      },
+      "settle_ms": 579.9818115234375
+    }
+  ],
+  "reading": "achieved_rate counts messages handed to the MIDI worker per second of sending; the worker sends each 5 ms batch at its next 10 ms tick. A final value kept means the edit buffer after the flood equals the one read back after the final CC sent once, slowly, before it (the synth's own CC map, not the codec's).",
+  "summary": {
+    "loud_stopped": null,
+    "rates": [
+      {
+        "achieved": 100.85755157470703,
+        "asked": 100,
+        "final_value_kept": false
+      },
+      {
+        "achieved": 100.50867462158203,
+        "asked": 200,
+        "final_value_kept": false
+      },
+      {
+        "achieved": 250.4663848876953,
+        "asked": 500,
+        "final_value_kept": false
+      },
+      {
+        "achieved": 499.8725280761719,
+        "asked": 1000,
+        "final_value_kept": false
+      },
+      {
+        "achieved": 999.1883544921875,
+        "asked": 2000,
+        "final_value_kept": false
+      },
+      {
+        "achieved": 1502.8741455078125,
+        "asked": 3000,
+        "final_value_kept": false
+      }
+    ]
+  },
+  "values": [
+    66,
+    86
+  ]
+}

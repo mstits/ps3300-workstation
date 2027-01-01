@@ -1,0 +1,61 @@
+{
+ "file": "12_Hollow_Square_Lead.ps3300.json",
+ "name": "Hollow Square Lead",
+ "tags": ["console", "8-bit", "square"],
+ "tuning": {"stored_as": "intended"},
+ "description": "The hollow lead of an 8-bit home console: a square, 50% duty. RIGHT panel only: REC 1 at 4', filter open. Odd harmonics within 0.3 dB of a spec render of the chip; even harmonics sit 35 to 47 dB down where the chip has none. Stored at its intended pitch: on this unit it was fitted at FINE +16 cents to cancel the flat tuning, and the unit profile now adds that correction at load. Fitted on the synth against a render of the chip built from its documented spec, not a console recording.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "rectangle_1",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 1.0,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.0,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": false,
+   "ch2_on": false,
+   "ch3_on": true,
+   "ch1_volume": 0.0,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.85
+  }
+ }
+}

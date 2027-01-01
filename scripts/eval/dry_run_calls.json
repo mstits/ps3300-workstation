@@ -1,0 +1,26 @@
+{
+ "texture": [
+  {"tool": "get_synth_status_and_patch", "arguments": {}},
+  {"tool": "measure", "arguments": {"reference_wav": "{reference_wav}", "notes": [],
+   "texture": {"mode": "{texture_mode}", "ref_start_s": "{ref_start_s}", "ref_end_s": "{ref_end_s}"}}},
+  {"tool": "apply_semantic_patch", "arguments": {"patch_name": "dry run {row_id}", "rationale": "The dry run's one edit.",
+   "patch": {"all_panels": {"cutoff": 0.4}}}},
+  {"tool": "measure", "arguments": {"reference_wav": "{reference_wav}", "notes": [{"midi": 60}],
+   "texture": {"mode": "{texture_mode}", "ref_start_s": "{ref_start_s}", "ref_end_s": "{ref_end_s}"}}},
+  {"tool": "measure", "arguments": {"reference_wav": "{reference_wav}", "notes": [{"midi": 60}],
+   "texture": {"mode": "{texture_mode}", "ref_start_s": "{ref_start_s}", "ref_end_s": "{ref_end_s}"}}},
+  {"tool": "save_preset", "arguments": {"name": "dry run {row_id}"}}
+ ],
+ "held": [
+  {"tool": "get_synth_status_and_patch", "arguments": {}},
+  {"tool": "measure", "arguments": {"reference_wav": "{reference_wav}",
+   "notes": [{"midi": "{midi}", "ref_start_s": "{ref_start_s}", "ref_end_s": "{ref_end_s}"}]}},
+  {"tool": "save_preset", "arguments": {"name": "dry run {row_id}"}}
+ ],
+ "gesture": [
+  {"tool": "get_synth_status_and_patch", "arguments": {}},
+  {"tool": "compare_gesture", "arguments": {"reference_wav": "{reference_wav}", "ref_start_s": "{ref_start_s}",
+   "ref_end_s": "{ref_end_s}", "pitch_band_hz": "{pitch_band_hz}", "note": {"midi": 60}}},
+  {"tool": "save_preset", "arguments": {"name": "dry run {row_id}"}}
+ ]
+}

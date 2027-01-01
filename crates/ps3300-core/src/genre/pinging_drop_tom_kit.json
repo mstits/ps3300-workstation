@@ -1,0 +1,76 @@
+{
+ "file": "66_Pinging_Drop_Tom_Kit.ps3300.json",
+ "name": "Pinging Drop Tom Kit",
+ "category": "FX",
+ "tags": [
+  "80s",
+  "drums",
+  "synth-tom",
+  "pitch-swoop",
+  "resonator",
+  "pitched-percussion"
+ ],
+ "description": "Synth tom in the style of early-80s electronic drum toms: a PULSE at 8' on LEFT only through CUTOFF 0.16, PEAK 0.10, EXPAND 0, ATTACK 0, DECAY 0.55 with SUSTAIN 0, RELEASE 0.70, and the three resonator bands bunched at 0.46 / 0.47 / 0.48 (about 660 to 740 Hz) at intensity 0.75 for the ping; mixer LEFT 1.0, CENTER and RIGHT off. The note swoop starts each hit 4 semitones sharp and glides down over 150 ms (ease out). Play keys 55 to 67 (G2 to G3) from the workstation's keyboard or audition so the swoop sounds; keys played on the synth itself do not swoop. Hold each hit about 0.5 s for the whole tail; a 300 ms gate cuts it. Measured with compare_gesture, one 300 ms hit per key on G2, B2, D3 and G3, a repeat on G2, and two more critic passes over all four keys: the swoop's pitch path is 0.06 to 0.13 semitones RMS from the target with every frame within half a semitone; the level path is within 1.1 to 4.9 dB of the target from 20 to 240 ms on every key and reaches -20 dB at about 205 to 245 ms against 200 to 235. Level path RMS over the 0.7 s span is 6.7 to 9.4 dB, most of it after note off, where the take is 29 to 41 dB down at 300 ms against 25 to 28. Read from the saved takes at 160 to 245 ms, h2 to h7 sit within 5.4 dB of the target on every key; h8 sits 9 to 16.4 dB over it. Peaks read -27 to -32.5 dBFS. What the synth cannot do here: the target's low-pass closes with the amplitude; EXPAND did nothing at CUTOFF 0.88 (the same level path at 0.75 and 0.5, the same spectrum at 0.5 and 0) and muted the hit at CUTOFF 0.25, so the filter is fixed and the body does not darken through the hit, which leaves h8 high. Three panels in unison sounded louder but their free running phases cancelled h2 and h3 to -23 dB on one hit, so the kit uses one panel. Fitted on the synth against a render of a written target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "pulse",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft8",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.1575,
+   "peak": 0.1024,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 0.5512,
+   "em_sustain": 0.0,
+   "em_release": 0.7008,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.748,
+   "reso_1": 0.4646,
+   "reso_2": 0.4724,
+   "reso_3": 0.4803,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.2992,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 1.0,
+   "ch2_volume": 0.8976,
+   "ch3_volume": 0.8976
+  }
+ },
+ "note_swoop": {
+  "semitones": 4.0,
+  "time_ms": 150,
+  "easing": "ease_out_quad"
+ }
+}

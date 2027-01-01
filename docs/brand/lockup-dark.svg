@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1219 336" width="1219" height="336" role="img">
+  <title>PS-3300 Workstation</title>
+  <!-- Pale letters for dark pages. lockup-light.svg has the same letters in the dark ground colour, and its keys stand on the tile. -->
+  <g transform="translate(-2.5 -3.8) scale(.66)">
+    <path fill="#DA6026" d="M42 24H134V240H168V432a30 30 0 0 1-30 30H46a30 30 0 0 1-30-30V50a26 26 0 0 1 26-26Z"/>
+    <path fill="#F0AA28" d="M214 24H298V240H332V466a30 30 0 0 1-30 30H210a30 30 0 0 1-30-30V240H214Z"/>
+    <path fill="#6EECD6" d="M378 24H470a26 26 0 0 1 26 26V432a30 30 0 0 1-30 30H374a30 30 0 0 1-30-30V240H378Z"/>
+    <g fill="#0E0E10">
+      <circle cx="62" cy="292" r="14"/><circle cx="122" cy="292" r="14"/>
+      <circle cx="226" cy="292" r="14"/><circle cx="286" cy="292" r="14"/>
+      <circle cx="390" cy="292" r="14"/><circle cx="450" cy="292" r="14"/>
+      <ellipse cx="256" cy="396" rx="42" ry="62"/>
+      <path d="M380 346H460a14 14 0 0 1 14 14a54 54 0 0 1-108 0a14 14 0 0 1 14-14Z"/>
+    </g>
+    <path fill="none" stroke="#0E0E10" stroke-width="20" stroke-linecap="round" d="M56 366Q92 404 128 366"/>
+  </g>
+  <g fill="none" stroke="#E0DBCD" stroke-linecap="round" stroke-linejoin="round">
+    <!-- P S - 3 3 0 0 -->
+    <g transform="translate(377 -25.5)" stroke-width="25">
+      <path d="M0 200V50H46A44 44 0 0 1 46 138H0"/>
+      <path transform="translate(131)" d="M86 76C79 59 65 50 47 50C22 50 7 65 7 86C7 110 26 118 48 124C72 130 92 139 92 163C92 186 73 200 47 200C24 200 8 190 1 172"/>
+      <path d="M263 134H309"/>
+      <path transform="translate(349)" d="M4 75C10 59 24 50 42 50A36 36 0 0 1 42 122H30M42 122A39 39 0 0 1 42 200C21 200 6 190 0 172"/>
+      <path transform="translate(472)" d="M4 75C10 59 24 50 42 50A36 36 0 0 1 42 122H30M42 122A39 39 0 0 1 42 200C21 200 6 190 0 172"/>
+      <ellipse cx="641" cy="125" rx="46" ry="75"/>
+      <ellipse cx="775" cy="125" rx="46" ry="75"/>
+    </g>
+    <!-- W o r k s t a t i o n -->
+    <g transform="translate(373.9 185.4) scale(.646)" stroke-width="29">
+      <path d="M0 50L42 200L84 74L126 200L168 50"/>
+      <circle cx="240" cy="150" r="50"/>
+      <path d="M339 102V200M339 146A44 44 0 0 1 383 102"/>
+      <path d="M432 50V200M498 100L434 158M458 138L502 200"/>
+      <path transform="translate(540)" d="M70 118C64 106 52 100 37 100C16 100 5 110 5 124C5 141 20 145 38 149C58 153 73 158 73 176C73 191 59 200 38 200C19 200 6 193 0 181"/>
+      <path d="M675 62V166Q675 200 709 200M651 102H707"/>
+      <circle cx="801" cy="150" r="50"/>
+      <path d="M851 102V200"/>
+      <path d="M920 62V166Q920 200 954 200M896 102H952"/>
+      <path d="M999 102V200"/>
+      <circle cx="1098" cy="150" r="50"/>
+      <path d="M1197 102V200M1197 144A42 42 0 0 1 1281 144V200"/>
+      <circle cx="999" cy="58" r="18" fill="#DA6026" stroke="none"/>
+    </g>
+  </g>
+</svg>

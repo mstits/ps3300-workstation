@@ -1,0 +1,72 @@
+{
+ "file": "40_Slowed_Haze_Vibrato_Line.ps3300.json",
+ "name": "Slowed Haze Vibrato Line",
+ "category": "Lead",
+ "tags": [
+  "vaporwave",
+  "slowed-lead",
+  "pulse-lead",
+  "vibrato"
+ ],
+ "description": "Vaporwave lead in the style of a synth line slowed down on a sampler: LEFT only, REC 2 (about 25% pulse) at 8' so keys sound an octave down, CUTOFF 0.29 with KBD FILTER BALANCE -0.3, MG1 triangle vibrato on pitch (MG1 FREQUENCY 0.38, depth MIDI step 2), ATTACK 0.35, SUSTAIN 1.0, RELEASE 0.5. Play single notes from C5 up (sounding C4) and hold each a beat or longer so the vibrato shows. Measured on keys 72, 74, 77 and 79 against the render: h2, h3, h5, h6 and h7 within 1.5 dB on average (2.9 dB for the starting patch); vibrato 46 to 51 cents peak to peak at 3.6 Hz against 51 to 53 cents at 3.2 to 3.9 Hz; attack 20 to 30 ms against 30; release to -40 dB in 95 to 150 ms against 150. The tool's harmonic_err_db is 11.2 dB, and all of the excess is h4 and h8: the render is an ideal 25% pulse with exact nulls there, while REC 2 reads -20 to -28 dB at h4 and h8 on this unit (-24 to -30 dB at h4 on every panel played alone, without vibrato). What the synth cannot do here: null h4 and h8, wander the vibrato rate, or add the slow +/-8 cent drift of the render, which would need a trajectory rather than a playable patch. Fitted on the synth against a render of a written target, not a recording of a slowed record.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "rectangle_2",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft8",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.29,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.3,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.35,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.5,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "sg_mod_on": true,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.38,
+   "sg_mod_mg1": 0.01575
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 0.7,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  }
+ }
+}

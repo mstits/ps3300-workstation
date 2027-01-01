@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" role="img">
+  <title>PS-3300 Workstation</title>
+  <!-- For sizes below 32 pixels. Edges sit on the 16 pixel grid; the faces keep their mouths and lose their eyes. -->
+  <rect width="16" height="16" rx="3.5" fill="#0E0E10"/>
+  <path fill="#DA6026" d="M2 2H4V7H5V13H1V3A1 1 0 0 1 2 2Z"/>
+  <path fill="#F0AA28" d="M7 2H9V7H10V14H6V7H7Z"/>
+  <path fill="#6EECD6" d="M12 2H14A1 1 0 0 1 15 3V13H11V7H12Z"/>
+  <g fill="#0E0E10">
+    <path d="M2 10H4V11H2Z"/>
+    <rect x="7" y="9" width="2" height="3" rx=".5"/>
+    <path d="M12 9H14V10.5A.5 .5 0 0 1 13.5 11H12.5A.5 .5 0 0 1 12 10.5Z"/>
+  </g>
+</svg>

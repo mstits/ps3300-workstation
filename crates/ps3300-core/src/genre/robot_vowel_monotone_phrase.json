@@ -1,0 +1,503 @@
+{
+ "file": "60_Robot_Vowel_Monotone_Phrase_Trajectory.json",
+ "name": "Robot Vowel Monotone Phrase",
+ "category": "Trajectory",
+ "tags": [
+  "electronic",
+  "robot-voice",
+  "vowel",
+  "formant",
+  "resonator",
+  "vocoder-style"
+ ],
+ "description": "A monotone robot voice in the style of late-70s electronic pop: a steady sawtooth buzz whose three resonator bands step between vowel formants, one vowel per syllable, with no words. LEFT alone, sawtooth at 8' on key 57 (A2, 110 Hz), CUTOFF 0.551, PEAK 0, INT 0.898, EM attack 0.197, decay 1.0, sustain 0.898, release 0.197, mixer 0.701. The bands sit on adult male formant averages by the measured per-band laws, with band 1 raised 0.024 because F1 landed about one harmonic low at first; stored values: a 0.504 / 0.559 / 0.724, i 0.307 / 0.709 / 0.764, u 0.331 / 0.512 / 0.701, ae 0.488 / 0.646 / 0.717, E 0.441 / 0.661 / 0.724, O 0.457 / 0.504 / 0.717, I 0.386 / 0.677 / 0.732, V 0.480 / 0.575 / 0.717. The trajectory plays an original 4 s phrase of 11 syllables on keys 57, 60 and 52, moving the bands 10 to 20 ms before each onset; set a vowel's three bands and hold key 57 to speak it by hand. Measured: on the held vowels a, i, u and ae in three takes, h2 to h24 within 2.7 to 3.9 dB of the target on average (a 3.7, i 2.7, u 3.9, ae 3.2 to 3.3) and compare_to_reference (now measure with a reference) on a read h2 to h8 within 3.0 to 3.1 dB; over the phrase, in four takes, every syllable on its key (100% of frames within half a semitone, 0.09 semitone RMS) and h2 to h8 within 2.2 to 4.3 dB per syllable (median 3.5 in every take). INT 1.0 and 0.8 both fitted worse (5.4 and 4.3 dB). What the synth cannot do here: consonants (the 40 ms gaps stand in), a narrower formant than Q about 4, F1 for i and u sits at the bottom of the bands' measured range, and the bands notch deeper between formants than the target (h4 of u at -22 dB against -10, h9 of ae at -39 dB against -17, h16 of a at -41 dB against -21) while h3 to h5 run 3 to 5 dB strong on a and ae. Fitted on the synth against a render of a written target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "sawtooth",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft8",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.5512,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.1969,
+   "em_decay": 1.0,
+   "em_sustain": 0.8976,
+   "em_release": 0.1969,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.8976,
+   "reso_1": 0.4803,
+   "reso_2": 0.5591,
+   "reso_3": 0.7244,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.2992,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 0.7008,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  },
+  "panel_1": {
+   "reso_1": 0.5039,
+   "reso_2": 0.5591,
+   "reso_3": 0.7244
+  }
+ },
+ "trajectory": {
+  "name": "Robot vowel phrase",
+  "duration_ms": 5000,
+  "keyframes": [
+   {
+    "time_norm": 0.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.5039,
+      "reso_2": 0.5591,
+      "reso_3": 0.7244
+     }
+    }
+   },
+   {
+    "time_norm": 0.146,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.5039,
+      "reso_2": 0.5591,
+      "reso_3": 0.7244
+     }
+    }
+   },
+   {
+    "time_norm": 0.148,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3071,
+      "reso_2": 0.7087,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.196,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3071,
+      "reso_2": 0.7087,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.198,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3307,
+      "reso_2": 0.5118,
+      "reso_3": 0.7008
+     }
+    }
+   },
+   {
+    "time_norm": 0.246,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3307,
+      "reso_2": 0.5118,
+      "reso_3": 0.7008
+     }
+    }
+   },
+   {
+    "time_norm": 0.248,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.4409,
+      "reso_2": 0.6614,
+      "reso_3": 0.7244
+     }
+    }
+   },
+   {
+    "time_norm": 0.346,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.4409,
+      "reso_2": 0.6614,
+      "reso_3": 0.7244
+     }
+    }
+   },
+   {
+    "time_norm": 0.348,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.4567,
+      "reso_2": 0.5039,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.396,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.4567,
+      "reso_2": 0.5039,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.398,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3071,
+      "reso_2": 0.7087,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.446,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3071,
+      "reso_2": 0.7087,
+      "reso_3": 0.7638
+     }
+    }
+   },
+   {
+    "time_norm": 0.448,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.4882,
+      "reso_2": 0.6457,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.596,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.4882,
+      "reso_2": 0.6457,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.598,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.4803,
+      "reso_2": 0.5748,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.646,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.4803,
+      "reso_2": 0.5748,
+      "reso_3": 0.7165
+     }
+    }
+   },
+   {
+    "time_norm": 0.648,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3307,
+      "reso_2": 0.5118,
+      "reso_3": 0.7008
+     }
+    }
+   },
+   {
+    "time_norm": 0.696,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3307,
+      "reso_2": 0.5118,
+      "reso_3": 0.7008
+     }
+    }
+   },
+   {
+    "time_norm": 0.698,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3858,
+      "reso_2": 0.6772,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.746,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.3858,
+      "reso_2": 0.6772,
+      "reso_3": 0.7323
+     }
+    }
+   },
+   {
+    "time_norm": 0.748,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.5039,
+      "reso_2": 0.5591,
+      "reso_3": 0.7244
+     }
+    }
+   },
+   {
+    "time_norm": 1.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_1": {
+      "reso_1": 0.5039,
+      "reso_2": 0.5591,
+      "reso_3": 0.7244
+     }
+    }
+   }
+  ],
+  "audition_notes": [
+   {
+    "time_norm": 0.1,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.142,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.15,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.192,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.2,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.242,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.25,
+    "notes": [
+     60
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.292,
+    "notes": [
+     60
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.35,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.392,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.4,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.442,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.45,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.542,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.6,
+    "notes": [
+     60
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.642,
+    "notes": [
+     60
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.65,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.692,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.7,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.742,
+    "notes": [
+     57
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.75,
+    "notes": [
+     52
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.892,
+    "notes": [
+     52
+    ],
+    "velocity": 100,
+    "action": "release"
+   }
+  ],
+  "release_notes_at_end": true
+ }
+}

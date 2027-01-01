@@ -1,0 +1,20 @@
+[package]
+name = "ps3300-plan"
+description = "Plans a speech clip as a control file for three PS-3300 FS panels, whole clip or frame by frame"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+num-complex = "0.4"
+rustfft = "6"
+
+[dev-dependencies]
+hound = "3"
+ps3300-core.workspace = true
+
+[lints]
+workspace = true

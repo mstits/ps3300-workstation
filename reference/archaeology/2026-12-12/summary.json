@@ -1,0 +1,1145 @@
+{
+  "aborted": null,
+  "counts": {
+    "bytes": {
+      "confirmed": 4,
+      "loud_stopped": 0,
+      "measured": 501,
+      "with_effect": 48
+    },
+    "cc": {
+      "confirmed": 3,
+      "loud_stopped": 0,
+      "measured": 231,
+      "with_effect": 46
+    },
+    "limits": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    },
+    "messages": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 7,
+      "with_effect": 0
+    }
+  },
+  "drift": [],
+  "elapsed_min": 109.1979751586914,
+  "limits": [
+    {
+      "name": "dump-stream",
+      "result": {
+        "first_rate_with_a_click_or_no_read_back": null,
+        "loud_stopped": null
+      }
+    },
+    {
+      "name": "all-keys",
+      "result": {
+        "all_147_lowest_octave_sounding": 36,
+        "level_vs_solo_sum_db": 2.951101303100586,
+        "loud_stopped": null,
+        "of": 36
+      }
+    },
+    {
+      "name": "cc-flood",
+      "result": {
+        "loud_stopped": null,
+        "rates": [
+          {
+            "achieved": 100.85755157470703,
+            "asked": 100,
+            "final_value_kept": false
+          },
+          {
+            "achieved": 100.50867462158203,
+            "asked": 200,
+            "final_value_kept": false
+          },
+          {
+            "achieved": 250.4663848876953,
+            "asked": 500,
+            "final_value_kept": false
+          },
+          {
+            "achieved": 499.8725280761719,
+            "asked": 1000,
+            "final_value_kept": false
+          },
+          {
+            "achieved": 999.1883544921875,
+            "asked": 2000,
+            "final_value_kept": false
+          },
+          {
+            "achieved": 1502.8741455078125,
+            "asked": 3000,
+            "final_value_kept": false
+          }
+        ]
+      }
+    }
+  ],
+  "no_effect": 645,
+  "probe": "archaeology",
+  "ranked": [
+    {
+      "click": false,
+      "confirmed": true,
+      "effect": 164.2727813720703,
+      "id": "cc/ch1-cc120",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "L.level_db",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": true,
+      "effect": 160.74737548828125,
+      "id": "cc/ch1-cc123",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "L.level_db",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": true,
+      "effect": 123.08930969238281,
+      "id": "bytes/LEFT-065",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "L.level_db",
+      "top_step": "0xFD",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": true,
+      "effect": 117.59364318847656,
+      "id": "bytes/CENTER-065",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "C.level_db",
+      "top_step": "0x81",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": true,
+      "effect": 99.0,
+      "id": "bytes/RIGHT-065",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "R.pitch_c",
+      "top_step": "0xFD",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": true,
+      "effect": 99.0,
+      "id": "cc/ch1-cc064",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "release_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": true,
+      "effect": 3.961639404296875,
+      "id": "bytes/LEFT-024",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "L.level_db",
+      "top_step": "0x40",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 2.6666221618652344,
+      "id": "cc/ch1-cc121",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 2.4769039154052734,
+      "id": "cc/ch1-cc122",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 2.095244884490967,
+      "id": "cc/ch2-cc122",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.9046884775161743,
+      "id": "cc/ch3-cc122",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.8119779825210571,
+      "id": "bytes/RIGHT-044",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.8099559545516968,
+      "id": "bytes/CENTER-185",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.7177757024765015,
+      "id": "cc/ch3-cc107",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.7155890464782715,
+      "id": "cc/ch2-cc121",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.7147150039672852,
+      "id": "cc/ch3-cc123",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.6210025548934937,
+      "id": "bytes/RIGHT-094",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x01",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.6204242706298828,
+      "id": "bytes/CENTER-167",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.6188188791275024,
+      "id": "bytes/LEFT-044",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.6185275316238403,
+      "id": "cc/ch3-cc071",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.5247410535812378,
+      "id": "cc/ch2-cc117",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.5245957374572754,
+      "id": "cc/ch2-cc123",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.5242674350738525,
+      "id": "cc/ch2-cc076",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.5232858657836914,
+      "id": "bytes/LEFT-060",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x40",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.5231401920318604,
+      "id": "cc/ch3-cc011",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4316500425338745,
+      "id": "cc/ch3-cc103",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4310663938522339,
+      "id": "cc/ch3-cc115",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4310299158096313,
+      "id": "bytes/RIGHT-046",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4294265508651733,
+      "id": "bytes/CENTER-173",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4291719198226929,
+      "id": "bytes/CENTER-161",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4289534091949463,
+      "id": "bytes/RIGHT-169",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4283353090286255,
+      "id": "bytes/LEFT-063",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4283353090286255,
+      "id": "cc/ch3-cc030",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.4283353090286255,
+      "id": "cc/ch3-cc066",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.428044080734253,
+      "id": "bytes/LEFT-076",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x01",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.3356424570083618,
+      "id": "cc/ch3-cc108",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.3356424570083618,
+      "id": "cc/ch3-cc116",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.334476351737976,
+      "id": "bytes/CENTER-172",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.334476351737976,
+      "id": "bytes/CENTER-175",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.3344035148620605,
+      "id": "cc/ch2-cc119",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.3342758417129517,
+      "id": "cc/ch2-cc075",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.3341667652130127,
+      "id": "bytes/CENTER-168",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.3338216543197632,
+      "id": "bytes/LEFT-045",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.333093523979187,
+      "id": "bytes/LEFT-077",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.333093523979187,
+      "id": "cc/ch3-cc038",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.239926815032959,
+      "id": "cc/ch3-cc099",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.239817500114441,
+      "id": "bytes/RIGHT-062",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2395257949829102,
+      "id": "bytes/RIGHT-063",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2391618490219116,
+      "id": "bytes/CENTER-170",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2390888929367065,
+      "id": "bytes/CENTER-190",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2384343147277832,
+      "id": "bytes/LEFT-029",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2381794452667236,
+      "id": "bytes/LEFT-025",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2379974126815796,
+      "id": "bytes/LEFT-043",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x40",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2378517389297485,
+      "id": "cc/ch3-cc015",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2378517389297485,
+      "id": "cc/ch3-cc024",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.237706184387207,
+      "id": "bytes/LEFT-047",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x01",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.237560510635376,
+      "id": "bytes/LEFT-031",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.2374967336654663,
+      "id": "cc/ch3-cc001",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.237414836883545,
+      "id": "bytes/LEFT-030",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1450865268707275,
+      "id": "cc/ch3-cc106",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.144502878189087,
+      "id": "cc/ch3-cc110",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.144502878189087,
+      "id": "cc/ch3-cc098",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1436285972595215,
+      "id": "cc/ch2-cc115",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.143483281135559,
+      "id": "bytes/RIGHT-172",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1434829235076904,
+      "id": "bytes/LEFT-160",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1433371305465698,
+      "id": "cc/ch2-cc104",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1431914567947388,
+      "id": "cc/ch2-cc111",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1430468559265137,
+      "id": "bytes/LEFT-046",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x40",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.143046259880066,
+      "id": "bytes/CENTER-165",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1429013013839722,
+      "id": "cc/ch3-cc027",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1427556276321411,
+      "id": "cc/ch3-cc004",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.14260995388031,
+      "id": "bytes/LEFT-074",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.14260995388031,
+      "id": "bytes/LEFT-075",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1426091194152832,
+      "id": "cc/ch2-cc120",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1425371170043945,
+      "id": "bytes/LEFT-026",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.1422823667526245,
+      "id": "bytes/LEFT-015",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x01",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.142027497291565,
+      "id": "cc/ch3-cc070",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0499544143676758,
+      "id": "cc/ch3-cc105",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0495167970657349,
+      "id": "cc/ch3-cc087",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0494801998138428,
+      "id": "bytes/RIGHT-060",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x01",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.049261450767517,
+      "id": "bytes/RIGHT-076",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0488239526748657,
+      "id": "bytes/RIGHT-075",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x7F",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.048532247543335,
+      "id": "bytes/RIGHT-074",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0484954118728638,
+      "id": "cc/ch3-cc097",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "127",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0484598875045776,
+      "id": "cc/ch2-cc101",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.048314094543457,
+      "id": "bytes/CENTER-186",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.048168420791626,
+      "id": "cc/ch2-cc098",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0480226278305054,
+      "id": "bytes/CENTER-177",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0479507446289062,
+      "id": "cc/ch3-cc014",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0477681159973145,
+      "id": "bytes/RIGHT-183",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0xFF",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.047585368156433,
+      "id": "bytes/LEFT-169",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0474766492843628,
+      "id": "bytes/RIGHT-181",
+      "loud_stopped": false,
+      "section": "bytes",
+      "top_metric": "attack_ms",
+      "top_step": "0x00",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.047076940536499,
+      "id": "cc/ch3-cc031",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "0",
+      "unsteady": null
+    },
+    {
+      "click": false,
+      "confirmed": false,
+      "effect": 1.0467857122421265,
+      "id": "cc/ch3-cc067",
+      "loud_stopped": false,
+      "section": "ccs",
+      "top_metric": "attack_ms",
+      "top_step": "64",
+      "unsteady": null
+    }
+  ],
+  "reading": "ranked: confirmed first, then effects not confirmed, by effect size (max over metrics of |delta| / threshold). Each item's JSON under items/ holds every step's readings, the two baselines and the read-backs.",
+  "restore": {
+    "channel_reset": {
+      "item_put_back": false,
+      "messages": 36,
+      "rpn_put_back": null,
+      "sent": true
+    },
+    "read_back_equals_r1": true,
+    "sent_r1": true,
+    "tries": [
+      {
+        "attempt": 1,
+        "equal": true,
+        "read_back": true,
+        "sent": true
+      }
+    ]
+  },
+  "skipped_for_time_limit": 0
+}

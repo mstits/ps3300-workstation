@@ -1,0 +1,4 @@
+# Python 3.14 on the measurement Mac
+numpy==2.5.5
+scipy==1.17.1
+pystoi==0.4.1

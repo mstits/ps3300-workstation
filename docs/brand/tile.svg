@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img">
+  <title>PS-3300 Workstation: three piano keys that hum, sing and talk</title>
+  <rect width="512" height="512" rx="112" fill="#0E0E10"/>
+  <!-- The drawing of mark.svg at four fifths. -->
+  <g transform="translate(51.2 49)scale(.8)">
+    <path fill="#DA6026" d="M42 24H134V240H168V432a30 30 0 0 1-30 30H46a30 30 0 0 1-30-30V50a26 26 0 0 1 26-26Z"/>
+    <path fill="#F0AA28" d="M214 24H298V240H332V466a30 30 0 0 1-30 30H210a30 30 0 0 1-30-30V240H214Z"/>
+    <path fill="#6EECD6" d="M378 24H470a26 26 0 0 1 26 26V432a30 30 0 0 1-30 30H374a30 30 0 0 1-30-30V240H378Z"/>
+    <g fill="#0E0E10">
+      <circle cx="62" cy="292" r="14"/><circle cx="122" cy="292" r="14"/>
+      <circle cx="226" cy="292" r="14"/><circle cx="286" cy="292" r="14"/>
+      <circle cx="390" cy="292" r="14"/><circle cx="450" cy="292" r="14"/>
+      <ellipse cx="256" cy="396" rx="42" ry="62"/>
+      <path d="M380 346H460a14 14 0 0 1 14 14a54 54 0 0 1-108 0a14 14 0 0 1 14-14Z"/>
+    </g>
+    <path fill="none" stroke="#0E0E10" stroke-width="20" stroke-linecap="round" d="M56 366Q92 404 128 366"/>
+  </g>
+</svg>

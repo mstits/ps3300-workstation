@@ -1,0 +1,78 @@
+{
+ "file": "51_Slow_Drift_Swell.ps3300.json",
+ "name": "Slow Drift Swell",
+ "category": "Pad",
+ "tags": [
+  "ambient",
+  "pad",
+  "slow-attack",
+  "detuned"
+ ],
+ "description": "Slow detuned sawtooth pad in the style of late 1970s ambient music: three sawtooths at 8' with FINE at -4.69, 0 and +6.35 cents (3 and 4 pot steps), the outer two at mixer 0.3465 against 0.748 (about 12 dB under), CUTOFF 0.252 with KBD FILTER BALANCE -0.094, ATTACK and RELEASE 0.7402, SUSTAIN 1.0, no resonance. Hold single notes or open chords for several seconds on keys 57 to 67 (they sound an octave lower); leave about 2 s between chords so each release clears (a 0.5 s gap left key 60 under the tail of key 57 in one take). Measured against the reference on keys 57, 60, 64 and 67 over four takes of the final patch: harmonic_err_db 1.6 to 2.4 over 28 present cells (h2 to h8), none missing or extra, 1.0 to 3.4 dB per note, every harmonic within -6.5 to +5.4 dB; the beating moves these from take to take. On a 6 s held key 60 against the 6 s swell: level path within 3.5 to 3.8 dB RMS (10 ms windows every 5 ms), pitch 100% of frames within half a semitone, rise 0.8 to 1.5 s from 10 to 90% against 1.8 s read the same way off the reference (its stated target is 1.0 s), release to -40 dB in 1.64 to 1.69 s against 1.79 s, and the plateau swings 4.4 to 6.5 dB against 6.7 dB. The synth's release holds and then falls: it reaches -20 dB at 1.4 s against 1.0 s. What the synth cannot do here: FINE moves in steps of about 1.6 cents and this unit's panels drift 2 to 10 cents apart by key, so the beating does not follow the target's 0.3 to 0.7 Hz rates, and there is no chorus or reverb; add a long reverb after the synth. RELEASE is steep near 0.74 (0.80 was still only about 15 dB down 2.4 s after note-off), so move it one step at a time. Fitted on the synth against a render of a written target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "sawtooth",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft8",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.252,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.0938,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.7402,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.7402,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_1": 0.2992,
+   "reso_2": 0.5039,
+   "reso_3": 0.7008,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.2992,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "fine_cents": -4.6875
+  },
+  "panel_2": {
+   "fine_cents": 0.0
+  },
+  "panel_3": {
+   "fine_cents": 6.3492
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": true,
+   "ch1_volume": 0.3465,
+   "ch2_volume": 0.748,
+   "ch3_volume": 0.3465
+  }
+ }
+}

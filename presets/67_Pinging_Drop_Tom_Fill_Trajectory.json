@@ -1,0 +1,2247 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "Pinging Drop Tom Fill",
+  "description": "An original eight-hit tom fill in the style of an early-80s electronic kit: 100 BPM sixteenths on steps 0, 1, 2, 3, 4, 6, 7 and 8, keys 67, 67, 62, 62, 59, 59, 55, 55 (G3 down to G2 at 8'), each held 300 ms. The tom kit's patch on all three panels (PULSE at 8', CUTOFF 0.16, EXPAND 0, DECAY 0.55, SUSTAIN 0, RELEASE 0.70, resonators at 0.46 / 0.47 / 0.48 and intensity 0.75), mixer 1.0 on each. The hits rotate LEFT, CENTER, RIGHT, because the trajectory drops each panel's COARSE from +4 to 0 over 150 ms itself and COARSE moves every note on a panel; each panel ramps back to +4 in the 30 ms ending 10 ms before its next hit. Needs multi-channel MIDI mode; play it with play_trajectory (2.6 s). Measured with compare_gesture over the whole fill against the render, four takes: pitch 0.09 to 0.18 semitones RMS from the target, 98.1 to 100 percent of frames within half a semitone; level path 2.8 to 3.3 dB RMS (11.2 dB with the starting patch, whose decay was cut short); every hit lands within one 20 ms path frame of the target's. Peaks read -26 to -27 dBFS. What the synth cannot do here: as with the kit, the filter is fixed through each hit, so the body stays brighter than the target's closing low-pass, and each hit's tail is cut by the 300 ms gate. Note swoop does not act on trajectory notes, so the swoop lives in the trajectory. Fitted on the synth against a render of a written target, not a recording of the original.",
+  "category": "Trajectory",
+  "tags": [
+    "80s",
+    "drums",
+    "synth-tom",
+    "tom-fill",
+    "pitch-swoop",
+    "sequence"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "pulse",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft8",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.15748031,
+        "peak": 0.10236221,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 0.5511811,
+        "em_sustain": 0.0,
+        "em_release": 0.7007874,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.7480315,
+        "reso_1": 0.46456692,
+        "reso_2": 0.47244096,
+        "reso_3": 0.48031497,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "pulse",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft8",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.15748031,
+        "peak": 0.10236221,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 0.5511811,
+        "em_sustain": 0.0,
+        "em_release": 0.7007874,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.7480315,
+        "reso_1": 0.46456692,
+        "reso_2": 0.47244096,
+        "reso_3": 0.48031497,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "pulse",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft8",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.15748031,
+        "peak": 0.10236221,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 0.5511811,
+        "em_sustain": 0.0,
+        "em_release": 0.7007874,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.7480315,
+        "reso_1": 0.46456692,
+        "reso_2": 0.47244096,
+        "reso_3": 0.48031497,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": true,
+      "ch2_on": true,
+      "ch3_on": true,
+      "ch1_volume": 1.0,
+      "ch2_volume": 1.0,
+      "ch3_volume": 1.0,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "Pinging Drop Tom Fill",
+    "duration_ms": 2600,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 4.0
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.17692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 4.0
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.18846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 4.0
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.19231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 4.0
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.19615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 3.484
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.2,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 3.004
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.20385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 2.56
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.20769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 2.151
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.21154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.778
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.21538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.44
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.21923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.138
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.22308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.871
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.22692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.64
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.23077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.444
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.23462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.284
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.23846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.16
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.24231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.071
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.24615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.018
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.25,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.25385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 3.484
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.25769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 3.004
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.26154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 2.56
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.26538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 2.151
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.26923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.778
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.27308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.44
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.27692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.138
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.28077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.871
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.28462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.64
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.28846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.444
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.29231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.284
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.29615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.16
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.3,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.071
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.30385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.018
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.30769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.31154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 3.484
+          }
+        }
+      },
+      {
+        "time_norm": 0.31538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 3.004
+          }
+        }
+      },
+      {
+        "time_norm": 0.31923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 2.56
+          }
+        }
+      },
+      {
+        "time_norm": 0.32308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 2.151
+          }
+        }
+      },
+      {
+        "time_norm": 0.32692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 1.778
+          }
+        }
+      },
+      {
+        "time_norm": 0.33077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 1.44
+          }
+        }
+      },
+      {
+        "time_norm": 0.33462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 1.138
+          }
+        }
+      },
+      {
+        "time_norm": 0.33846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.871
+          }
+        }
+      },
+      {
+        "time_norm": 0.34231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.64
+          }
+        }
+      },
+      {
+        "time_norm": 0.34615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.444
+          }
+        }
+      },
+      {
+        "time_norm": 0.35,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.284
+          }
+        }
+      },
+      {
+        "time_norm": 0.35385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.333
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.16
+          }
+        }
+      },
+      {
+        "time_norm": 0.35769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 2.667
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.071
+          }
+        }
+      },
+      {
+        "time_norm": 0.36154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 4.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.018
+          }
+        }
+      },
+      {
+        "time_norm": 0.36538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 4.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.36923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 3.484
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.37308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 3.004
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.37692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 2.56
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.38077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 2.151
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.38462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.778
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.38846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.44
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.39231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.138
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.39615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.871
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.4,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.64
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.40385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.444
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.40769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.284
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.41154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.16
+          },
+          "panel_2": {
+            "coarse_semitones": 1.333
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.41538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.071
+          },
+          "panel_2": {
+            "coarse_semitones": 2.667
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.41923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.018
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.42308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.42692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 3.484
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.43077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 3.004
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.43462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 2.56
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.43846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 2.151
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.44231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.778
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.44615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.44
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.45,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.138
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.45385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.871
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.45769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.64
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.46154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.444
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.46538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.284
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.46923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.16
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.47308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.071
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.47692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.018
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.48077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.52308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.53462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.53846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 4.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.54231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 3.484
+          }
+        }
+      },
+      {
+        "time_norm": 0.54615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 3.004
+          }
+        }
+      },
+      {
+        "time_norm": 0.55,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 2.56
+          }
+        }
+      },
+      {
+        "time_norm": 0.55385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 2.151
+          }
+        }
+      },
+      {
+        "time_norm": 0.55769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 1.778
+          }
+        }
+      },
+      {
+        "time_norm": 0.56154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 1.44
+          }
+        }
+      },
+      {
+        "time_norm": 0.56538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 1.138
+          }
+        }
+      },
+      {
+        "time_norm": 0.56923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.871
+          }
+        }
+      },
+      {
+        "time_norm": 0.57308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.64
+          }
+        }
+      },
+      {
+        "time_norm": 0.57692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.444
+          }
+        }
+      },
+      {
+        "time_norm": 0.58077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.284
+          }
+        }
+      },
+      {
+        "time_norm": 0.58462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.333
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.16
+          }
+        }
+      },
+      {
+        "time_norm": 0.58846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 2.667
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.071
+          }
+        }
+      },
+      {
+        "time_norm": 0.59231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 4.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.018
+          }
+        }
+      },
+      {
+        "time_norm": 0.59615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 4.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.6,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 3.484
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.60385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 3.004
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.60769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 2.56
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.61154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 2.151
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.61538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.778
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.61923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.44
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.62308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 1.138
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.62692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.871
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.63077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.64
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.63462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.444
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.63846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.284
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.64231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.16
+          },
+          "panel_2": {
+            "coarse_semitones": 1.333
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.64615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.071
+          },
+          "panel_2": {
+            "coarse_semitones": 2.667
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.65,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.018
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.65385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 4.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.65769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 3.484
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.66154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 3.004
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.66538,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 2.56
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.66923,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 2.151
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.67308,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.778
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.67692,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.44
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.68077,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 1.138
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.68462,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.871
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.68846,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.64
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.69231,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.444
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.69615,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.284
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.7,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.16
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.70385,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.071
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.70769,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.018
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 0.71154,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 1.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "coarse_semitones": 0.0
+          },
+          "panel_2": {
+            "coarse_semitones": 0.0
+          },
+          "panel_3": {
+            "coarse_semitones": 0.0
+          }
+        }
+      }
+    ],
+    "audition_notes": [
+      {
+        "time_norm": 0.19231,
+        "notes": [
+          67
+        ],
+        "velocity": 96,
+        "action": "hold",
+        "panel": 1
+      },
+      {
+        "time_norm": 0.25,
+        "notes": [
+          67
+        ],
+        "velocity": 96,
+        "action": "hold",
+        "panel": 2
+      },
+      {
+        "time_norm": 0.30769,
+        "notes": [
+          67
+        ],
+        "velocity": 96,
+        "action": "release",
+        "panel": 1
+      },
+      {
+        "time_norm": 0.30769,
+        "notes": [
+          62
+        ],
+        "velocity": 96,
+        "action": "hold",
+        "panel": 3
+      },
+      {
+        "time_norm": 0.36538,
+        "notes": [
+          67
+        ],
+        "velocity": 96,
+        "action": "release",
+        "panel": 2
+      },
+      {
+        "time_norm": 0.36538,
+        "notes": [
+          62
+        ],
+        "velocity": 96,
+        "action": "hold",
+        "panel": 1
+      },
+      {
+        "time_norm": 0.42308,
+        "notes": [
+          62
+        ],
+        "velocity": 96,
+        "action": "release",
+        "panel": 3
+      },
+      {
+        "time_norm": 0.42308,
+        "notes": [
+          59
+        ],
+        "velocity": 96,
+        "action": "hold",
+        "panel": 2
+      },
+      {
+        "time_norm": 0.48077,
+        "notes": [
+          62
+        ],
+        "velocity": 96,
+        "action": "release",
+        "panel": 1
+      },
+      {
+        "time_norm": 0.53846,
+        "notes": [
+          59
+        ],
+        "velocity": 96,
+        "action": "release",
+        "panel": 2
+      },
+      {
+        "time_norm": 0.53846,
+        "notes": [
+          59
+        ],
+        "velocity": 96,
+        "action": "hold",
+        "panel": 3
+      },
+      {
+        "time_norm": 0.59615,
+        "notes": [
+          55
+        ],
+        "velocity": 96,
+        "action": "hold",
+        "panel": 1
+      },
+      {
+        "time_norm": 0.65385,
+        "notes": [
+          59
+        ],
+        "velocity": 96,
+        "action": "release",
+        "panel": 3
+      },
+      {
+        "time_norm": 0.65385,
+        "notes": [
+          55
+        ],
+        "velocity": 96,
+        "action": "hold",
+        "panel": 2
+      },
+      {
+        "time_norm": 0.71154,
+        "notes": [
+          55
+        ],
+        "velocity": 96,
+        "action": "release",
+        "panel": 1
+      },
+      {
+        "time_norm": 0.76923,
+        "notes": [
+          55
+        ],
+        "velocity": 96,
+        "action": "release",
+        "panel": 2
+      }
+    ],
+    "release_notes_at_end": true
+  }
+}

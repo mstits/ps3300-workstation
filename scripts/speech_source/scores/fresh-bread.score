@@ -1,0 +1,32 @@
+says    leave some fresh bread for Pat
+seed    12
+pitch   glide
+
+rest  60
+# leave
+l     70   118
+iy    150  130   strong
+v     65   122
+# some
+s     115
+ah    95   118
+m     70   116
+# fresh
+f     105
+r     60   122
+eh    120  134   strong
+sh    125
+# bread
+b     75
+r     55   120
+eh    135  126   strong
+d     60   114
+# for
+f     90
+ao    70   108   weak
+r     55   106
+# Pat
+p     125
+ae    170  122>102  strong
+t     130
+rest  60

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self' file:">
+<title>Listen to the PS-3300 FS · Twelve hardware recordings</title>
+<style>
+:root{color-scheme:dark;--ink:#f1eee6;--muted:#c7c2b8;--orange:#ff9b54;--sea:#8de6d6}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(16px,4vw,52px);max-width:1160px;color:var(--ink);background:#19191a;font:1rem/1.5 system-ui,sans-serif}
+header{border-block:6px solid #875538;padding-block:1.5rem}
+h1,h2,p{margin:0 0 .55rem} h1{font-size:clamp(2rem,6vw,4.5rem);letter-spacing:-.048em;line-height:1.1}
+h2{font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.25} section{padding:1.7rem 0;border-bottom:1px solid #69665f}
+p{max-width:76ch;color:var(--muted)} .tag,button{letter-spacing:.1em;text-transform:uppercase;font:700 .86rem/1.4 ui-monospace,monospace}
+.tag{color:var(--sea)} .rack{display:grid;gap:.85rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));margin-top:1rem}
+article{display:grid;gap:.85rem;min-width:0;background:#252527;border:1px solid #525154;border-top:3px solid var(--orange);padding:1rem}
+article.active{border-color:var(--sea);background:#20302f}
+h3{margin:0;font-weight:550;font-size:1.13rem}
+audio{display:block;max-width:100%;width:100%;height:44px}
+button{padding:.7rem 1rem;border:1px solid var(--ink);background:#dedcd4;color:#111;border-radius:.25rem;cursor:pointer}
+button:hover{background:#fff}button:focus-visible,a:focus-visible{outline:3px solid var(--sea);outline-offset:4px}
+nav{display:flex;align-items:center;gap:1rem;margin-top:1rem;flex-wrap:wrap}output{color:var(--sea)}
+a{color:var(--sea)}footer{padding:1.25rem 0} strong{color:var(--ink)}
+</style>
+<header>
+<p class="tag">PS-3300 FS &nbsp; / &nbsp; Hardware recordings</p>
+<h1>Hear one change</h1>
+<p>Start quietly. These twelve WAVs play through your computer. Each new selection pauses the last one. Press Escape to stop. No connection to the synth is needed.</p>
+<nav><button id="stop" type="button">Stop playback</button><output id="status" aria-live="polite">Ready</output></nav>
+</header>
+<main>
+<section>
+<p class="tag">01 &nbsp; / &nbsp; LEFT</p>
+<h2>Let go of the key</h2>
+<p>Each note was held for 620 ms. Listen past the first second. Can you still hear the middle take at five seconds?</p>
+<div class="rack">
+<article><h3>Original · 717</h3><audio controls preload="metadata" aria-label="Release, original" src="release-home.wav"></audio></article>
+<article><h3>Gentle fade · 870</h3><audio controls preload="metadata" aria-label="Release, gentle fade" src="release-long.wav"></audio></article>
+<article><h3>Restored · 717</h3><audio controls preload="metadata" aria-label="Release, restored" src="release-return.wav"></audio></article>
+</div>
+</section>
+<section>
+<p class="tag">02 &nbsp; / &nbsp; LEFT</p>
+<h2>Lower Resonator 1</h2>
+<p>Follow the brightness of the same note with one dial moved and returned. These values are the instrument’s 10-bit settings.</p>
+<div class="rack">
+<article><h3>Original · 540</h3><audio controls preload="metadata" aria-label="Resonator, original" src="resonator-home.wav"></audio></article>
+<article><h3>Lower · 221</h3><audio controls preload="metadata" aria-label="Resonator, lower" src="resonator-low.wav"></audio></article>
+<article><h3>Restored · 540</h3><audio controls preload="metadata" aria-label="Resonator, restored" src="resonator-return.wav"></audio></article>
+</div>
+</section>
+<section>
+<p class="tag">03 &nbsp; / &nbsp; LEFT + CENTER + RIGHT</p>
+<h2>Follow a spoken rhythm</h2>
+<p>Two people’s recorded phrases steered three panels. You hear only the synth. The first note comes about 2.4 seconds in. Listen for the spaces between sounds. A uses the standard settings and B uses this particular instrument’s survey.</p>
+<div class="rack">
+<article><h3>Soprano f1 · A</h3><audio controls preload="metadata" aria-label="Soprano, standard" src="spoken-f1-a.wav"></audio></article>
+<article><h3>Soprano f1 · B</h3><audio controls preload="metadata" aria-label="Soprano, survey" src="spoken-f1-b.wav"></audio></article>
+</div>
+<div class="rack">
+<article><h3>Baritone m1 · A</h3><audio controls preload="metadata" aria-label="Baritone, standard" src="spoken-m1-a.wav"></audio></article>
+<article><h3>Baritone m1 · B</h3><audio controls preload="metadata" aria-label="Baritone, survey" src="spoken-m1-b.wav"></audio></article>
+</div>
+</section>
+<section id="characters">
+<p class="tag">04 &nbsp; / &nbsp; Stage · Chirp · C6</p>
+<h2>One key, two characters</h2>
+<p>Listen for the spaces between bursts. Each take uses the same held key. A different pattern of MIDI changes shapes the pitch, tone and level on the instrument. No spoken voice is mixed in.</p>
+<div class="rack">
+<article><h3>Bright</h3><audio controls preload="metadata" aria-label="Chirp, Bright on C6" src="bright.wav"></audio></article>
+<article><h3>Low</h3><audio controls preload="metadata" aria-label="Chirp, Low on C6" src="low.wav"></audio></article>
+</div>
+</section>
+</main>
+<footer><p>One fixed listening gain per group. Compare levels within a group. <a href="README.md">Read the measurements and recording notes</a>.</p></footer>
+<script>
+const players = Array.from(document.querySelectorAll("audio"));
+const statusLine = document.getElementById("status");
+const stop = document.getElementById("stop");
+let current = null;
+function reset() {
+  current = null;
+  for (const player of players) {
+    player.pause();
+    player.closest("article").classList.remove("active");
+    if (player.readyState) player.currentTime = 0;
+  }
+  statusLine.textContent = "Ready";
+}
+stop.addEventListener("click", reset);
+window.addEventListener("keydown", event => {
+  if (event.key === "Escape") reset();
+});
+window.addEventListener("pagehide", reset);
+for (const player of players) {
+  const card = player.closest("article");
+  player.addEventListener("play", () => {
+    if (player.paused) return;
+    // More play events can be queued. Pause only the previous selection.
+    if (current && current !== player) {
+      current.pause();
+      current.closest("article").classList.remove("active");
+    }
+    current = player;
+    card.classList.add("active");
+    statusLine.textContent = player.getAttribute("aria-label");
+  });
+  player.addEventListener("pause", () => {
+    if (!player.paused) return;
+    if (current === player) current = null;
+    card.classList.remove("active");
+    if (players.every(p => p.paused)) statusLine.textContent = "Ready";
+  });
+  player.addEventListener("error", () => {
+    statusLine.textContent = "Could not open " + player.getAttribute("src") + ". Check that it is beside index.html.";
+  });
+}
+</script>
+</html>

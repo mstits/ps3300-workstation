@@ -1,0 +1,321 @@
+{
+  "cutoff_ten_bit": [
+    612,
+    628
+  ],
+  "rates": [
+    {
+      "rate_hz": 20,
+      "read_back": {
+        "answer_ms": 22.602876663208008,
+        "answered": true,
+        "diffs": [],
+        "equals_sent": true
+      },
+      "segments": [
+        {
+          "achieved_rate_hz": 19.999753952026367,
+          "clicks": {
+            "click_times_s": [],
+            "clicks": 0,
+            "clicks_near_sends": 0,
+            "loudest_over_steady_db": null,
+            "sends": 60,
+            "steady_hp_db": -55.164710998535156,
+            "threshold_db": -43.164710998535156
+          },
+          "dips": {
+            "deepest_db": null,
+            "dip_times_s": [],
+            "dips": 0,
+            "dips_near_sends": 0,
+            "steady_dbfs": -34.42912292480469
+          },
+          "segment": "same_dump",
+          "send_lag_ms": {
+            "max": 11.854083061218262,
+            "mean": 8.353459358215332,
+            "min": 0.3215000033378601,
+            "n": 60,
+            "sd": 3.3935399055480957,
+            "spread": 11.532583236694336
+          },
+          "sends": 60,
+          "track_std": [
+            1.3693820238113403,
+            124.41775512695312
+          ]
+        },
+        {
+          "achieved_rate_hz": 20.000240325927734,
+          "clicks": {
+            "click_times_s": [],
+            "clicks": 0,
+            "clicks_near_sends": 0,
+            "loudest_over_steady_db": null,
+            "sends": 60,
+            "steady_hp_db": -55.09063720703125,
+            "threshold_db": -43.09063720703125
+          },
+          "dips": {
+            "deepest_db": null,
+            "dip_times_s": [],
+            "dips": 0,
+            "dips_near_sends": 0,
+            "steady_dbfs": -34.43180847167969
+          },
+          "segment": "alternating_cutoff",
+          "send_lag_ms": {
+            "max": 11.234416961669922,
+            "mean": 8.617877006530762,
+            "min": 1.0729169845581055,
+            "n": 60,
+            "sd": 2.060883045196533,
+            "spread": 10.161499977111816
+          },
+          "sends": 60,
+          "track_std": [
+            1.3583179712295532,
+            121.95769500732422
+          ]
+        }
+      ]
+    },
+    {
+      "rate_hz": 40,
+      "read_back": {
+        "answer_ms": 19.028499603271484,
+        "answered": true,
+        "diffs": [],
+        "equals_sent": true
+      },
+      "segments": [
+        {
+          "achieved_rate_hz": 39.92251205444336,
+          "clicks": {
+            "click_times_s": [],
+            "clicks": 0,
+            "clicks_near_sends": 0,
+            "loudest_over_steady_db": null,
+            "sends": 120,
+            "steady_hp_db": -54.894569396972656,
+            "threshold_db": -42.894569396972656
+          },
+          "dips": {
+            "deepest_db": null,
+            "dip_times_s": [],
+            "dips": 0,
+            "dips_near_sends": 0,
+            "steady_dbfs": -34.23942565917969
+          },
+          "segment": "same_dump",
+          "send_lag_ms": {
+            "max": 14.654666900634766,
+            "mean": 6.651578903198242,
+            "min": 1.5105420351028442,
+            "n": 120,
+            "sd": 3.5209879875183105,
+            "spread": 13.144124984741211
+          },
+          "sends": 120,
+          "track_std": [
+            1.3552219867706299,
+            127.09036254882812
+          ]
+        },
+        {
+          "achieved_rate_hz": 40.065338134765625,
+          "clicks": {
+            "click_times_s": [],
+            "clicks": 0,
+            "clicks_near_sends": 0,
+            "loudest_over_steady_db": null,
+            "sends": 120,
+            "steady_hp_db": -54.77415466308594,
+            "threshold_db": -42.77415466308594
+          },
+          "dips": {
+            "deepest_db": null,
+            "dip_times_s": [],
+            "dips": 0,
+            "dips_near_sends": 0,
+            "steady_dbfs": -34.17649459838867
+          },
+          "segment": "alternating_cutoff",
+          "send_lag_ms": {
+            "max": 11.874958038330078,
+            "mean": 7.012641429901123,
+            "min": 0.3313329815864563,
+            "n": 120,
+            "sd": 3.144057273864746,
+            "spread": 11.543624877929688
+          },
+          "sends": 120,
+          "track_std": [
+            1.3683539628982544,
+            121.56938171386719
+          ]
+        }
+      ]
+    },
+    {
+      "rate_hz": 60,
+      "read_back": {
+        "answer_ms": 27.07262420654297,
+        "answered": true,
+        "diffs": [],
+        "equals_sent": true
+      },
+      "segments": [
+        {
+          "achieved_rate_hz": 60.053131103515625,
+          "clicks": {
+            "click_times_s": [],
+            "clicks": 0,
+            "clicks_near_sends": 0,
+            "loudest_over_steady_db": null,
+            "sends": 180,
+            "steady_hp_db": -54.57236099243164,
+            "threshold_db": -42.57236099243164
+          },
+          "dips": {
+            "deepest_db": null,
+            "dip_times_s": [],
+            "dips": 0,
+            "dips_near_sends": 0,
+            "steady_dbfs": -34.04521179199219
+          },
+          "segment": "same_dump",
+          "send_lag_ms": {
+            "max": 13.636323928833008,
+            "mean": 6.529257774353027,
+            "min": 0.5364919900894165,
+            "n": 180,
+            "sd": 3.2479450702667236,
+            "spread": 13.099831581115723
+          },
+          "sends": 180,
+          "track_std": [
+            1.3602927923202515,
+            119.10609436035156
+          ]
+        },
+        {
+          "achieved_rate_hz": 60.05073165893555,
+          "clicks": {
+            "click_times_s": [],
+            "clicks": 0,
+            "clicks_near_sends": 0,
+            "loudest_over_steady_db": null,
+            "sends": 180,
+            "steady_hp_db": -54.458290100097656,
+            "threshold_db": -42.458290100097656
+          },
+          "dips": {
+            "deepest_db": null,
+            "dip_times_s": [],
+            "dips": 0,
+            "dips_near_sends": 0,
+            "steady_dbfs": -33.80653762817383
+          },
+          "segment": "alternating_cutoff",
+          "send_lag_ms": {
+            "max": 14.686635971069336,
+            "mean": 6.469667434692383,
+            "min": 0.22176000475883484,
+            "n": 180,
+            "sd": 3.2333784103393555,
+            "spread": 14.464876174926758
+          },
+          "sends": 180,
+          "track_std": [
+            1.3849436044692993,
+            116.41271209716797
+          ]
+        }
+      ]
+    },
+    {
+      "rate_hz": 100,
+      "read_back": {
+        "answer_ms": 13.245833396911621,
+        "answered": true,
+        "diffs": [],
+        "equals_sent": true
+      },
+      "segments": [
+        {
+          "achieved_rate_hz": 99.71063232421875,
+          "clicks": {
+            "click_times_s": [],
+            "clicks": 0,
+            "clicks_near_sends": 0,
+            "loudest_over_steady_db": null,
+            "sends": 300,
+            "steady_hp_db": -54.267906188964844,
+            "threshold_db": -42.267906188964844
+          },
+          "dips": {
+            "deepest_db": null,
+            "dip_times_s": [],
+            "dips": 0,
+            "dips_near_sends": 0,
+            "steady_dbfs": -33.77603530883789
+          },
+          "segment": "same_dump",
+          "send_lag_ms": {
+            "max": 14.621417045593262,
+            "mean": 12.272192001342773,
+            "min": 1.7863749265670776,
+            "n": 300,
+            "sd": 1.4867875576019287,
+            "spread": 12.835041999816895
+          },
+          "sends": 300,
+          "track_std": [
+            1.3655776977539062,
+            131.59864807128906
+          ]
+        },
+        {
+          "achieved_rate_hz": 99.93367004394531,
+          "clicks": {
+            "click_times_s": [],
+            "clicks": 0,
+            "clicks_near_sends": 0,
+            "loudest_over_steady_db": null,
+            "sends": 300,
+            "steady_hp_db": -54.168983459472656,
+            "threshold_db": -42.168983459472656
+          },
+          "dips": {
+            "deepest_db": null,
+            "dip_times_s": [],
+            "dips": 0,
+            "dips_near_sends": 0,
+            "steady_dbfs": -33.651004791259766
+          },
+          "segment": "alternating_cutoff",
+          "send_lag_ms": {
+            "max": 11.960707664489746,
+            "mean": 9.700434684753418,
+            "min": 7.081417083740234,
+            "n": 300,
+            "sd": 1.1540151834487915,
+            "spread": 4.879290580749512
+          },
+          "sends": 300,
+          "track_std": [
+            1.3854118585586548,
+            128.6747283935547
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": "track_std is (level dB, centroid cents) over the segment: a centroid that follows the alternating dump shows as a larger centroid std in alternating_cutoff than in same_dump.",
+  "summary": {
+    "first_rate_with_a_click_or_no_read_back": null,
+    "loud_stopped": null
+  }
+}

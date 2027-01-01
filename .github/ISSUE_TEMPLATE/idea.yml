@@ -1,0 +1,21 @@
+name: Idea
+description: A feature, a sound, or a better way to do something.
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like to do?
+      description: Describe the moment you wanted it, not only the button.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What do you do today instead?
+  - type: textarea
+    id: sound
+    attributes:
+      label: If this is a sound
+      description: |
+        Say what to play, what to listen for, and which patch cords it needs. Attach the preset file if you saved one.
+        Please give it a name that does not point to an artist, film, game or brand.

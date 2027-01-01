@@ -1,0 +1,440 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "Cluster to Chord",
+  "description": "14-second gesture. 0 to 3.5 s: a cluster D4 to A4 (294 to 440 Hz) fades in with all 36 temperament pots scattered up to +/-90 cents and pink-noise pitch wander. At 3.5 s it crossfades into a wide E flat major chord with its sixth, seventh and ninth, and the panels come home to it one at a time, each opening its filter and settling into just intonation on E flat: LEFT glides up and lands at 7 s, CENTER glides down and lands at 9.1 s, and RIGHT at 16' swells in while it falls a fifth and lands at 11.2 s on a low E flat (Eb1). The chord, Eb1 to G5, holds to 14 s.",
+  "category": "Trajectory",
+  "tags": [
+    "cinematic",
+    "microtuning",
+    "cluster"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 30.158731,
+        "coarse_semitones": -5.03125,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": true,
+        "sg_mod_mg1": 0.023622047,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.503937,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.7480315,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.7480315,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "pink_noise",
+        "mg1_freq": 0.2519685,
+        "mg2_freq": 0.2992126,
+        "temperament_cents": [
+          -20.3125,
+          -73.4375,
+          -75.0,
+          26.984129,
+          79.36508,
+          69.84127,
+          84.12698,
+          46.031746,
+          -32.8125,
+          -32.8125,
+          82.53968,
+          -21.875
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": -50.0,
+        "coarse_semitones": 3.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": true,
+        "sg_mod_mg1": 0.023622047,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.503937,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.7480315,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.7480315,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "pink_noise",
+        "mg1_freq": 0.2519685,
+        "mg2_freq": 0.2992126,
+        "temperament_cents": [
+          11.111112,
+          -51.5625,
+          7.936508,
+          -18.75,
+          33.333336,
+          41.26984,
+          84.12698,
+          -42.1875,
+          26.984129,
+          -65.625,
+          74.60318,
+          84.12698
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 7.0,
+        "scale": "ft16",
+        "sg_mod_reverse": false,
+        "sg_mod_on": true,
+        "sg_mod_mg1": 0.023622047,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.503937,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.7480315,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.7480315,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.2992126,
+        "reso_2": 0.503937,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "pink_noise",
+        "mg1_freq": 0.2519685,
+        "mg2_freq": 0.2992126,
+        "temperament_cents": [
+          49.20635,
+          63.492065,
+          79.36508,
+          85.71429,
+          39.68254,
+          -75.0,
+          53.968258,
+          55.555557,
+          47.61905,
+          71.42857,
+          79.36508,
+          74.60318
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": true,
+      "ch2_on": true,
+      "ch3_on": true,
+      "ch1_volume": 0.37795275,
+      "ch2_volume": 0.37795275,
+      "ch3_volume": 0.0,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "Cluster to Chord",
+    "duration_ms": 14000,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "all_panels": {
+            "sg_waveform": "sawtooth",
+            "sg_pwm_intensity": 0.5,
+            "fine_cents": 0.0,
+            "coarse_semitones": 0.0,
+            "scale": "ft4",
+            "sg_mod_reverse": false,
+            "sg_mod_on": true,
+            "sg_mod_mg1": 0.025,
+            "sg_mod_ext": 0.0,
+            "cutoff": 0.5,
+            "peak": 0.0,
+            "kbd_filter_balance": 0.0,
+            "expand": 0.0,
+            "cutoff_mod_on": false,
+            "cutoff_mod_mg1": 0.0,
+            "cutoff_mod_ext": 0.0,
+            "em_attack": 0.75,
+            "em_decay": 1.0,
+            "em_sustain": 1.0,
+            "em_release": 0.75,
+            "kbd_volume_balance": 0.0,
+            "reso_intensity": 0.0,
+            "reso_mg2_mod_on": false,
+            "amp_mod": 0.0,
+            "amp_mod_on": false,
+            "mg1_waveform": "pink_noise",
+            "mg1_freq": 0.25,
+            "temperament_cents": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "panel_1": {
+            "fine_cents": 30.0,
+            "coarse_semitones": -5.0,
+            "scale": "ft4",
+            "temperament_cents": [
+              -20.39,
+              -73.79,
+              -74.86,
+              26.7,
+              79.16,
+              69.25,
+              83.92,
+              46.1,
+              -32.42,
+              -33.54,
+              83.1,
+              -22.07
+            ]
+          },
+          "panel_2": {
+            "fine_cents": -50.0,
+            "coarse_semitones": 3.0,
+            "scale": "ft4",
+            "temperament_cents": [
+              11.31,
+              -51.03,
+              8.26,
+              -18.41,
+              33.58,
+              41.06,
+              84.76,
+              -41.79,
+              27.01,
+              -65.09,
+              74.26,
+              83.84
+            ]
+          },
+          "panel_3": {
+            "fine_cents": 0.0,
+            "coarse_semitones": 7.0,
+            "scale": "ft16",
+            "temperament_cents": [
+              48.82,
+              63.21,
+              79.01,
+              86.5,
+              40.13,
+              -74.31,
+              54.33,
+              55.01,
+              47.13,
+              71.57,
+              79.75,
+              74.55
+            ]
+          },
+          "mixer": {
+            "ch1_on": true,
+            "ch2_on": true,
+            "ch3_on": true,
+            "ch1_volume": 0.38,
+            "ch2_volume": 0.38,
+            "ch3_volume": 0.0
+          }
+        },
+        "note_events": [
+          {
+            "notes": [
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69
+            ],
+            "velocity": 100,
+            "action": "hold"
+          }
+        ]
+      },
+      {
+        "time_norm": 0.25,
+        "easing": "linear",
+        "patch_target": {},
+        "note_events": [
+          {
+            "notes": [
+              62,
+              63,
+              64,
+              65,
+              66,
+              67,
+              68,
+              69
+            ],
+            "velocity": 100,
+            "action": "release"
+          },
+          {
+            "notes": [
+              51,
+              58,
+              65,
+              67,
+              72,
+              74,
+              79
+            ],
+            "velocity": 100,
+            "action": "hold"
+          }
+        ]
+      },
+      {
+        "time_norm": 0.5,
+        "easing": "ease_in_out_cubic",
+        "patch_target": {
+          "panel_1": {
+            "fine_cents": -4.0,
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0,
+            "cutoff": 0.8,
+            "temperament_cents": [
+              -15.64,
+              17.6,
+              -11.73,
+              0.0,
+              11.73,
+              3.91,
+              15.64,
+              -13.69,
+              -1.96,
+              -9.78,
+              1.96,
+              13.69
+            ]
+          },
+          "mixer": {
+            "ch1_volume": 0.46
+          }
+        }
+      },
+      {
+        "time_norm": 0.65,
+        "easing": "ease_in_out_cubic",
+        "patch_target": {
+          "panel_2": {
+            "fine_cents": 4.0,
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0,
+            "cutoff": 0.8,
+            "temperament_cents": [
+              -15.64,
+              17.6,
+              -11.73,
+              0.0,
+              11.73,
+              3.91,
+              15.64,
+              -13.69,
+              -1.96,
+              -9.78,
+              1.96,
+              13.69
+            ]
+          },
+          "mixer": {
+            "ch2_volume": 0.46
+          }
+        }
+      },
+      {
+        "time_norm": 0.8,
+        "easing": "ease_in_out_cubic",
+        "patch_target": {
+          "panel_3": {
+            "fine_cents": 0.0,
+            "coarse_semitones": 0.0,
+            "sg_mod_mg1": 0.0,
+            "cutoff": 0.8,
+            "temperament_cents": [
+              -15.64,
+              17.6,
+              -11.73,
+              0.0,
+              11.73,
+              3.91,
+              15.64,
+              -13.69,
+              -1.96,
+              -9.78,
+              1.96,
+              13.69
+            ]
+          },
+          "mixer": {
+            "ch3_volume": 0.48
+          }
+        }
+      },
+      {
+        "time_norm": 1.0,
+        "easing": "linear",
+        "patch_target": {
+          "mixer": {
+            "ch1_volume": 0.5,
+            "ch2_volume": 0.5,
+            "ch3_volume": 0.52
+          }
+        }
+      }
+    ],
+    "release_notes_at_end": true
+  }
+}

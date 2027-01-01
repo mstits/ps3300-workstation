@@ -1,0 +1,100 @@
+{
+ "clips": [
+  {
+   "name": "synthetic",
+   "at_s": 0.6,
+   "seconds": 0.62,
+   "key": 58,
+   "gain_db": -13.298008097795034
+  }
+ ],
+ "counts": {
+  "notes": 8,
+  "ccs": 375,
+  "seconds": 1.106,
+  "most_ccs_in_a_tick": 14,
+  "controls_just_after_their_note": 0
+ },
+ "setup": {
+  "panel_1": {
+   "sg_waveform": "sawtooth",
+   "scale": "ft8",
+   "coarse_semitones": 0.0,
+   "fine_cents": 0.0,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.05,
+   "sg_mod_on": false,
+   "cutoff_mod_on": false,
+   "amp_mod_on": false,
+   "reso_mg2_mod_on": false,
+   "cutoff": 0.45,
+   "reso_1": 0.45,
+   "reso_2": 0.45,
+   "reso_3": 0.45
+  },
+  "panel_2": {
+   "sg_waveform": "sawtooth",
+   "scale": "ft8",
+   "coarse_semitones": 0.0,
+   "fine_cents": 0.0,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.05,
+   "sg_mod_on": false,
+   "cutoff_mod_on": false,
+   "amp_mod_on": false,
+   "reso_mg2_mod_on": false,
+   "cutoff": 0.45,
+   "reso_intensity": 1.0,
+   "reso_1": 0.5,
+   "reso_2": 0.65,
+   "reso_3": 0.75,
+   "mg1_waveform": "pink_noise",
+   "mg1_freq": 1.0,
+   "sg_mod_mg1": 1.0
+  },
+  "panel_3": {
+   "sg_waveform": "sawtooth",
+   "scale": "ft4",
+   "coarse_semitones": 0.0,
+   "fine_cents": 0.0,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.05,
+   "sg_mod_on": true,
+   "cutoff_mod_on": false,
+   "amp_mod_on": false,
+   "reso_mg2_mod_on": false,
+   "reso_intensity": 1.0,
+   "reso_1": 0.7,
+   "reso_2": 0.8,
+   "reso_3": 0.9,
+   "mg1_waveform": "pink_noise",
+   "mg1_freq": 1.0,
+   "sg_mod_mg1": 1.0,
+   "sg_mod_ext": 0.0
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": true,
+   "ch1_volume": 0.0,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  }
+ },
+ "lookahead": "whole clip (replay only)"
+}

@@ -1,0 +1,264 @@
+{
+ "file": "14_Two_Note_Pickup_Blip_Trajectory.json",
+ "name": "Two-Note Pickup Blip",
+ "tags": ["console", "8-bit", "pulse"],
+ "tuning": {"stored_as": "intended"},
+ "description": "An original two-note pickup blip on an 8-bit console's pulse at 25% duty: G5 for about two engine frames, then D6 a fifth up, fading out over about 285 ms. Trajectory on the RIGHT panel: REC 2, key 86 held 285 ms with COARSE -7 for the first 34 ms then 0, and CH3 volume ramped 0.85 to 0.28 for the chip's linear decay. Measured: D6 within 5 cents, level within 0.7 to 1.0 dB RMS of the chip render, switch at 20 to 27 ms against the chip's 28 ms (100 Hz worker jitter). D6 timbre within 0.55 dB of the chip on h2 to h7. Stored at its intended pitch: on this unit it was fitted at FINE +25 cents to cancel the flat tuning, and the unit profile now adds that correction at load. Fitted on the synth against a render of the chip built from its documented spec, not a console recording.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "rectangle_2",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 1.0,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.0,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": false,
+   "ch2_on": false,
+   "ch3_on": true,
+   "ch1_volume": 0.0,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.85
+  }
+ },
+ "trajectory": {
+  "name": "Two-Note Pickup Blip",
+  "duration_ms": 2300,
+  "keyframes": [
+   {
+    "time_norm": 0.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -7.0
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.217391,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -7.0
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       86
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.231304,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -7.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.232174,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.341304,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 0.0
+     },
+     "mixer": {
+      "ch3_volume": 0.28
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       86
+      ],
+      "velocity": 100,
+      "action": "release"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.391304,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.413043,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -7.0
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.652174,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -7.0
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       86
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.666087,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -7.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.666957,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.776087,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 0.0
+     },
+     "mixer": {
+      "ch3_volume": 0.28
+     }
+    },
+    "note_events": [
+     {
+      "notes": [
+       86
+      ],
+      "velocity": 100,
+      "action": "release"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.826087,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": 0.0
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.847826,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -7.0
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 1.0,
+    "easing": "linear",
+    "patch_target": {
+     "panel_3": {
+      "coarse_semitones": -7.0
+     },
+     "mixer": {
+      "ch3_volume": 0.85
+     }
+    },
+    "note_events": []
+   }
+  ],
+  "release_notes_at_end": true
+ }
+}

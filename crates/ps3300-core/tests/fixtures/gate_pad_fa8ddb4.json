@@ -1,0 +1,319 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "Trance Sixteenth Gate Pad",
+  "description": "A sawtooth chord pad chopped into sixteenths in the style of late-90s trance, gated by the panel's own AM section with no cords. CENTER alone carries it: sawtooth at 8', CUTOFF 0.551, PEAK 0.197, EM attack 0.402, decay 1.0, sustain 0.898, release 0.598, AMPLITUDE MODULATION on at 1.0 from MG1 rectangle at 0.472, mixer 0.748; LEFT and RIGHT are off. Play each chord with its upper octave (keys k and k + 12), so the one panel gives both the 4' layer and the 8' layer an octave under it; the trajectory plays four original voicings that way, one bar each at 138 BPM. Measured in four takes over four bars: the gate runs at 9.22 to 9.23 Hz (sixteenths at 138 BPM; the nearest 7-bit step to the target's 8.87 Hz, with the step below expected near 8.5 Hz but not measured), on to off 23.4 to 29.1 dB per half bar against 32 to 33 for the target, duty 0.57 to 0.58 against 0.56, edges 3.5 to 4.9 ms (10 to 90%) against 5.3, and rising edges 0.4 to 0.5 ms SD from a steady grid in the three takes where no chord change fell inside an on phase; with the gate off, h2 to h8 of the 4' layer within 0.2 to 1.5 dB of the target on keys 57, 60, 64 and 69 in three takes, and the octave line within 0.7 dB. What the synth cannot do here: tempo sync or a gate that restarts with the key (MG1 free-runs, so the gate's phase against a chord change is random, and a change inside an on phase cuts that step short), and the target's 20-cent spread across three panels. Each panel has its own MG1 (9.14, 9.23 and 9.20 Hz at the same setting), so a three-panel gate drifts: with all three on, the gate closed only 4 dB for the first two seconds. A mixer gate from the trajectory stays in phase but lands on the 10 ms tick, with edge timing off by up to 27 ms. Fitted on the synth against a render of a written target, not a recording of the original.",
+  "category": "Trajectory",
+  "tags": [
+    "trance",
+    "pad",
+    "gate",
+    "chord",
+    "amplitude-modulation",
+    "sixteenths"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.503937,
+        "peak": 0.19685039,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.4015748,
+        "em_decay": 1.0,
+        "em_sustain": 0.8976378,
+        "em_release": 0.5984252,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.5984252,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "rectangle",
+        "mg1_freq": 0.47244096,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft8",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.5511811,
+        "peak": 0.19685039,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.4015748,
+        "em_decay": 1.0,
+        "em_sustain": 0.8976378,
+        "em_release": 0.5984252,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.5984252,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 1.0,
+        "amp_mod_on": true,
+        "mg1_waveform": "rectangle",
+        "mg1_freq": 0.47244096,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft8",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.503937,
+        "peak": 0.19685039,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.4015748,
+        "em_decay": 1.0,
+        "em_sustain": 0.8976378,
+        "em_release": 0.5984252,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.5984252,
+        "reso_3": 0.7007874,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "rectangle",
+        "mg1_freq": 0.47244096,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": false,
+      "ch2_on": true,
+      "ch3_on": false,
+      "ch1_volume": 0.0,
+      "ch2_volume": 0.48031497,
+      "ch3_volume": 0.0,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "Trance gate chords",
+    "duration_ms": 7836,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "amp_mod": 1.0,
+            "amp_mod_on": true
+          }
+        }
+      },
+      {
+        "time_norm": 1.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_2": {
+            "amp_mod": 1.0,
+            "amp_mod_on": true
+          }
+        }
+      }
+    ],
+    "audition_notes": [
+      {
+        "time_norm": 0.06380807,
+        "notes": [
+          57,
+          60,
+          64,
+          71,
+          69,
+          72,
+          76,
+          83
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.2825421,
+        "notes": [
+          57,
+          60,
+          64,
+          71,
+          69,
+          72,
+          76,
+          83
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.28509444,
+        "notes": [
+          53,
+          57,
+          60,
+          64,
+          65,
+          69,
+          72,
+          76
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.50382847,
+        "notes": [
+          53,
+          57,
+          60,
+          64,
+          65,
+          69,
+          72,
+          76
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.5063808,
+        "notes": [
+          55,
+          60,
+          62,
+          67,
+          72,
+          74,
+          79
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.7251149,
+        "notes": [
+          55,
+          60,
+          62,
+          67,
+          72,
+          74,
+          79
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.72766715,
+        "notes": [
+          55,
+          57,
+          62,
+          67,
+          69,
+          74,
+          79
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.94640124,
+        "notes": [
+          55,
+          57,
+          62,
+          67,
+          69,
+          74,
+          79
+        ],
+        "velocity": 100,
+        "action": "release"
+      }
+    ],
+    "release_notes_at_end": true
+  }
+}

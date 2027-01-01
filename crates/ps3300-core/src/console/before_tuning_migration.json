@@ -1,0 +1,70 @@
+{
+ "source": "The console presets as they shipped at commit ed8dedc, before the tuning migration: FINE carries this unit's flat tuning on the day each was fitted.",
+ "patches": {
+  "10_Thin_Pulse_Lead.ps3300.json": {
+   "all_panels": {"sg_waveform": "pulse", "sg_pwm_intensity": 0.5, "fine_cents": 10.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 0.36, "peak": 0.0, "kbd_filter_balance": 0.2, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "mg1_freq": 0.3, "mg2_freq": 0.0, "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85}
+  },
+  "11_Quarter_Pulse_Lead.ps3300.json": {
+   "all_panels": {"sg_waveform": "rectangle_2", "sg_pwm_intensity": 0.5, "fine_cents": 14.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 1.0, "peak": 0.0, "kbd_filter_balance": 0.0, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "mg1_freq": 0.3, "mg2_freq": 0.0, "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85}
+  },
+  "12_Hollow_Square_Lead.ps3300.json": {
+   "all_panels": {"sg_waveform": "rectangle_1", "sg_pwm_intensity": 0.5, "fine_cents": 16.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 1.0, "peak": 0.0, "kbd_filter_balance": 0.0, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "mg1_freq": 0.3, "mg2_freq": 0.0, "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85}
+  },
+  "13_Rising_Pulse_Sweep_Trajectory.json": {
+   "all_panels": {"sg_waveform": "rectangle_2", "sg_pwm_intensity": 0.5, "fine_cents": 0.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 1.0, "peak": 0.0, "kbd_filter_balance": 0.0, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "mg1_freq": 0.3, "mg2_freq": 0.0, "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85}
+  },
+  "14_Two_Note_Pickup_Blip_Trajectory.json": {
+   "all_panels": {"sg_waveform": "rectangle_2", "sg_pwm_intensity": 0.5, "fine_cents": 25.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 1.0, "peak": 0.0, "kbd_filter_balance": 0.0, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "mg1_freq": 0.3, "mg2_freq": 0.0, "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85}
+  },
+  "15_Fast_Minor_Arpeggio_Trajectory.json": {
+   "all_panels": {"sg_waveform": "rectangle_2", "sg_pwm_intensity": 0.5, "fine_cents": 20.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 1.0, "peak": 0.0, "kbd_filter_balance": 0.0, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "mg1_freq": 0.3, "mg2_freq": 0.0, "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85}
+  },
+  "16_Wavering_Square_Lead.ps3300.json": {
+   "all_panels": {"sg_waveform": "rectangle_1", "sg_pwm_intensity": 0.5, "fine_cents": 0.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": true, "sg_mod_mg1": 0.007874, "sg_mod_ext": 0.0, "cutoff": 1.0, "peak": 0.0, "kbd_filter_balance": 0.0, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "rectangle", "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "mg1_freq": 0.452},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85}
+  },
+  "17_Soft_Wavering_Lead.ps3300.json": {
+   "all_panels": {"sg_waveform": "triangle", "sg_pwm_intensity": 0.5, "fine_cents": 0.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": true, "sg_mod_mg1": 0.007874, "sg_mod_ext": 0.0, "cutoff": 0.13, "peak": 0.0, "kbd_filter_balance": -0.5, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "rectangle", "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "mg1_freq": 0.41},
+   "mixer": {"ch1_on": true, "ch2_on": false, "ch3_on": false, "ch1_volume": 0.85, "ch2_volume": 0.0, "ch3_volume": 0.0}
+  },
+  "18_Two_Step_Menu_Blip_Trajectory.json": {
+   "all_panels": {"sg_waveform": "rectangle_2", "sg_pwm_intensity": 0.5, "fine_cents": 0.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 1.0, "peak": 0.0, "kbd_filter_balance": 0.0, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 0.6, "em_sustain": 0.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": true, "ch3_on": false, "ch1_volume": 0.0, "ch2_volume": 0.85, "ch3_volume": 0.0}
+  },
+  "19_Decaying_Square_Lead.ps3300.json": {
+   "all_panels": {"sg_waveform": "rectangle_1", "sg_pwm_intensity": 0.5, "fine_cents": 24.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 1.0, "peak": 0.0, "kbd_filter_balance": 0.0, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 0.4, "em_sustain": 0.5, "em_release": 0.5, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "mg1_freq": 0.3, "mg2_freq": 0.0, "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85}
+  },
+  "20_Plucked_Pulse_Harp.ps3300.json": {
+   "all_panels": {"sg_waveform": "rectangle_1", "sg_pwm_intensity": 0.5, "fine_cents": 0.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 0.25, "peak": 0.6, "kbd_filter_balance": 0.2, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 0.8, "em_sustain": 0.0, "em_release": 0.2, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": false, "ch2_on": false, "ch3_on": true, "ch1_volume": 0.0, "ch2_volume": 0.0, "ch3_volume": 0.85},
+   "panel_3": {"sg_waveform": "pulse", "scale": "ft4", "fine_cents": 12.0}
+  },
+  "21_Soft_String_Pad.ps3300.json": {
+   "all_panels": {"sg_waveform": "sawtooth", "sg_pwm_intensity": 0.5, "fine_cents": 0.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 0.37, "peak": 0.0, "kbd_filter_balance": 0.2, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.63, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.2, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": true, "ch2_on": true, "ch3_on": true, "ch1_volume": 0.7, "ch2_volume": 0.7, "ch3_volume": 0.7},
+   "panel_1": {"fine_cents": 4.4},
+   "panel_2": {"fine_cents": 10.5},
+   "panel_3": {"fine_cents": 28.4}
+  },
+  "22_Soft_Arcade_Voice.ps3300.json": {
+   "all_panels": {"sg_waveform": "triangle", "sg_pwm_intensity": 0.5, "fine_cents": 15.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 0.13, "peak": 0.0, "kbd_filter_balance": -0.3, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": true, "ch2_on": false, "ch3_on": false, "ch1_volume": 1.0, "ch2_volume": 0.0, "ch3_volume": 0.0}
+  },
+  "23_Arcade_Siren_Sweep.ps3300.json": {
+   "all_panels": {"sg_waveform": "triangle", "sg_pwm_intensity": 0.5, "fine_cents": 15.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": true, "sg_mod_mg1": 0.118, "sg_mod_ext": 0.0, "cutoff": 0.13, "peak": 0.0, "kbd_filter_balance": -0.3, "expand": 0.0, "cutoff_mod_on": true, "cutoff_mod_mg1": 0.1, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "mg1_freq": 0.26},
+   "mixer": {"ch1_on": true, "ch2_on": false, "ch3_on": false, "ch1_volume": 1.0, "ch2_volume": 0.0, "ch3_volume": 0.0}
+  },
+  "24_Fast_Down_Up_Sweep_Trajectory.json": {
+   "all_panels": {"sg_waveform": "triangle", "sg_pwm_intensity": 0.5, "fine_cents": 15.0, "coarse_semitones": 0.0, "scale": "ft4", "sg_mod_reverse": false, "sg_mod_on": false, "sg_mod_mg1": 0.0, "sg_mod_ext": 0.0, "cutoff": 0.13, "peak": 0.0, "kbd_filter_balance": -0.3, "expand": 0.0, "cutoff_mod_on": false, "cutoff_mod_mg1": 0.0, "cutoff_mod_ext": 0.0, "em_attack": 0.0, "em_decay": 1.0, "em_sustain": 1.0, "em_release": 0.0, "kbd_volume_balance": 0.0, "reso_intensity": 0.0, "reso_mg2_mod_on": false, "amp_mod": 0.0, "amp_mod_on": false, "mg1_waveform": "triangle", "temperament_cents": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]},
+   "mixer": {"ch1_on": true, "ch2_on": false, "ch3_on": false, "ch1_volume": 1.0, "ch2_volume": 0.0, "ch3_volume": 0.0},
+   "panel_1": {"scale": "ft4", "coarse_semitones": 0.0}
+  }
+ }
+}

@@ -1,0 +1,8 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+xs 1602945203 1364974009 2808190702 883406414 # shrinks to Written { name: "", tempo_us: 3000000, tracks: [TrackOut { name: "", events: [(400, [176, 0, 0])] }], notes: [[]], controls: [[(400, 0, 0, 0)]] }
+xs 429009972 2282042751 734997338 2192352574 # shrinks to [77, 84, 104, 100, 0, 0, 0, 6, 0, 1, 0, 2, 3, 192, 77, 84, 114, 107, 0, 0, 0, 48, 0, 255, 155, 187, 2, 61, 3, 25, 32, 32, 32]

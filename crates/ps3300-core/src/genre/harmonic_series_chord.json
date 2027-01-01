@@ -1,0 +1,341 @@
+{
+ "file": "47_Harmonic_Series_Chord_Trajectory.json",
+ "name": "Harmonic Series Chord",
+ "category": "Trajectory",
+ "tags": [
+  "avant-garde",
+  "pad",
+  "spectral",
+  "harmonic-series",
+  "microtonal",
+  "just-intonation"
+ ],
+ "description": "A chord built from partials 4 to 15 of a low E (41.2 Hz), in the manner of spectral music. Hold E3 G#3 B3 D4 E4 F#4 G#4 A#4 B4 C5 D5 D#5 (keys 52, 56, 59, 62, 64, 66, 68, 70, 71, 72, 74, 75); the trajectory lets the partials enter low to high 100 ms apart. Octave-related partials share a pitch class, so one set of 12 TEMPERAMENT pots tunes all of them: C +41.3, D -31.3, D# -10.9, F# +3.2, G# -14.1, A# -48.4, B +1.6 cents as stored, the nearest 7-bit steps to the series' +40.5, -31.2, -11.7, +3.9, -13.7, -48.7 and +2.0. Works from the keyboard in either MIDI mode. LEFT is the filtered-triangle sine with KBD VOLUME +0.3 (level flat within 2.4 dB from E3 to D#5); CENTER is a raw triangle 4 to 5 dB under it for odd overtones. Measured: averaged over two readbacks, every pot lands within 1.1 cents of its target on LEFT and 1.4 cents on CENTER against each panel's own reading at 0 (mean 0.6 to 0.7 cents in a single run); a single run can read up to 4.5 cents off, because the D key's reading moved 5.5 to 6 cents between two identical runs a few minutes apart. The pots ran linear on this unit, so no scaling is applied to negative values. On single notes the 3rd, 5th and 7th harmonics sit within 2.0 to 2.3 dB of the reference on average; harmonic_err_db is 8.4 to 9.2 dB, from a 2nd harmonic 13 to 20 dB too strong and weak 4th and 6th harmonics at -37 to -55 dB, both from the synth's skewed triangles (most of the 2nd harmonic comes from CENTER's raw triangle). Those extra lines fall on the same harmonic series. In the held chord 10 of the 12 partials sit within 2.7 to 2.9 dB of each other and the full spread is 4.8 to 9.9 dB from take to take, because the two panels beat slowly against each other. What the synth cannot do here: a clean sine or triangle, so the even harmonics stay; and this unit's drift is not corrected in the patch, so the chord's lines sat up to 9 cents off the exact series on the day. To tune it out, run calibrate_tuning on LEFT and CENTER with target_cents set to the series' 12 values. Fitted on the synth against a render of a written target, not a recording of a performance.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.13,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.5,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.6,
+   "em_decay": 1.0,
+   "em_sustain": 0.9,
+   "em_release": 0.7,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    40.5,
+    0,
+    -31.2,
+    -11.7,
+    0,
+    0,
+    3.9,
+    0,
+    -13.7,
+    0,
+    -48.7,
+    2.0
+   ]
+  },
+  "panel_2": {
+   "cutoff": 0.35,
+   "kbd_filter_balance": 0.0
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": false,
+   "ch1_volume": 1.0,
+   "ch2_volume": 0.32,
+   "ch3_volume": 0.0
+  },
+  "panel_1": {
+   "kbd_volume_balance": 0.3
+  }
+ },
+ "trajectory": {
+  "name": "Spectral unfold",
+  "duration_ms": 5000,
+  "keyframes": [
+   {
+    "time_norm": 0.0,
+    "easing": "linear",
+    "patch_target": {
+     "all_panels": {
+      "sg_waveform": "triangle",
+      "sg_pwm_intensity": 0.5,
+      "fine_cents": 0.0,
+      "coarse_semitones": 0.0,
+      "scale": "ft4",
+      "sg_mod_reverse": false,
+      "sg_mod_on": false,
+      "sg_mod_mg1": 0.0,
+      "sg_mod_ext": 0.0,
+      "cutoff": 0.13,
+      "peak": 0.0,
+      "kbd_filter_balance": -0.5,
+      "expand": 0.0,
+      "cutoff_mod_on": false,
+      "cutoff_mod_mg1": 0.0,
+      "cutoff_mod_ext": 0.0,
+      "em_attack": 0.6,
+      "em_decay": 1.0,
+      "em_sustain": 0.9,
+      "em_release": 0.7,
+      "kbd_volume_balance": 0.0,
+      "reso_intensity": 0.0,
+      "reso_mg2_mod_on": false,
+      "amp_mod": 0.0,
+      "amp_mod_on": false,
+      "mg1_waveform": "triangle",
+      "mg1_freq": 0.3,
+      "mg2_freq": 0.0,
+      "temperament_cents": [
+       40.5,
+       0,
+       -31.2,
+       -11.7,
+       0,
+       0,
+       3.9,
+       0,
+       -13.7,
+       0,
+       -48.7,
+       2.0
+      ]
+     },
+     "panel_2": {
+      "cutoff": 0.35,
+      "kbd_filter_balance": 0.0
+     },
+     "mixer": {
+      "ch1_on": true,
+      "ch2_on": true,
+      "ch3_on": false,
+      "ch1_volume": 1.0,
+      "ch2_volume": 0.32,
+      "ch3_volume": 0.0
+     },
+     "panel_1": {
+      "kbd_volume_balance": 0.3
+     }
+    },
+    "note_events": []
+   },
+   {
+    "time_norm": 0.05,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       52
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.07,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       56
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.09,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       59
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.11,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       62
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.13,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       64
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.15,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       66
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.17,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       68
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.19,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       70
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.21,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       71
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.23,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       72
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.25,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       74
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.27,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       75
+      ],
+      "velocity": 100,
+      "action": "hold"
+     }
+    ]
+   },
+   {
+    "time_norm": 0.85,
+    "easing": "linear",
+    "patch_target": {},
+    "note_events": [
+     {
+      "notes": [
+       52,
+       56,
+       59,
+       62,
+       64,
+       66,
+       68,
+       70,
+       71,
+       72,
+       74,
+       75
+      ],
+      "velocity": 100,
+      "action": "release"
+     }
+    ]
+   }
+  ],
+  "release_notes_at_end": true
+ }
+}

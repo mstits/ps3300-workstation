@@ -1,0 +1,86 @@
+{
+ "file": "26_Acid_Squelch_Rectangle_Bass.ps3300.json",
+ "name": "Acid Squelch Rectangle Bass",
+ "category": "Bass",
+ "tags": [
+  "acid",
+  "bass",
+  "squelch",
+  "square"
+ ],
+ "description": "Square wave squelch bass, resonance high, env mod medium and decay medium. Play single notes on keys 57 to 69 (A1 to A2 at 16') and hold up to 1.5 s; the note is hollower than the sawtooth version and closes more slowly. REC 1 on both panels for the reference square's weak h2 (22 dB under h1 in the reference). LEFT is the squelch layer (cutoff 0.75, EXPAND 1.0, PEAK 0.9, decay 0.75); CENTER is the body (cutoff 0.16, decay 0.85, resonator INT 0.74 with bands 0.0 / 0.05 / 0.37). Measured against the reference on A1, C2, E2 and A2: harmonic error 2.7 to 3.6 dB over h2 to h8 across four takes (23 to 24 cells, 0 to 2 synth_missing, 0 synth_extra); single notes read anywhere from 0.4 to 7.6 dB between takes because the two panels drift in phase; level down 6 to 12 dB at 1.0 s against 10 dB; centroid over 85 ms windows on both sides 0.8 to 1.3 kHz at 10 ms against 0.73 to 0.92 kHz, 470 to 790 Hz at 0.3 s against 365 to 475 Hz, 330 to 500 Hz at 1.0 s against 180 to 240 Hz, so the tail stays brighter than the reference. What the synth cannot do here: a 24 dB per octave slope, a singing resonant peak (PEAK above 0.5 thins the fundamental), accent or slide on keys played at the synth. Fitted on the synth against a render of a circuit model, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "rectangle_1",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft16",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.88,
+   "peak": 0.9,
+   "kbd_filter_balance": -0.3,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 0.6,
+   "em_sustain": 0.0,
+   "em_release": 0.1,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_1": 0.3,
+   "reso_2": 0.5,
+   "reso_3": 0.7,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "cutoff": 0.75,
+   "expand": 1.0,
+   "peak": 0.9,
+   "em_decay": 0.75,
+   "reso_intensity": 0.0
+  },
+  "panel_2": {
+   "cutoff": 0.16,
+   "expand": 0.0,
+   "peak": 0.9,
+   "em_decay": 0.85,
+   "reso_intensity": 0.74,
+   "reso_1": 0.0,
+   "reso_2": 0.05,
+   "reso_3": 0.37
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": false,
+   "ch1_volume": 0.65,
+   "ch2_volume": 0.9,
+   "ch3_volume": 0.0
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "file": "55_Trap_Boom_Drop_Bass.ps3300.json",
+ "name": "Trap Boom Drop Bass",
+ "category": "Bass",
+ "tags": [
+  "trap",
+  "bass",
+  "drum-machine",
+  "pitch-swoop",
+  "sub-bass"
+ ],
+ "description": "A sub bass in the style of an analog drum machine's bass drum tuned and held as a bass in trap: a near-sine body that drops 5 semitones onto the note in 80 ms and dies away over about 1.5 s. LEFT only: a triangle at 16' with CUTOFF 0.0945, PEAK, EXPAND and the resonator at 0, EM ATTACK 0, DECAY 0.7559, SUSTAIN 0, RELEASE 0.5039, CH1 0.9528. The drop is the workstation's note swoop (+5 semitones, 80 ms, ease out), so play keys 53 to 65 (F1 to F2 at 16') from the workstation's keyboard, audition or a MIDI file; keys played on the synth itself do not drop. Leave each note to ring; it has no sustain. Measured against the target on F1, A1, C2 and F2 over four takes of the final patch: harmonic error 5.4 to 5.5 dB over h2 to h8 (5.0 to 6.3 dB per note), h3 within 0 to 1.9 dB, h5 to h8 within 0.1 to 9.8 dB and mostly under the target; on F1 the drop lands with 96.7 to 99.0% of frames within half a semitone over four gesture takes, pitch RMS 0.22 to 0.26 semitones with a mean of -0.16 to -0.21 that is this unit's tuning, the path at 20, 40, 60 and 80 ms reading MIDI 31.8 to 32.2, 30.8 to 31.0, 29.5 to 29.9 and 29.0 to 29.3 against 31.4, 30.5, 29.5 and 29.1; level path RMS 3.2 to 3.7 dB at 20 ms, reaching -19.8 to -22.5 dB at 1.4 s against -20.1. What the synth cannot do here: its triangle carries a 2nd harmonic about 11 dB under the fundamental on every panel (LEFT, CENTER and RIGHT read the same), and no cutoff removes it without dulling the note, so h2 sits 12.5 to 13.5 dB and h4 6.9 to 9.6 dB over the target's mild even series; the square read worse (9.2 to 10.9 dB). The take is quiet for a bass, -39 to -43 dBFS held with the mixer near full, and the saturated bass drum of later trap is outside the synth. Fitted on the synth against a render of a written target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft16",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.0945,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 0.7559,
+   "em_sustain": 0.0,
+   "em_release": 0.5039,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_1": 0.5039,
+   "reso_2": 0.5039,
+   "reso_3": 0.5039,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.2992,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 0.9528,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  }
+ },
+ "note_swoop": {
+  "easing": "ease_out_quad",
+  "semitones": 5.0,
+  "time_ms": 80
+ }
+}

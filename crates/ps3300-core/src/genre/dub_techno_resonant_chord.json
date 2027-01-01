@@ -1,0 +1,78 @@
+{
+ "file": "32_Dub_Techno_Resonant_Chord.ps3300.json",
+ "name": "Dub Techno Resonant Chord",
+ "category": "Keys",
+ "tags": [
+  "dub-techno",
+  "chord-stab",
+  "resonant",
+  "echo-chord"
+ ],
+ "description": "Dub techno chord in the style of mid-90s Berlin dub techno: sawtooth on all three panels at FINE -4.7 / 0 / +4.8 cents, CUTOFF 0.85 with EXPAND 0.75 so the tone darkens as it fades, resonators at about 900, 950 and 1000 Hz with INTENSITY 0.7, DECAY 0.85, SUSTAIN 0, RELEASE 0.8. Play minor seventh chords as short stabs on the off-beat and let them ring into a tape-style delay outside the synth (dotted eighth, feedback about 0.55, filtered 250 Hz to 2.5 kHz); the echo and reverb that define the genre are not in the synth. Measured on keys 57, 60, 64 and 67 with a 500 ms gap so each tail bleeds into the next note on both sides: h2 to h8 within 2.9 to 4.4 dB of the target on average over four takes (3.8 dB for the starting patch); the A3 level path is within 1.7 to 2.1 dB RMS of the target over 1.96 s, falling 11 to 13 dB by 1.4 s against the target's 11. What the synth cannot do here: on A3 h6 to h8 stay 2 to 8 dB above the target and on C4 to G4 h2 sits 3 to 7 dB above it, and closing the resonator bands or setting KBD FILTER BALANCE +0.25 made it worse (3.5 and 4.5 dB). Fitted on the synth against a render of a written target, not a recording.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "sawtooth",
+   "sg_pwm_intensity": 0.5,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.85,
+   "peak": 0.3,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.75,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 0.85,
+   "em_sustain": 0.0,
+   "em_release": 0.8,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.7,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "reso_1": 0.53,
+   "reso_2": 0.55,
+   "reso_3": 0.57,
+   "fine_cents": 0.0
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": true,
+   "ch1_volume": 0.65,
+   "ch2_volume": 0.65,
+   "ch3_volume": 0.65
+  },
+  "panel_1": {
+   "fine_cents": -4.0
+  },
+  "panel_2": {
+   "fine_cents": 0.0
+  },
+  "panel_3": {
+   "fine_cents": 4.0
+  }
+ }
+}

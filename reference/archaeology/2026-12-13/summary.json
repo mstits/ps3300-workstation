@@ -1,0 +1,73 @@
+{
+  "aborted": null,
+  "counts": {
+    "bytes": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    },
+    "cc": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    },
+    "limits": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    },
+    "messages": {
+      "confirmed": 0,
+      "loud_stopped": 0,
+      "measured": 0,
+      "with_effect": 0
+    }
+  },
+  "drift": [],
+  "elapsed_min": 0.5372076034545898,
+  "limits": [
+    {
+      "name": "attack-gate",
+      "result": {
+        "after_clear_vs_open_db": 0.18166351318359375,
+        "clear_vs_open_db": [
+          0.12221908569335938,
+          0.19752883911132812
+        ],
+        "loud_stopped": null,
+        "set_drop_db": [
+          -0.11626815795898438,
+          -0.0213623046875
+        ],
+        "struck_hold_vs_open_db": -68.74552917480469,
+        "verdict": "silent at strike"
+      }
+    }
+  ],
+  "no_effect": 0,
+  "probe": "archaeology",
+  "ranked": [],
+  "reading": "ranked: confirmed first, then effects not confirmed, by effect size (max over metrics of |delta| / threshold). Each item's JSON under items/ holds every step's readings, the two baselines and the read-backs.",
+  "restore": {
+    "channel_reset": {
+      "item_put_back": false,
+      "messages": 36,
+      "rpn_put_back": null,
+      "sent": true
+    },
+    "read_back_equals_r1": true,
+    "sent_r1": true,
+    "tries": [
+      {
+        "attempt": 1,
+        "equal": true,
+        "read_back": true,
+        "sent": true
+      }
+    ]
+  },
+  "skipped_for_time_limit": 0
+}

@@ -1,0 +1,73 @@
+name: Problem
+description: Something broke, or did not do what you expected.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Is a note stuck? Press **PANIC** in the window, or turn the synth down.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Include the exact words of any message on screen.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen
+      placeholder: |
+        1. Open the app
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: What `ps3300 --version` prints. In the Mac app, use the version in its About window. If it won't build, write "won't build".
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS version
+      description: On another system, give its name and version.
+    validations:
+      required: true
+  - type: dropdown
+    id: midi_mode
+    attributes:
+      label: MIDI mode
+      description: The toolbar shows it.
+      options:
+        - Multi-channel
+        - Single-channel
+        - Not confirmed
+        - No synth connected
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Synth firmware
+      description: If you can, run `ps3300 status` and copy the identity line that contains "firmware".
+  - type: input
+    id: interface
+    attributes:
+      label: Audio interface
+      description: Its name, and the input the synth is plugged into.
+  - type: textarea
+    id: log
+    attributes:
+      label: Log lines
+      description: |
+        **Read them before you post.** A log can contain your user name and the names of your folders and files. Replace anything private.
+        The Mac app's log is `~/Library/Application Support/ps3300/logs/ps3300.log`. If you started it from a terminal, the log is there.
+      render: text

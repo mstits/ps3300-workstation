@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>PS-3300 · Private listening</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color-scheme:dark;--ivory:#f0e8d3;--label:#cbc8bb;--signal:#ffb577;--edge:#85847a}
+body{margin:0;min-height:100vh;min-height:100svh;background:radial-gradient(ellipse at top,#30312f,#131411 88%);
+ color:var(--ivory);display:grid;place-items:center;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(710px,96%);margin:20px auto;border:1px solid #4f5049;border-radius:8px;
+ padding:0 13px;background:repeating-linear-gradient(92deg,#593a28 0,#825338 3px,#69432c 6px,#402b20 10px);
+ box-shadow:0 18px 54px #0008,0 2px 2px #000}
+.panel{background:linear-gradient(155deg,#383a37,#242523 58%);border:2px solid #171815;
+ padding:21px 31px;border-block-color:#65665d;box-shadow:0 0 4px #000}
+header,.row,footer{display:flex;align-items:center;gap:14px;justify-content:space-between}
+header{padding-bottom:15px;border-bottom:3px double var(--edge)}
+.brand{font:900 25px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-1.2px}
+.stamp,.tag,.legend{font-size:12px;line-height:1.4;letter-spacing:1.65px;text-transform:uppercase;font-weight:650}
+.stamp{color:var(--label)}
+.tag{color:var(--signal)}
+.lamp{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:9px;
+ background:radial-gradient(circle at 36% 30%,#fff6bd,#ee9137 48%,#824627);box-shadow:0 0 7px #f6914670,0 0 0 2px #181917}
+h1{font-size:clamp(25px,5.2vw,32px);line-height:1.15;margin:19px 0 8px;letter-spacing:-.6px}
+p{margin:0 0 16px;color:var(--label)}
+#transport{border:1px solid var(--edge);padding:17px;border-radius:4px;margin:14px 0 20px;gap:18px}
+#display{flex:1;min-width:0}
+#progress{display:flex;gap:5px;margin:8px 0 0}
+#progress i{display:block;flex:1;height:6px;border-radius:1px;background:#10110f;box-shadow:0 1px #484942}
+#progress .done{background:#e1d6b9}
+#progress .current{background:#fd9752;box-shadow:0 0 6px #ff8c3c66}
+button,textarea{font:inherit}
+button{min-height:46px;background:linear-gradient(#fff8e5,#d8ceaf);border:1px solid #151614;
+ color:#22231e;border-radius:5px;box-shadow:0 3px #928770,0 5px 4px #0006;padding:9px 18px;font-weight:650;cursor:pointer}
+button:active:enabled{transform:translateY(2px);box-shadow:0 1px #8e8674}
+button:hover:enabled{filter:brightness(1.1)}
+button:disabled{opacity:.5;cursor:default;box-shadow:none}
+button.secondary{background:#3e403b;color:var(--ivory);border-color:var(--edge);box-shadow:0 2px #171716}
+button.stop{background:#efa465;box-shadow:0 3px #9c5c2f}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--signal);outline-offset:4px}
+#play{min-width:143px}
+#state{font-size:14px;line-height:1.35;margin-top:9px;color:var(--label)}
+label{font-weight:600}
+textarea{display:block;width:100%;min-height:84px;resize:vertical;margin:8px 0 16px;
+ color:#f8f4e5;background:#191b19;padding:12px;border-radius:4px;border:1px solid var(--edge);box-shadow:inset 0 2px 4px #0004}
+textarea::placeholder{color:#b5b6a9}
+#known{font-weight:400;display:flex;align-items:center;gap:8px;font-size:15px}
+input{accent-color:var(--signal);min-width:18px;height:18px;margin:0}
+#keep{margin-left:auto}
+footer{margin-top:24px;border-top:1px solid var(--edge);padding-top:13px;font-size:13px;color:var(--label)}
+#summary{padding:12px 0}
+#tally{font:600 18px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;color:var(--ivory)}
+#actions{justify-content:flex-start;flex-wrap:wrap}
+#privateHint{font-size:14px;margin:17px 0 0}
+#review{outline:none;overflow-wrap:anywhere}
+article{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;margin-top:25px;border-top:1px solid var(--edge)}
+article h2{font-size:18px;margin:12px 0 0;grid-column:1/-1}
+article span,article strong{display:block}
+article span{color:var(--signal);font-size:13px;margin-bottom:3px}
+article p{margin:6px 0 0;white-space:pre-wrap}
+#issue{color:var(--signal);margin:16px 0 0}
+#issue:empty{display:none}
+@media(max-width:540px){
+ main{margin:9px auto;padding:0 6px}
+ .panel{padding:17px 15px}
+ .brand{font-size:21px}
+ .stamp,.tag,.legend{font-size:11px;letter-spacing:1px}
+ #transport{flex-direction:column;align-items:stretch;gap:12px;padding:13px}
+ #response,.row#actions{flex-direction:column;align-items:stretch;gap:16px}
+ #keep{margin:0}
+ article{grid-template-columns:1fr}
+ footer{margin-top:18px}
+}
+</style>
+</head>
+<body>
+<main><div class="panel">
+<header><span class="brand">PS-3300</span><span class="stamp"><i class="lamp"></i>Private listening</span></header>
+<noscript>Enable JavaScript to run this local listening check.</noscript>
+<section id="trial" hidden>
+<h1 id="title">What words do you hear?</h1>
+<p id="guide">Listen once and write down whatever you can make out. Fragments are welcome. Start with headphones at low volume.</p>
+<div class="row" id="transport">
+ <div id="display">
+  <div class="row"><span id="round" class="tag"></span><span id="position" class="legend"></span></div>
+  <div id="progress" aria-hidden="true"></div>
+  <div role="status" id="state"></div>
+ </div>
+ <button id="play">Play once</button>
+</div>
+<label for="words">What you heard</label>
+<textarea id="words" rows="2" maxlength="500" disabled placeholder="Listen first, then type here" spellcheck="false"
+ autocorrect="off" autocapitalize="off" autocomplete="off" translate="no"></textarea>
+<div class="row" id="response">
+ <label id="known"><input type="checkbox" id="familiar" autocomplete="off">I knew or had heard this phrase before</label>
+ <button id="keep" disabled>No words</button>
+</div>
+</section>
+<section id="summary" hidden>
+<h1 id="headline" tabindex="-1"></h1>
+<p id="tally"></p>
+<p id="next"></p>
+<div id="actions" class="row">
+ <button id="save">Save answers</button>
+ <button id="more" class="secondary">Compare other takes</button>
+ <button id="reveal" class="secondary" hidden>Reveal settings</button>
+ <input type="file" id="key" hidden accept=".json">
+</div>
+<p id="privateHint" hidden>To compare your answers, select private/key.json from this check. The file stays on this device.</p>
+<div id="review" tabindex="-1" hidden></div>
+</section>
+<p role="alert" id="issue"></p>
+<footer>Recorded instrument only. This page sends nothing. Closing or reloading clears unsaved answers.</footer>
+</div></main>
+<script id="session" type="application/json">@CHECK@</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const {session, clips, firstOnly = false} = JSON.parse(byId("session").textContent);
+const size = firstOnly ? clips.length : clips.length / 2;
+const play = byId("play"), keep = byId("keep"), words = byId("words"), familiar = byId("familiar");
+const answers = [];
+let ctx, pending, source, interrupted = false, heard = false;
+
+function ready() {
+  byId("trial").hidden = false;
+  byId("summary").hidden = true;
+  const second = answers.length >= size, index = answers.length % size;
+  interrupted = heard = familiar.checked = false;
+  byId("known").hidden = second;
+  if (second) {
+    byId("title").textContent = "What comes through this time?";
+    byId("guide").textContent = "The same phrases, in order, with a different synth setting. Your first answers stay locked. These count as repeats.";
+  }
+  byId("round").textContent = second ? "Other takes" : "First listen";
+  byId("position").textContent = "Clip " + (index + 1) + " of " + size;
+  const bar = byId("progress");
+  bar.replaceChildren();
+  for (let i = 0; i < size; i++) {
+    const mark = document.createElement("i");
+    mark.className = i === index ? "current" : i < index ? "done" : "";
+    bar.append(mark);
+  }
+  words.value = "";
+  words.placeholder = "Listen first, then type here";
+  words.disabled = keep.disabled = true;
+  play.disabled = false;
+  play.className = "";
+  play.textContent = "Play once";
+  keep.textContent = "No words";
+  byId("state").textContent = "Ready when you are";
+  byId("issue").textContent = "";
+}
+
+function stop() {
+  if (!pending) return;
+  pending = null;
+  interrupted = true;
+  if (source) {
+    source.onended = null;
+    source.disconnect();
+    source.stop();
+    source = null;
+  }
+  play.classList.remove("stop");
+  play.textContent = "Try again";
+  byId("state").textContent = "Stopped. Excluded from first listens.";
+}
+
+async function listen() {
+  if (pending) { stop(); return; }
+  if (document.hidden || byId("trial").hidden) return;
+  if (heard) {
+    // A finished audio graph does not tell us whether the output was audible.
+    heard = false;
+    interrupted = true;
+    words.disabled = keep.disabled = true;
+    play.className = "";
+    play.textContent = "Try again";
+    byId("state").textContent = "Check your output. This clip will be marked separately.";
+    return;
+  }
+  const attempt = pending = {};
+  play.classList.add("stop");
+  play.textContent = "Stop";
+  byId("state").textContent = "Starting…";
+  byId("issue").textContent = "";
+  try {
+    if (!ctx || ctx.state === "closed") {
+      ctx = new AudioContext();
+      ctx.onstatechange = () => {
+        if (source && ctx.state !== "running") stop();
+      };
+    }
+    await ctx.resume();
+    if (attempt !== pending) return;
+    if (document.hidden || ctx.state !== "running") { stop(); return; }
+    const bytes = atob(clips[answers.length].pcm);
+    const samples = new DataView(Uint8Array.from(bytes, c => c.charCodeAt(0)).buffer);
+    const buffer = ctx.createBuffer(1, bytes.length / 2, 48000);
+    const channel = buffer.getChannelData(0);
+    for (let i = 0; i < channel.length; i++) channel[i] = samples.getInt16(2*i, true) / 32768;
+    const node = ctx.createBufferSource();
+    node.buffer = buffer;
+    node.connect(ctx.destination);
+    node.onended = () => {
+      if (pending !== attempt) return;
+      if (document.hidden || ctx.state !== "running") { stop(); return; }
+      node.disconnect();
+      source = pending = null;
+      heard = true;
+      play.className = "secondary";
+      play.textContent = "No audio?";
+      words.disabled = keep.disabled = false;
+      words.placeholder = "Even a fragment helps";
+      byId("state").textContent = interrupted ? "Interrupted take · marked separately" : "Type your answer or choose No words";
+      words.focus();
+    };
+    node.start();
+    source = node;
+    byId("state").textContent = "Listening · Stop or press Esc to end";
+  } catch {
+    if (attempt !== pending) return;
+    stop();
+    byId("issue").textContent = "Audio unavailable. Check the browser output and try again.";
+  }
+}
+
+function releaseOutput() {
+  if (!ctx) return;
+  ctx.onstatechange = null;
+  if (ctx.state !== "closed") ctx.close().catch(() => {});
+  ctx = null;
+}
+
+function summary() {
+  releaseOutput();
+  byId("trial").hidden = true;
+  byId("summary").hidden = false;
+  const first = answers.length === size;
+  byId("headline").textContent = first ? "First answers locked" : "Listening complete";
+  const fresh = answers.slice(0, size).filter(a => !a.familiar && !a.interrupted);
+  byId("tally").textContent = fresh.length + " of " + size + " first listens marked unfamiliar and uninterrupted.";
+  byId("next").textContent = first
+    ? "Save your answers to a private file or hear each phrase with the other setting. Repeat answers are kept separately."
+    : "Both rounds are ready. The file contains your written answers, with no recordings. Keep it private.";
+  if (firstOnly) {
+    byId("next").textContent = "Save your eight answers and close this page. The file contains only your answers. Keep it private.";
+  }
+  byId("more").hidden = firstOnly || !first;
+  byId("reveal").hidden = byId("privateHint").hidden = first;
+  byId("headline").focus();
+}
+
+function validKey(key) {
+  return answers.length === clips.length && key.session === session &&
+    key.settings.length === 2 && key.settings.every(x => typeof x === "string" && x.trim()) &&
+    key.settings[0] !== key.settings[1] &&
+    key.trials.length === clips.length &&
+    new Set(key.trials.slice(0, size).map(t => t.phrase)).size === size &&
+    key.trials.every((t, i) => t.id === answers[i].id &&
+      Number.isInteger(t.phrase) && t.phrase >= 0 && t.phrase < size &&
+      (t.condition === 0 || t.condition === 1) &&
+      (i < size || (key.trials[i-size].phrase === t.phrase &&
+                    key.trials[i-size].condition !== t.condition)));
+}
+
+function review(key) {
+  const result = byId("review");
+  function add(parent, tag, text) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    parent.append(node);
+    return node;
+  }
+  for (let i = 0; i < size; i++) {
+    const pair = add(result, "article", "");
+    add(pair, "h2", "Clip " + (i+1));
+    for (const j of [i, i+size]) {
+      const take = add(pair, "div", "");
+      const row = answers[j];
+      const pass = j === i ? "First" : "Repeat";
+      const flag = row.interrupted ? " · Interrupted" : answers[i].familiar ? " · Familiar" : "";
+      add(take, "span", pass + flag);
+      add(take, "strong", key.settings[key.trials[j].condition]);
+      add(take, "p", row.words || "No words");
+    }
+  }
+  result.hidden = false;
+  byId("reveal").hidden = byId("privateHint").hidden = true;
+  result.focus();
+}
+
+byId("reveal").onclick = () => byId("key").click();
+byId("key").onchange = async event => {
+  const file = event.target.files[0];
+  event.target.value = "";
+  if (!file || answers.length !== clips.length || !byId("review").hidden) return;
+  byId("reveal").disabled = true;
+  try {
+    if (file.size > 32768) throw Error();
+    const key = JSON.parse(await file.text());
+    if (!validKey(key)) throw Error();
+    review(key);
+    byId("issue").textContent = "";
+  } catch {
+    byId("issue").textContent = "That key does not match this session. Choose private/key.json from this check.";
+    byId("reveal").disabled = false;
+  }
+};
+
+play.onclick = listen;
+words.oninput = () => { keep.textContent = words.value.trim() ? "Lock answer" : "No words"; };
+keep.onclick = () => {
+  if (!heard || pending) return;
+  heard = false;
+  answers.push({id:clips[answers.length].id, words:words.value.trim(), familiar:familiar.checked, interrupted});
+  words.value = "";
+  if (answers.length % size === 0) summary();
+  else { ready(); play.focus(); }
+};
+byId("more").onclick = () => { if (!firstOnly) { ready(); play.focus(); } };
+byId("save").onclick = () => {
+  const data = new Blob([JSON.stringify({session, answers})], {type:"application/json"});
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(data);
+  link.download = answers.length === size ? "first-answers.json" : "both-rounds.json";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+};
+document.addEventListener("keydown", e => { if (e.key === "Escape") stop(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); });
+window.addEventListener("pagehide", () => { stop(); releaseOutput(); });
+ready();
+</script>
+</body>
+</html>

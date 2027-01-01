@@ -1,0 +1,91 @@
+{
+ "file": "39_Mall_Atrium_Bell_Keys.ps3300.json",
+ "name": "Mall Atrium Bell Keys",
+ "category": "Keys",
+ "tags": [
+  "vaporwave",
+  "bell-piano",
+  "electric-piano",
+  "fm-style"
+ ],
+ "description": "Vaporwave bell electric piano in the style of an FM tine piano heard in a shopping mall: LEFT triangle at 4' (CUTOFF 0.2, KBD FILTER BALANCE -0.2, DECAY 0.82) is the body, RIGHT triangle at 2' (CUTOFF 0.2, DECAY 0.8) adds the 2nd harmonic, and CENTER is a narrow PULSE at 4' through the resonators at 0.78 / 0.81 / 0.84 (about 3.0 to 4.3 kHz, intensity 0.85, PEAK 0) with DECAY 0.5 for the tine strike. SUSTAIN 0, mixer 0.95 / 0.6 / 0.72. Play single notes and chords from A3 to E4 and let them ring. Measured on keys 57, 60, 62 and 64 against the render: h2 to h4 at 1.7 to 2.7 dB mean error over four takes (12 present cells, none missing or extra; 10.3 dB for the starting patch). D4 is the weak key: its h2 read from 2 dB over to 10 dB under the target from take to take, and its h4 7.5 dB under on two takes. h5 to h8 stay quiet like the target after the strike. The level falls about 12 dB over the 1.5 s hold on both sides, within 2 dB at every 50 ms step after the first on A3, and the release reaches -40 dB in 200 to 355 ms on A3, C4 and E4 against 275 to 285 (310 to 505 on D4). The tine band (h13 to h15) reads -15 to -22 dB under h1 at the onset against -18 (-26 on one D4 take), and -30 to -42 at 150 ms against -36 (-48 on that take). What the synth cannot do here: there is no FM, so the strike is a broadband click from the pulse and resonators; h5 to h8 also sit at -16 to -21 dB for the first 50 ms where the target has nothing, gone by 0.5 s. The resonators are fixed in frequency, so the tine stops lining up with the 14th harmonic outside about A3 to E4. Fitted on the synth against a render of a written target, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "sawtooth",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 1.0,
+   "peak": 0.0,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 1.0,
+   "em_sustain": 0.0,
+   "em_release": 0.62,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.3,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "sg_waveform": "triangle",
+   "scale": "ft4",
+   "cutoff": 0.2,
+   "kbd_filter_balance": -0.2,
+   "em_decay": 0.82
+  },
+  "panel_2": {
+   "sg_waveform": "pulse",
+   "scale": "ft4",
+   "cutoff": 0.9,
+   "em_decay": 0.5,
+   "em_release": 0.3,
+   "reso_intensity": 0.85,
+   "reso_1": 0.78,
+   "reso_2": 0.81,
+   "reso_3": 0.84
+  },
+  "panel_3": {
+   "sg_waveform": "triangle",
+   "scale": "ft2",
+   "cutoff": 0.2,
+   "kbd_filter_balance": 0.0,
+   "em_decay": 0.8
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": true,
+   "ch3_on": true,
+   "ch1_volume": 0.95,
+   "ch2_volume": 0.6,
+   "ch3_volume": 0.72
+  }
+ }
+}

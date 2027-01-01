@@ -1,0 +1,92 @@
+{
+  "cycles": [
+    {
+      "center_entry_ms": 44.99989700317383,
+      "center_rise_ms": 24.999977111816406,
+      "cleared_s": 1.340194582939148,
+      "left_armed_vs_open_db": -81.82760620117188,
+      "left_entry_ms": 79.99980163574219,
+      "left_open_db": -38.35679244995117,
+      "left_rise_ms": 59.999942779541016,
+      "struck_s": 0.529786229133606
+    },
+    {
+      "center_entry_ms": 45.003414154052734,
+      "center_rise_ms": 25.000572204589844,
+      "cleared_s": 3.528951644897461,
+      "left_armed_vs_open_db": -68.35595703125,
+      "left_entry_ms": 80.00421142578125,
+      "left_open_db": -38.3553352355957,
+      "left_rise_ms": 60.001373291015625,
+      "struck_s": 2.7199015617370605
+    },
+    {
+      "center_entry_ms": 50.0035285949707,
+      "center_rise_ms": 25.000572204589844,
+      "cleared_s": 5.707909107208252,
+      "left_armed_vs_open_db": -71.13624572753906,
+      "left_entry_ms": 80.00421142578125,
+      "left_open_db": -38.35022735595703,
+      "left_rise_ms": 60.001373291015625,
+      "struck_s": 4.899327278137207
+    },
+    {
+      "center_entry_ms": 50.0035285949707,
+      "center_rise_ms": 25.000572204589844,
+      "cleared_s": 7.899335861206055,
+      "left_armed_vs_open_db": -78.38909912109375,
+      "left_entry_ms": 80.00421142578125,
+      "left_open_db": -38.352142333984375,
+      "left_rise_ms": 60.00089645385742,
+      "struck_s": 7.089917182922363
+    },
+    {
+      "center_entry_ms": 55.00316619873047,
+      "center_rise_ms": 30.000686645507812,
+      "cleared_s": 10.079503059387207,
+      "left_armed_vs_open_db": -69.04803466796875,
+      "left_entry_ms": 80.00373840332031,
+      "left_open_db": -38.352169036865234,
+      "left_rise_ms": 60.001373291015625,
+      "struck_s": 9.270072937011719
+    }
+  ],
+  "reading": "entry_ms: from the dump (LEFT) or the strike (CENTER) leaving to the centre of the first 40 ms window within 6 dB of the panel's open level, where a step would cross. rise_ms: from within 20 dB to within 1 dB. Both carry the 40 ms window's smear, about 20 ms on a step.",
+  "summary": {
+    "center_entry_ms": {
+      "max": 55.00316619873047,
+      "mean": 49.00270462036133,
+      "min": 44.99989700317383,
+      "n": 5,
+      "sd": 3.742342233657837,
+      "spread": 10.00326919555664
+    },
+    "center_rise_ms": {
+      "max": 30.000686645507812,
+      "mean": 26.000476837158203,
+      "min": 24.999977111816406,
+      "n": 5,
+      "sd": 2.000105142593384,
+      "spread": 5.000709533691406
+    },
+    "cycles": 5,
+    "left_armed_vs_open_db_max": -68.35595703125,
+    "left_entry_ms": {
+      "max": 80.00421142578125,
+      "mean": 80.00323486328125,
+      "min": 79.99980163574219,
+      "n": 5,
+      "sd": 0.0017263619229197502,
+      "spread": 0.0044097900390625
+    },
+    "left_rise_ms": {
+      "max": 60.001373291015625,
+      "mean": 60.0009880065918,
+      "min": 59.999942779541016,
+      "n": 5,
+      "sd": 0.0005560959689319134,
+      "spread": 0.001430511474609375
+    },
+    "loud_stopped": null
+  }
+}

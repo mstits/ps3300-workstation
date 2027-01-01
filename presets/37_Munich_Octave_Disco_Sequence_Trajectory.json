@@ -1,0 +1,713 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "Munich Octave Disco Sequence",
+  "description": "An original two-bar octave-jumping sixteenth bass at 126 BPM in the Munich disco style (A, C, D, E then F, G, E, low and high octave alternating), with a timbre like a modular synthesizer's: sawtooth on LEFT, REC 1 square (+4.8 cents) on CENTER and REC 2 25% pulse (-4.7 cents) on RIGHT, all at 16'; KBD FILTER BALANCE -0.4, PEAK 0.2, EXPAND 0; EM attack 0, decay 0.5, sustain 0, release 0.6; mixer 0.6 / 0.6 / 0.55. The trajectory plays the 32 steps once in 4 s at a 75% gate while CUTOFF opens from 0.13 to 0.21; play it with play_trajectory, or play keys 52 to 76 by hand for the same pluck. Measured with compare_gesture over the whole pattern (four takes): every step on the right pitch, 99.0 to 100% of frames within half a semitone, the 32 steps lining up with the target's in the 20 ms path; level path 4.8 to 5.9 dB RMS from the target; read from the saved takes, each step falls 2.6 to 3.5 / 5.2 to 6.0 / 7.6 to 8.2 / 9.7 to 10.8 / 14.1 to 15.0 dB at 20 / 40 / 60 / 80 / 100 ms against 2.5 / 5.0 / 7.5 / 9.9 / 14.6, and the whole-band spectral centroid per bar is 150 to 197 Hz against 145 to 169. What the synth cannot do here: the modular patch's separate filter envelope (each step's brightness does not snap shut; the decay is in the amp only), and the low-octave steps sit 1 to 2.7 dB under the high ones where the target has them level. The style's 16th-note delay is an outside effect and is not part of this sound. Fitted on the synth against a render of a circuit model of a modular synth, not a recording of the original.",
+  "category": "Trajectory",
+  "tags": [
+    "disco",
+    "sequence",
+    "octave-bass",
+    "modular-style"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft16",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.13385826,
+        "peak": 0.19685039,
+        "kbd_filter_balance": -0.40625,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 0.503937,
+        "em_sustain": 0.0,
+        "em_release": 0.5984252,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "rectangle_1",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 4.7619047,
+        "coarse_semitones": 0.0,
+        "scale": "ft16",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.13385826,
+        "peak": 0.19685039,
+        "kbd_filter_balance": -0.40625,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 0.503937,
+        "em_sustain": 0.0,
+        "em_release": 0.5984252,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "rectangle_2",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": -4.6875,
+        "coarse_semitones": 0.0,
+        "scale": "ft16",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.13385826,
+        "peak": 0.19685039,
+        "kbd_filter_balance": -0.40625,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.0,
+        "em_decay": 0.503937,
+        "em_sustain": 0.0,
+        "em_release": 0.5984252,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 0.0,
+        "reso_1": 0.503937,
+        "reso_2": 0.503937,
+        "reso_3": 0.503937,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": true,
+      "ch2_on": true,
+      "ch3_on": true,
+      "ch1_volume": 0.5984252,
+      "ch2_volume": 0.5984252,
+      "ch3_volume": 0.5511811,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "Munich octave disco sequence",
+    "duration_ms": 4000,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "all_panels": {
+            "cutoff": 0.13,
+            "expand": 0.0
+          }
+        }
+      },
+      {
+        "time_norm": 1.0,
+        "easing": "linear",
+        "patch_target": {
+          "all_panels": {
+            "cutoff": 0.21,
+            "expand": 0.0
+          }
+        }
+      }
+    ],
+    "audition_notes": [
+      {
+        "time_norm": 0.0,
+        "notes": [
+          57
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.022321,
+        "notes": [
+          57
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.029762,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.052083,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.059524,
+        "notes": [
+          57
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.081845,
+        "notes": [
+          57
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.089286,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.111607,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.119048,
+        "notes": [
+          57
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.141369,
+        "notes": [
+          57
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.14881,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.171131,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.178571,
+        "notes": [
+          57
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.200893,
+        "notes": [
+          57
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.208333,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.230655,
+        "notes": [
+          69
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.238095,
+        "notes": [
+          60
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.260417,
+        "notes": [
+          60
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.267857,
+        "notes": [
+          72
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.290179,
+        "notes": [
+          72
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.297619,
+        "notes": [
+          60
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.31994,
+        "notes": [
+          60
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.327381,
+        "notes": [
+          72
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.349702,
+        "notes": [
+          72
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.357143,
+        "notes": [
+          62
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.379464,
+        "notes": [
+          62
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.386905,
+        "notes": [
+          74
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.409226,
+        "notes": [
+          74
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.416667,
+        "notes": [
+          64
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.438988,
+        "notes": [
+          64
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.446429,
+        "notes": [
+          76
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.46875,
+        "notes": [
+          76
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.47619,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.498512,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.505952,
+        "notes": [
+          65
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.528274,
+        "notes": [
+          65
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.535714,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.558036,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.565476,
+        "notes": [
+          65
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.587798,
+        "notes": [
+          65
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.595238,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.61756,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.625,
+        "notes": [
+          65
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.647321,
+        "notes": [
+          65
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.654762,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.677083,
+        "notes": [
+          53
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.684524,
+        "notes": [
+          65
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.706845,
+        "notes": [
+          65
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.714286,
+        "notes": [
+          55
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.736607,
+        "notes": [
+          55
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.744048,
+        "notes": [
+          67
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.766369,
+        "notes": [
+          67
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.77381,
+        "notes": [
+          55
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.796131,
+        "notes": [
+          55
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.803571,
+        "notes": [
+          67
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.825893,
+        "notes": [
+          67
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.833333,
+        "notes": [
+          52
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.855655,
+        "notes": [
+          52
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.863095,
+        "notes": [
+          64
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.885417,
+        "notes": [
+          64
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.892857,
+        "notes": [
+          52
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.915179,
+        "notes": [
+          52
+        ],
+        "velocity": 100,
+        "action": "release"
+      },
+      {
+        "time_norm": 0.922619,
+        "notes": [
+          64
+        ],
+        "velocity": 100,
+        "action": "hold"
+      },
+      {
+        "time_norm": 0.94494,
+        "notes": [
+          64
+        ],
+        "velocity": 100,
+        "action": "release"
+      }
+    ],
+    "release_notes_at_end": true
+  }
+}

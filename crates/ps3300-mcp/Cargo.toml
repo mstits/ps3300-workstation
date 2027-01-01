@@ -1,0 +1,45 @@
+[package]
+name = "ps3300-mcp"
+description = "MCP tools, acoustic knowledge resource and stdio/HTTP transports for the Korg PS-3300 FS"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+ps3300-core.workspace = true
+ps3300-midi.workspace = true
+ps3300-audio.workspace = true
+ps3300-plan.workspace = true
+rmcp.workspace = true
+tokio.workspace = true
+axum.workspace = true
+tokio-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+getrandom = "0.4"
+jiff.workspace = true
+base64 = "0.23"
+# axum's own body trait: `http.rs` wraps an event stream to see when it ends.
+http-body = "1"
+
+# The planner of a sentence runs in the system's utility class. The window crates bring this version
+# already.
+[target.'cfg(target_os = "macos")'.dependencies]
+dispatch2 = { version = "0.3", default-features = false, features = ["std"] }
+
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSObjCRuntime", "NSThread"] }
+
+[dev-dependencies]
+ps3300-midi = { workspace = true, features = ["test-support"] }
+ps3300-audio = { workspace = true, features = ["test-support"] }
+proptest = { version = "1.12", default-features = false, features = ["std"] }
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true

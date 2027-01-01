@@ -1,0 +1,303 @@
+{
+  "format": "ps3300-preset",
+  "version": 1,
+  "name": "Talkbox Wow Resonator",
+  "description": "Talk-box-flavoured wah lead in the style of early-80s funk: a sawtooth on LEFT at 4' through the three resonators at intensity 1.0. The trajectory holds A3 (key 57) for 1.6 s and glides the resonators from an 'oo' (300, 870, 2240 Hz) to an 'ah' (730, 1090, 2440 Hz) and back, while CUTOFF opens 0.35 to 0.6 and the LEFT channel rises 0.37 to 0.95, so each note says 'wow'. Play it with play_trajectory; to play other notes, change the key in the two note_events (the formants stay fixed in Hz, as a mouth's do). The patch alone is the quiet 'oo'. Measured with compare_gesture over the 2 s gesture: level path 3.5 to 3.9 dB RMS from the target over three takes with the same 15 dB swell from 'oo' to 'ah', pitch 100% of frames within half a semitone; read from the saved take, spectral centroid moves about 440 to 995 Hz and back against the target's 430 to 918 Hz, and harmonics h2 to h12 sit 4.7 to 4.8 dB (mean absolute, floored at -45 dB) from the target on the 'oo' and 7.3 to 7.4 dB on the 'ah'. What the synth cannot do here: the resonators boost at most about 15 dB and leave the fundamental in place, so the 'ah' peaks (h3 to h5) stand 0 to 6 dB over h1 where the target has them 15 to 19 dB over; it reads as a strong vocal wah more than a spoken word, and the note-off is quicker than the target's 80 ms fade. Fitted on the synth against a render of a written target (a source-filter model with textbook vowel formants), not a recording of a talk box.",
+  "category": "Trajectory",
+  "tags": [
+    "funk",
+    "lead",
+    "vowel",
+    "resonator",
+    "talk-box-style"
+  ],
+  "patch": {
+    "panels": [
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.3464567,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.19685039,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.2992126,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 1.0,
+        "reso_1": 0.33070865,
+        "reso_2": 0.53543305,
+        "reso_3": 0.71653545,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.3464567,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.19685039,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.2992126,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 1.0,
+        "reso_1": 0.33070865,
+        "reso_2": 0.53543305,
+        "reso_3": 0.71653545,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "sg_waveform": "sawtooth",
+        "sg_pwm_intensity": 0.503937,
+        "fine_cents": 0.0,
+        "coarse_semitones": 0.0,
+        "scale": "ft4",
+        "sg_mod_reverse": false,
+        "sg_mod_on": false,
+        "sg_mod_mg1": 0.0,
+        "sg_mod_ext": 0.0,
+        "cutoff": 0.3464567,
+        "peak": 0.0,
+        "kbd_filter_balance": 0.0,
+        "expand": 0.0,
+        "cutoff_mod_on": false,
+        "cutoff_mod_mg1": 0.0,
+        "cutoff_mod_ext": 0.0,
+        "em_attack": 0.19685039,
+        "em_decay": 1.0,
+        "em_sustain": 1.0,
+        "em_release": 0.2992126,
+        "kbd_volume_balance": 0.0,
+        "reso_intensity": 1.0,
+        "reso_1": 0.33070865,
+        "reso_2": 0.53543305,
+        "reso_3": 0.71653545,
+        "reso_mg2_mod_on": false,
+        "amp_mod": 0.0,
+        "amp_mod_on": false,
+        "mg1_waveform": "triangle",
+        "mg1_freq": 0.2992126,
+        "mg2_freq": 0.0,
+        "temperament_cents": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "mixer": {
+      "ch1_on": true,
+      "ch2_on": false,
+      "ch3_on": false,
+      "ch1_volume": 0.37007874,
+      "ch2_volume": 0.0,
+      "ch3_volume": 0.0,
+      "sh_synchro": false,
+      "sh_clock": 0.4015748,
+      "geg_trigger_auto": false,
+      "geg_delay": 0.0,
+      "geg_attack": 0.10236221,
+      "geg_release": 0.2992126
+    }
+  },
+  "trajectory": {
+    "name": "Talkbox wow",
+    "duration_ms": 2000,
+    "keyframes": [
+      {
+        "time_norm": 0.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "cutoff": 0.35,
+            "reso_1": 0.328,
+            "reso_2": 0.533,
+            "reso_3": 0.716
+          },
+          "mixer": {
+            "ch1_volume": 0.37
+          }
+        },
+        "note_events": [
+          {
+            "notes": [
+              57
+            ],
+            "velocity": 100,
+            "action": "hold"
+          }
+        ]
+      },
+      {
+        "time_norm": 0.06,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "cutoff": 0.35,
+            "reso_1": 0.328,
+            "reso_2": 0.533,
+            "reso_3": 0.716
+          },
+          "mixer": {
+            "ch1_volume": 0.37
+          }
+        }
+      },
+      {
+        "time_norm": 0.21,
+        "easing": "ease_in_out_cubic",
+        "patch_target": {
+          "panel_1": {
+            "cutoff": 0.6,
+            "reso_1": 0.499,
+            "reso_2": 0.577,
+            "reso_3": 0.732
+          },
+          "mixer": {
+            "ch1_volume": 0.95
+          }
+        }
+      },
+      {
+        "time_norm": 0.525,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "cutoff": 0.6,
+            "reso_1": 0.499,
+            "reso_2": 0.577,
+            "reso_3": 0.732
+          },
+          "mixer": {
+            "ch1_volume": 0.95
+          }
+        }
+      },
+      {
+        "time_norm": 0.7,
+        "easing": "ease_in_out_cubic",
+        "patch_target": {
+          "panel_1": {
+            "cutoff": 0.35,
+            "reso_1": 0.328,
+            "reso_2": 0.533,
+            "reso_3": 0.716
+          },
+          "mixer": {
+            "ch1_volume": 0.37
+          }
+        }
+      },
+      {
+        "time_norm": 0.8,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "cutoff": 0.35,
+            "reso_1": 0.328,
+            "reso_2": 0.533,
+            "reso_3": 0.716
+          },
+          "mixer": {
+            "ch1_volume": 0.37
+          }
+        },
+        "note_events": [
+          {
+            "notes": [
+              57
+            ],
+            "velocity": 100,
+            "action": "release"
+          }
+        ]
+      },
+      {
+        "time_norm": 1.0,
+        "easing": "linear",
+        "patch_target": {
+          "panel_1": {
+            "cutoff": 0.35,
+            "reso_1": 0.328,
+            "reso_2": 0.533,
+            "reso_3": 0.716
+          },
+          "mixer": {
+            "ch1_volume": 0.37
+          }
+        }
+      }
+    ],
+    "release_notes_at_end": true
+  }
+}

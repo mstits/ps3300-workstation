@@ -1,0 +1,11 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+xs 1447176022 3199029588 686229104 689136709 # shrinks to "1\n1e34/5 ! trailing"
+xs 3779008610 72125312 2702090954 4062997135 # shrinks to "1\ninf ! trailing"
+xs 2312988465 1512660847 2100812875 2485418694 # shrinks to Written { text: "! written.scl\n!\n0\n 1\n!\n  ! indented\n -1.0\n", description: "0", tokens: ["-1.0"] }
+xs 890659144 2810408345 2676284420 2708640916 # shrinks to "A#######################################################################################################################"
+xs 2728028201 4146762688 1262917109 1752410817 # shrinks to Written { text: "! written.scl\n!\n+6\n 5\n!\n -1.0\n -1.0\n -1.0\n -1.0\n -1.0\n", description: "+6", tokens: ["-1.0", "-1.0", "-1.0", "-1.0", "-1.0"] }

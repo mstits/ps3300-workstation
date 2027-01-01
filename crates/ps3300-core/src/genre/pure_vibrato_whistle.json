@@ -1,0 +1,72 @@
+{
+ "file": "44_Pure_Vibrato_Whistle.ps3300.json",
+ "name": "Pure Vibrato Whistle",
+ "category": "Lead",
+ "tags": [
+  "ambient",
+  "whistle",
+  "sine-lead",
+  "vibrato"
+ ],
+ "description": "A pure whistle lead with an even vibrato: a triangle filtered to a near sine (CUTOFF 0.13, KBD FILTER BALANCE -0.5) on CENTER alone at 4', with a 4.5 Hz MG1 triangle vibrato. Play single held notes on keys 76 to 88; they sound as written. Measured on keys 76, 79, 84 and 88 over two takes: vibrato 4.5 Hz at 49 to 53 cents peak to peak against 4.4 Hz at 44 to 57; attack 50 to 60 ms; release 110 to 130 ms against 120. The tone is less pure than a self-oscillating ladder: h2 reads -32 to -33 dB against -54 to -58 and h3 -47 to -50 against -55 to -60 (harmonic_err_db 14.0 to 15.0 over 9 to 10 cells, 3 to 4 of them synth_extra), and LEFT gave the same h2. It is quiet, about -37 to -40 dBFS at CH2 0.95, some 15 to 20 dB under the other leads in this set, so h4 to h8 sit under the take's floor and are not judged. The breath noise of the original needs a cord into the mixer and is left out. The vibrato depth is set for CENTER's depth pot and reads deeper on LEFT. Fitted on the synth against a render of a self-oscillating ladder filter model, not a recording of the original.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "triangle",
+   "sg_pwm_intensity": 0.5,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": true,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.13,
+   "peak": 0.0,
+   "kbd_filter_balance": -0.5,
+   "expand": 0.0,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.45,
+   "em_decay": 1.0,
+   "em_sustain": 1.0,
+   "em_release": 0.42,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.4,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "panel_1": {
+   "sg_mod_mg1": 0.0
+  },
+  "mixer": {
+   "ch1_on": false,
+   "ch2_on": true,
+   "ch3_on": false,
+   "ch1_volume": 0.0,
+   "ch2_volume": 0.95,
+   "ch3_volume": 0.0
+  },
+  "panel_2": {
+   "sg_mod_mg1": 0.0236
+  }
+ }
+}

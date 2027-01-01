@@ -1,0 +1,10 @@
+# Text has LF line ends on every system: checksums and tests compare files byte by byte.
+* text=auto eol=lf
+# Three instrument readings with CRLF line ends, kept as they were saved.
+/reference/calibration/pot_law_readings/*.csv -text
+
+*.png binary
+*.icns binary
+*.wav binary
+*.mid binary
+*.npz binary

@@ -1,0 +1,430 @@
+{
+ "file": "54_Bouncing_Ball_Ping_Trajectory.json",
+ "name": "Bouncing Ball Ping",
+ "category": "Trajectory",
+ "tags": [
+  "ambient",
+  "pluck",
+  "low-pass-gate",
+  "bouncing-ball"
+ ],
+ "description": "An original bouncing-ball gesture of low-pass-gate pings: 13 strikes of C5 (key 72 at 4') from 0.5 s, each gap 0.8 times the one before (500 ms down to 43 ms), each strike 1 dB quieter. LEFT only: a square (rectangle 1) through the filter as a low-pass gate, CUTOFF 0.5984, EXPAND 0.5984, PEAK 0.7008 (INT 0, so no speaker saver), ATTACK 0, DECAY 0.4016, SUSTAIN 0, RELEASE 0.7165; the key is held 20 ms per strike and the mixer sets each strike's level, since the synth ignores velocity. The trajectory ends by ramping the mixer back to CC 95 (0.748), the start patch's level, so a replay starts without a jump that thumped about 20 dB under the first strike. Play it with play_trajectory; it runs 3.5 s. Measured against the reference over four takes of the final patch: strike onsets within 1.9 to 4.3 ms of the reference on average, worst 5 to 9 ms; strike peaks follow the 1 dB steps within 0.4 to 0.6 dB RMS, 12.7 to 13.2 dB from first to last against 11.7 dB; the decay after each strike reads -5.4 to -5.8, -12.7 to -13.0 and -25.9 to -26.4 dB at 25, 50 and 90 ms against -5.6, -10.9 and -17.8, so the tail closes faster. In the first 30 ms h3 is -11.4 to -11.5 dB and h5 -20.6 to -21.0 against -15.1 and -22.6; from 60 to 120 ms h3 is -27.6 and h5 -37.9 to -40.0 against -33.8 and -53.1, so it darkens as the target does, less deeply. h2, a null in the target, reads -27 dB in the first 30 ms and -16 dB from 60 to 120 ms. Level path RMS 8.7 to 9.1 dB (10 ms windows every 5 ms); pitch 99.5 to 100% of frames within half a semitone (mean -0.14 to -0.15 semitones, this unit's tuning). The triangle of the start patch was dropped: LEFT's triangle read h3 at -34.9 to -36.8 dB in the first 30 ms where the target has -15. What the synth cannot do here: velocity, a gate that rings as long as the target (the level falls faster than the target after 50 ms at every EXPAND tried, 0.6 to 0.8), or the bounce from keys played at the synth; the whole gesture lives in the trajectory. Fitted on the synth against a render of a written target, not a recording of a performance.",
+ "patch": {
+  "all_panels": {
+   "sg_waveform": "rectangle_1",
+   "sg_pwm_intensity": 0.5039,
+   "fine_cents": 0.0,
+   "coarse_semitones": 0.0,
+   "scale": "ft4",
+   "sg_mod_reverse": false,
+   "sg_mod_on": false,
+   "sg_mod_mg1": 0.0,
+   "sg_mod_ext": 0.0,
+   "cutoff": 0.5984,
+   "peak": 0.7008,
+   "kbd_filter_balance": 0.0,
+   "expand": 0.5984,
+   "cutoff_mod_on": false,
+   "cutoff_mod_mg1": 0.0,
+   "cutoff_mod_ext": 0.0,
+   "em_attack": 0.0,
+   "em_decay": 0.4016,
+   "em_sustain": 0.0,
+   "em_release": 0.7165,
+   "kbd_volume_balance": 0.0,
+   "reso_intensity": 0.0,
+   "reso_1": 0.2992,
+   "reso_2": 0.5039,
+   "reso_3": 0.7008,
+   "reso_mg2_mod_on": false,
+   "amp_mod": 0.0,
+   "amp_mod_on": false,
+   "mg1_waveform": "triangle",
+   "mg1_freq": 0.2992,
+   "mg2_freq": 0.0,
+   "temperament_cents": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mixer": {
+   "ch1_on": true,
+   "ch2_on": false,
+   "ch3_on": false,
+   "ch1_volume": 0.748,
+   "ch2_volume": 0.0,
+   "ch3_volume": 0.0
+  }
+ },
+ "trajectory": {
+  "name": "Bouncing ball ping",
+  "duration_ms": 3500,
+  "keyframes": [
+   {
+    "time_norm": 0.0,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.75
+     }
+    }
+   },
+   {
+    "time_norm": 0.142857,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.75
+     }
+    }
+   },
+   {
+    "time_norm": 0.285714,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.667
+     }
+    }
+   },
+   {
+    "time_norm": 0.4,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.612
+     }
+    }
+   },
+   {
+    "time_norm": 0.491429,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.564
+     }
+    }
+   },
+   {
+    "time_norm": 0.564571,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.529
+     }
+    }
+   },
+   {
+    "time_norm": 0.623086,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.5
+     }
+    }
+   },
+   {
+    "time_norm": 0.669897,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.471
+     }
+    }
+   },
+   {
+    "time_norm": 0.707346,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.445
+     }
+    }
+   },
+   {
+    "time_norm": 0.737306,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.426
+     }
+    }
+   },
+   {
+    "time_norm": 0.761273,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.408
+     }
+    }
+   },
+   {
+    "time_norm": 0.780447,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.39
+     }
+    }
+   },
+   {
+    "time_norm": 0.795786,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.372
+     }
+    }
+   },
+   {
+    "time_norm": 0.808058,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.354
+     }
+    }
+   },
+   {
+    "time_norm": 0.942857,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.354
+     }
+    }
+   },
+   {
+    "time_norm": 1.0,
+    "easing": "linear",
+    "patch_target": {
+     "mixer": {
+      "ch1_volume": 0.75
+     }
+    }
+   }
+  ],
+  "audition_notes": [
+   {
+    "time_norm": 0.142857,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.148571,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.285714,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.291429,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.4,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.405714,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.491429,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.497143,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.564571,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.570286,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.623086,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.6288,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.669897,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.675611,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.707346,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.713061,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.737306,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.74302,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.761273,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.766987,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.780447,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.786161,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.795786,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.8015,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   },
+   {
+    "time_norm": 0.808058,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "hold"
+   },
+   {
+    "time_norm": 0.813772,
+    "notes": [
+     72
+    ],
+    "velocity": 100,
+    "action": "release"
+   }
+  ],
+  "release_notes_at_end": true
+ }
+}

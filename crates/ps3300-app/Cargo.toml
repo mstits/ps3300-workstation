@@ -1,0 +1,61 @@
+[package]
+name = "ps3300-app"
+description = "PS-3300 Workstation: a desktop app and MCP server for the Korg PS-3300 FS"
+version.workspace = true
+edition.workspace = true
+rust-version = "1.95"
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "ps3300"
+path = "src/main.rs"
+
+[dependencies]
+ps3300-core.workspace = true
+ps3300-midi.workspace = true
+ps3300-mcp.workspace = true
+ps3300-audio.workspace = true
+rustfft = "6"
+serde.workspace = true
+eframe.workspace = true
+tokio.workspace = true
+jiff.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+serde_json.workspace = true
+clap.workspace = true
+tokio-util.workspace = true
+# Refuse root and open saved session files relative to their directory.
+rustix = { version = "1.1", features = ["process", "fs"] }
+
+# The system's file dialog and the display's colour, through the versions the audio and window
+# crates already bring.
+[target.'cfg(target_os = "macos")'.dependencies]
+muda = { version = "0.22.3", default-features = false }
+block2 = "0.6"
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "block2", "NSApplication", "NSGraphics", "NSOpenPanel", "NSPanel", "NSResponder", "NSSavePanel", "NSScreen", "NSWindow", "objc2-core-foundation"] }
+# The window is drawn through Metal here, for Display P3 and light above white (`colour`). The
+# other systems keep OpenGL.
+eframe = { workspace = true, features = ["accesskit", "wgpu_no_default_features"] }
+egui-wgpu = { version = "0.38", default-features = false, features = ["macos-window-resize-jitter-fix"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSArray", "NSString", "NSURL"] }
+
+[dev-dependencies]
+ps3300-midi = { workspace = true, features = ["test-support"] }
+rmcp.workspace = true
+egui_kittest = { version = "0.38", features = ["eframe", "snapshot", "wgpu"] }
+
+# The colour tests take the window's own route to a Metal layer, in no window.
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+egui-wgpu = { version = "0.38", default-features = false, features = ["offscreen"] }
+
+[lints]
+workspace = true
+
+[[test]]
+name = "mac_menu"
+harness = false

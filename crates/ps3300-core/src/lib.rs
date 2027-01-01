@@ -1,0 +1,72 @@
+//! Domain model for the Korg PS-3300 FS: CC tables, musical-unit patches,
+//! safety, history, Scala tuning, trajectories, MIDI file parsing and presets.
+//! No I/O beyond reading and writing preset files.
+
+pub mod adaptive;
+pub mod atlas;
+pub mod beat_clocks;
+pub mod beat_doubt;
+pub mod beats;
+pub mod bundled;
+pub mod cables;
+pub mod cc;
+pub mod character;
+pub mod codec;
+pub mod curve_fit;
+pub mod curves;
+pub mod demonstrate;
+pub mod drift;
+pub mod expression;
+pub mod factory;
+pub mod hands;
+pub mod hardware;
+pub mod history;
+pub mod keep;
+pub mod key_voice;
+pub mod learned;
+pub mod morph;
+pub mod motion;
+pub mod parts;
+pub mod paths;
+pub mod performance;
+pub mod phrase;
+pub mod play_sound;
+pub mod policy;
+pub mod pot_law;
+pub mod preset;
+pub mod profile;
+pub mod push;
+pub mod run_mixer;
+pub mod run_tick;
+pub mod safety;
+pub mod save_jail;
+pub mod scala;
+pub mod scene;
+pub mod semantic;
+pub mod sound_match;
+pub mod settings;
+pub mod smf;
+pub mod spline;
+pub mod state;
+pub mod strike;
+pub mod swarm;
+#[doc(hidden)]
+pub mod test_dir;
+pub mod trajectory;
+pub mod tuning_character;
+pub mod vary;
+pub mod voice_match;
+pub mod voice_mix;
+pub mod voice_trim;
+pub mod weave;
+
+pub use cables::{JackId, VirtualCable};
+pub use codec::{Mg1Waveform, OctaveFootage, SgWaveform};
+pub use hardware::{CcTarget, HardwarePatch, PatchMetadata, ProgramSlot};
+pub use history::UndoStack;
+pub use preset::{PresetFile, PresetLibrary};
+pub use safety::SafetyLimiter;
+pub use scala::{Scale, Temperament};
+pub use semantic::{MixerParams, PanelParams, PartialMixerParams, PartialPanelParams, PartialSemanticPatch, SemanticPatch};
+pub use state::{AssistantBannerState, SynthEngineState, VoiceTrail};
+pub use trajectory::{EasingCurve, NoteAction, NoteCluster, NoteSwoop, TrajectoryKeyframe, TrajectorySpec};
