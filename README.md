@@ -25,16 +25,20 @@ has any other sound in it, the line under it says so.
 *A gesture playing on all three panels. The two cords are a drawing: this sound needs them, and
 [you plug them in](docs/gui.md#patch-bay).*
 
-<!-- CLIPS. Each clip is a silent .gif under 10 MB in docs/media, with a link to the .mp4 that has the
-sound. Each block ends in an empty comment. Clip 6 is still hidden in a comment: to show it, take the
-opening mark and its words off the front of the block's first line.
-To let a clip play on the page with sound, upload its .mp4 (H.264, under 10 MB) as a GitHub attachment
-and put the address alone in a paragraph in place of the picture. -->
+<!-- CLIPS. Each clip is a GitHub attachment, and its address stands alone in its paragraph: that makes
+the page show a player with sound. The same films are in docs/media as .mp4. Each block ends in an empty
+comment. Clip 6 is still hidden in a comment: to show it, attach its film, write the address where the
+line says ADDRESS, and take the opening mark and its words off the front of the block's first line.
+To change a clip, attach the new .mp4 (H.264, under 10 MB) in the text box of an issue or a discussion
+that you do not post, and put the new address here. -->
 
-![The front panel during one gesture: knobs and switches move on LEFT, CENTER and RIGHT, and keys light up on the drawn keyboard](docs/media/clip-01-whole-panel.gif)
+**Every clip on this page has sound.** GitHub starts each player muted, so switch the sound on in the
+player.
+
+https://github.com/user-attachments/assets/f4527e81-a99c-42df-a1c6-6e08e2f07a04
 
 *Ten seconds of one gesture: knobs, selectors and switches on all three panels move, and the window
-draws each one. The synth plays it all. [Hear it](docs/media/clip-01-whole-panel.mp4).*
+draws each one. The synth plays it all.*
 
 <!-- -->
 
@@ -62,10 +66,10 @@ going out up to 100 times a second. You watch the drawn knobs turn, and one Undo
 back. To see one, open **Preset** and choose a row that starts with **Play**. To make a small one,
 [teach one dial](docs/find-a-sound.md#teach-a-dial).
 
-![A few low notes grow into a wide chord as three panels enter one after another and their filters open](docs/media/clip-02-swelling-chord.gif)
+https://github.com/user-attachments/assets/ddf8eb0e-860b-433e-8dcb-6d1f852441d1
 
-*Three panels enter one after another and open into one chord, from one call. The moves are the same
-every time. [Hear it](docs/media/clip-02-swelling-chord.mp4).*
+*A few low notes grow into a wide chord: three panels enter one after another and open their filters,
+from one call. The moves are the same every time.*
 
 <!-- -->
 
@@ -76,11 +80,10 @@ then you hold a key and [the synth says it](docs/player-guide.md#keys-or-words) 
 Oscillators, filters and noise make every word, and the recording is never played. It sounds like a
 machine with a throat, and some words are hard to catch.
 
-![The front panel while the synth says a sentence: the key that is held is lit on the drawn keyboard](docs/media/clip-05-says-a-sentence.gif)
+https://github.com/user-attachments/assets/b7f688f9-10f2-4352-9bfe-904c6b4e0b16
 
 *"The black cat slept on the chair", said four times by the synth: as spoken, on one note, with a larger
-body, and as spoken again. Nobody's voice is mixed in.
-[Hear it](docs/media/clip-05-says-a-sentence.mp4).*
+body, and as spoken again. Nobody's voice is mixed in.*
 
 <!-- -->
 
@@ -89,16 +92,16 @@ body, and as spoken again. Nobody's voice is mixed in.
 Lay [a tune over a saved sentence](docs/tools/voice-and-stage.md#move-a-saved-sentence-or-a-played-sound)
 and the synth sings the words. The tune bends the pitch and leaves the vowels where they are.
 
-![The front panel while the synth sings a rhyme: the pitch knobs step from note to note](docs/media/clip-06-sings-the-rhyme.gif)
+ADDRESS of clip-06-sings-the-rhyme.mp4
 
-*The rhyme "Row, row, row your boat". No voice is mixed in. [Hear it](docs/media/clip-06-sings-the-rhyme.mp4).*
+*The rhyme "Row, row, row your boat". No voice is mixed in.*
 
 <!-- -->
 
-![LEFT, CENTER and RIGHT enter one after another, each moving its own resonators](docs/media/clip-07-the-round.gif)
+https://github.com/user-attachments/assets/b1a4ed8c-9460-4590-9516-7f277716dac5
 
-*Three panels sing a round, each its own line. They sing vowels, and no words.
-[Hear it](docs/media/clip-07-the-round.mp4).*
+*Three panels sing a round: LEFT, CENTER and RIGHT enter one after another, each with its own line. They
+sing vowels, and no words.*
 
 <!-- -->
 
@@ -110,11 +113,11 @@ on each panel. Bend the note, and the chord bends with you. No microphone? Press
 
 ![The Stage page in Sing mode: C4 is held, a voice is heard, and the chord on it is marked on a dial](crates/ps3300-app/tests/snapshots/play_once_recording.png)
 
-![The front panel while a voice plays chords: the notes of each chord light up on the drawn keyboard](docs/media/clip-08-voice-plays-chords.gif)
+https://github.com/user-attachments/assets/f7e5ee22-3fd1-4f68-b282-11a6ce58477b
 
 *A computer-made voice sings three notes, and the synth answers each with a chord that follows its
 slides. The voice is a take that comes with the source, and nobody sang it. The chords are the
-instrument. [Hear it](docs/media/clip-08-voice-plays-chords.mp4).*
+instrument.*
 
 <!-- -->
 
@@ -130,17 +133,17 @@ There is no button for this yet. After each start,
 assistant or [a typed command](docs/command-line.md) can
 [calibrate the tuning](docs/tools/measuring.md#tune-the-panels) and play the file.
 
-![Tuning knobs turning on a silent panel just before each new chord](docs/media/clip-12-every-chord-in-tune.gif)
+https://github.com/user-attachments/assets/ab654d63-dd45-4b40-926a-14a431900009
 
-*Nine chords in ten seconds. Watch the tuning knobs of the panel that is about to play.
-[Hear it](docs/media/clip-12-every-chord-in-tune.mp4).*
+*Nine chords in ten seconds. Watch the tuning knobs of the panel that is about to play: they turn while
+that panel is silent.*
 
 <!-- -->
 
-![The front panel while a cloud of notes settles into a chord: many keys are lit across the drawn keyboard](docs/media/clip-03-cloud-lands.gif)
+https://github.com/user-attachments/assets/77a99b2c-98e1-45f9-9ab1-ad21de3cd934
 
 *Every key at once, adrift, and then five notes left in tune. The 36 tuning knobs are the rows under the
-three panels, and 15 of them sound the last chord. [Hear it](docs/media/clip-03-cloud-lands.mp4).*
+three panels, and 15 of them sound the last chord.*
 
 <!-- -->
 
@@ -151,10 +154,10 @@ Record a tap on a glass, or any short sound. The app
 and you play the one you like across the keyboard. It comes near the glass and is not the same. Add
 [a breath and a hum of your own](docs/find-a-sound.md#make-it-breathe), and the glass follows your line.
 
-![A short tap becomes a little tune, and the last note goes on and rises](docs/media/clip-09-play-a-tap.gif)
+https://github.com/user-attachments/assets/fb701252-dac1-4041-978f-bb4bc98afb2d
 
-*One tap, a tune made of it, and a last one that goes on as a breath. The synth made the tap too: no
-glass was recorded for this clip. [Hear it](docs/media/clip-09-play-a-tap.mp4).*
+*One tap, a tune made of it, and a last one that goes on as a breath and rises. The synth made the tap
+too: no glass was recorded for this clip.*
 
 <!-- -->
 
@@ -164,11 +167,10 @@ In **Talk / Stage**, press **LOOP**, play a part, press **CLOSE LOOP** and
 [add layers](docs/tools/voice-and-stage.md#the-looper), up to eight in a loop of up to a minute. The loop
 comes out of the computer and not the synth, so run both into the same mixer or headphones.
 
-![The front panel while a loop is built: the keys of a bass, of chords and of a run light up, one part after another](docs/media/clip-10-build-a-loop.gif)
+https://github.com/user-attachments/assets/c35e51fc-60e6-4220-b7ff-906f800b53f9
 
 *A bass, chords and a run, each recorded as a layer while it is played, and a tune over all three. The
-synth plays each part once, and the computer repeats it.
-[Hear it](docs/media/clip-10-build-a-loop.mp4).*
+synth plays each part once, and the computer repeats it.*
 
 <!-- -->
 
@@ -176,9 +178,9 @@ Press **CHIRP** in place of **SING** and hold a key, and
 [a creature talks back](docs/tools/voice-and-stage.md#robot-and-chirp) in beeps and whistles. Play faster
 and it gets more excited.
 
-![The front panel while Chirp talks: the key that is held is lit on the drawn keyboard](docs/media/clip-04-chirp-chatter.gif)
+https://github.com/user-attachments/assets/de146e9c-f87f-4b3d-abfc-e0a61b9b970b
 
-*Five keys, high and low, from calm to wild. [Hear it](docs/media/clip-04-chirp-chatter.mp4).*
+*Chirp on five keys, high and low, from calm to wild.*
 
 <!-- -->
 
@@ -190,10 +192,10 @@ back. Touch a knob in the window and
 yours for ten seconds. A knob you turn on the synth itself does not stop what the assistant is playing.
 PANIC does.
 
-![Knobs jump at each request, then return to where they were](docs/media/clip-11-ask-watch-undo.gif)
+https://github.com/user-attachments/assets/455d2fd2-6c3c-4063-ab80-5cfd21b1b927
 
-*Darker, more of a vowel, wider, and then three undos. A script sends these calls, the same ones an
-assistant makes. [Hear it](docs/media/clip-11-ask-watch-undo.mp4).*
+*Darker, more of a vowel, wider, and then three undos: the knobs jump at each request and return to
+where they were. A script sends these calls, the same ones an assistant makes.*
 
 <!-- -->
 
