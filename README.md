@@ -80,10 +80,11 @@ then you hold a key and [the synth says it](docs/player-guide.md#keys-or-words) 
 Oscillators, filters and noise make every word, and the recording is never played. It sounds like a
 machine with a throat, and some words are hard to catch.
 
-https://github.com/user-attachments/assets/b7f688f9-10f2-4352-9bfe-904c6b4e0b16
+https://github.com/user-attachments/assets/04103524-0bfc-4a79-8527-87dddf7bbfa6
 
 *"The black cat slept on the chair", said four times by the synth: as spoken, on one note, with a larger
-body, and as spoken again. Nobody's voice is mixed in.*
+body, and as spoken again. Nobody's voice is mixed in. The Voice Field, open over the keys, shows which
+key each panel sounds.*
 
 <!-- -->
 
@@ -178,9 +179,10 @@ Press **CHIRP** in place of **SING** and hold a key, and
 [a creature talks back](docs/tools/voice-and-stage.md#robot-and-chirp) in beeps and whistles. Play faster
 and it gets more excited.
 
-https://github.com/user-attachments/assets/de146e9c-f87f-4b3d-abfc-e0a61b9b970b
+https://github.com/user-attachments/assets/2763d892-8058-4c11-ae51-aeae1d8c24d1
 
-*Chirp on five keys, high and low, from calm to wild.*
+*Stage while Chirp talks on five keys, high and low: its pitch is drawn as a line, and its energy climbs
+from calm to wild.*
 
 <!-- -->
 
